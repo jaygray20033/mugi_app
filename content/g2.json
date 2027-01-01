@@ -1,0 +1,494 @@
+{
+ "id:ni-saishite": [
+  "〜に際して",
+  "nhân dịp, khi (trang trọng)"
+ ],
+ "id:ni-tomonatte": [
+  "〜に伴って",
+  "đi kèm với"
+ ],
+ "id:ni-oujite": [
+  "〜に応じて",
+  "tùy theo, đáp ứng"
+ ],
+ "id:ni-hanshite": [
+  "〜に反して",
+  "trái với"
+ ],
+ "id:ni-motozuite": [
+  "〜に基づいて",
+  "dựa trên căn cứ"
+ ],
+ "id:ni-watatte": [
+  "〜にわたって",
+  "trải suốt phạm vi"
+ ],
+ "id:ni-sotte": [
+  "〜に沿って",
+  "dọc theo, làm theo"
+ ],
+ "id:ni-kuwaete": [
+  "〜に加えて",
+  "thêm vào"
+ ],
+ "id:o-megutte": [
+  "〜をめぐって",
+  "xoay quanh"
+ ],
+ "id:o-tsuujite-o-tooshite": [
+  "〜を通じて / 〜を通して",
+  "thông qua, suốt"
+ ],
+ "id:o-kikkake-ni": [
+  "〜をきっかけに",
+  "lấy làm cơ duyên"
+ ],
+ "id:o-nozoite": [
+  "〜を除いて",
+  "ngoại trừ"
+ ],
+ "id:ka-no-you-da": [
+  "〜かのようだ",
+  "cứ như thể"
+ ],
+ "id:kanenai": [
+  "〜かねない",
+  "có nguy cơ"
+ ],
+ "id:kaneru": [
+  "〜かねる",
+  "khó có thể (từ chối lịch sự)"
+ ],
+ "id:zu-ni-wa-irarenai": [
+  "〜ずにはいられない",
+  "không thể nhịn được"
+ ],
+ "id:zaru-o-enai": [
+  "〜ざるを得ない",
+  "buộc phải"
+ ],
+ "id:te-wa-irarenai": [
+  "〜てはいられない",
+  "không thể cứ tiếp tục"
+ ],
+ "id:mono-ka": [
+  "〜ものか",
+  "đời nào (phủ định mạnh)"
+ ],
+ "id:mono-no": [
+  "〜ものの",
+  "tuy … nhưng"
+ ],
+ "id:mono-nara": [
+  "〜ものなら",
+  "nếu có thể làm được"
+ ],
+ "id:kurai-nara-gurai-nara": [
+  "〜くらいなら / 〜ぐらいなら",
+  "nếu phải … thì thà"
+ ],
+ "id:mono-ga-aru": [
+  "〜ものがある",
+  "có điều khiến người ta cảm thấy"
+ ],
+ "id:koto-ka": [
+  "〜ことか",
+  "biết bao, xiết bao"
+ ],
+ "id:koto-ni-wa": [
+  "〜ことに（は）",
+  "thật … là (cảm xúc người nói)"
+ ],
+ "id:koto-dakara": [
+  "〜ことだから",
+  "vì là người như thế nên"
+ ],
+ "id:koto-naku": [
+  "〜ことなく",
+  "không hề làm mà"
+ ],
+ "id:koto-kara": [
+  "〜ことから",
+  "từ việc, do"
+ ],
+ "id:nai-koto-ni-wa": [
+  "〜ないことには",
+  "nếu chưa … thì không"
+ ],
+ "id:koto-wa-ga": [
+  "〜ことは〜が",
+  "có … thì có nhưng"
+ ],
+ "id:ageku": [
+  "〜あげく",
+  "sau cùng lại (thường kết quả xấu)"
+ ],
+ "id:amari-ni": [
+  "〜あまり（に）",
+  "vì quá … nên"
+ ],
+ "id:ue-ni": [
+  "〜上（に）",
+  "hơn nữa, thêm vào đó"
+ ],
+ "id:ue-de": [
+  "〜上で",
+  "sau khi, trong việc"
+ ],
+ "id:ijou-wa": [
+  "〜以上（は）",
+  "một khi đã"
+ ],
+ "id:kara-ni-wa": [
+  "〜からには",
+  "đã … thì phải"
+ ],
+ "id:kara-koso": [
+  "〜からこそ",
+  "chính vì"
+ ],
+ "id:kara-shite": [
+  "〜からして",
+  "ngay từ, chỉ xét riêng"
+ ],
+ "id:kara-suru-to-kara-sureba": [
+  "〜からすると / 〜からすれば",
+  "xét từ, theo quan điểm"
+ ],
+ "id:kara-miru-to-kara-mireba": [
+  "〜から見ると / 〜から見れば",
+  "nhìn từ góc độ"
+ ],
+ "id:kara-iu-to-kara-itte": [
+  "〜からいうと / 〜からいって",
+  "xét về mặt"
+ ],
+ "id:sai-ni": [
+  "〜際（に）",
+  "vào dịp"
+ ],
+ "id:shidai": [
+  "〜次第",
+  "ngay sau khi"
+ ],
+ "id:shidai-da-shidai-de": [
+  "〜次第だ / 〜次第で",
+  "tùy thuộc vào"
+ ],
+ "id:sue-ni": [
+  "〜末（に）",
+  "sau một quá trình dài"
+ ],
+ "id:ta-tokoro-de": [
+  "〜たところで",
+  "dù có làm thì cũng vô ích"
+ ],
+ "id:ta-tokoro": [
+  "〜たところ",
+  "sau khi làm thì thấy"
+ ],
+ "id:bakari-ka": [
+  "〜ばかりか",
+  "không những … mà còn"
+ ],
+ "id:bakari-ni": [
+  "〜ばかりに",
+  "chỉ vì … mà (kết quả xấu)"
+ ],
+ "id:bakari-da": [
+  "〜ばかりだ",
+  "cứ ngày một, chỉ còn"
+ ],
+ "id:wa-mochiron-wa-motoyori": [
+  "〜はもちろん / 〜はもとより",
+  "đương nhiên … và cả"
+ ],
+ "id:wa-tomokaku": [
+  "〜はともかく",
+  "tạm không xét đến"
+ ],
+ "id:wa-sateoki": [
+  "〜はさておき",
+  "tạm gác lại"
+ ],
+ "id:hanmen": [
+  "〜反面 / 〜半面",
+  "mặt trái, mặt khác"
+ ],
+ "id:nagara-mo": [
+  "〜ながら（も）",
+  "mặc dù"
+ ],
+ "id:tsutsu-tsutsu-mo": [
+  "〜つつ / 〜つつも",
+  "vừa … vừa, tuy … nhưng"
+ ],
+ "id:tsutsu-aru": [
+  "〜つつある",
+  "đang dần"
+ ],
+ "id:ppanashi": [
+  "〜っぱなし",
+  "để nguyên, làm liên tục"
+ ],
+ "id:nuku": [
+  "〜抜く",
+  "làm đến cùng"
+ ],
+ "id:uru-enai": [
+  "〜得る / 〜得ない",
+  "có thể, không thể xảy ra"
+ ],
+ "id:gatai": [
+  "〜がたい",
+  "khó mà (về tâm lý)"
+ ],
+ "id:you-ga-nai": [
+  "〜ようがない",
+  "không có cách nào"
+ ],
+ "id:you-de-wa": [
+  "〜ようでは",
+  "nếu cứ như vậy thì"
+ ],
+ "id:te-naranai": [
+  "〜てならない",
+  "không khỏi cảm thấy"
+ ],
+ "id:te-koso": [
+  "〜てこそ",
+  "chỉ khi … mới"
+ ],
+ "id:te-kara-de-nai-to": [
+  "〜てからでないと",
+  "phải sau khi … mới"
+ ],
+ "id:te-irai": [
+  "〜て以来",
+  "kể từ khi"
+ ],
+ "id:ni-suginai": [
+  "〜に過ぎない",
+  "chỉ là"
+ ],
+ "id:ni-kagiru": [
+  "〜に限る",
+  "tốt nhất là"
+ ],
+ "id:ni-kagirazu": [
+  "〜に限らず",
+  "không giới hạn ở"
+ ],
+ "id:ni-kagitte": [
+  "〜に限って",
+  "riêng, đúng vào"
+ ],
+ "id:ni-kagiri": [
+  "〜に限り",
+  "chỉ dành cho"
+ ],
+ "id:kagiri": [
+  "〜かぎり",
+  "chừng nào còn, trong phạm vi"
+ ],
+ "id:nai-kagiri": [
+  "〜ないかぎり",
+  "trừ khi"
+ ],
+ "id:ni-kakete-wa": [
+  "〜にかけては",
+  "riêng về lĩnh vực"
+ ],
+ "id:ni-kotaete": [
+  "〜にこたえて",
+  "đáp lại yêu cầu"
+ ],
+ "id:ni-sakidatte": [
+  "〜に先立って",
+  "trước khi tiến hành"
+ ],
+ "id:ni-shiro-ni-seyo": [
+  "〜にしろ / 〜にせよ",
+  "dù là"
+ ],
+ "id:ni-sureba-ni-shitara": [
+  "〜にすれば / 〜にしたら",
+  "nếu đứng ở vị trí"
+ ],
+ "id:ni-soui-nai": [
+  "〜に相違ない",
+  "chắc chắn là (trang trọng)"
+ ],
+ "id:ni-koshita-koto-wa-nai": [
+  "〜に越したことはない",
+  "tốt hơn hết là"
+ ],
+ "id:ni-hoka-naranai": [
+  "〜にほかならない",
+  "chính là, không gì khác"
+ ],
+ "id:ni-mo-kakawarazu": [
+  "〜にもかかわらず",
+  "mặc dù"
+ ],
+ "id:ni-atatte": [
+  "〜にあたって",
+  "nhân lúc bắt đầu việc lớn"
+ ],
+ "id:ni-oite-ni-okeru": [
+  "〜において / 〜における",
+  "tại, trong lĩnh vực"
+ ],
+ "id:ni-kakawarazu": [
+  "〜にかかわらず",
+  "bất kể"
+ ],
+ "id:ni-kakawaru": [
+  "〜にかかわる",
+  "liên quan, ảnh hưởng đến"
+ ],
+ "id:ni-tsuki": [
+  "〜につき",
+  "do, mỗi"
+ ],
+ "id:ni-mukete": [
+  "〜に向けて",
+  "hướng tới"
+ ],
+ "id:no-moto-de-no-moto-ni": [
+  "〜のもとで / 〜のもとに",
+  "dưới sự, trong điều kiện"
+ ],
+ "id:nuki-de-nuki-ni": [
+  "〜抜きで / 〜抜きに",
+  "bỏ qua, không có"
+ ],
+ "id:o-komete": [
+  "〜をこめて",
+  "gửi gắm vào"
+ ],
+ "id:o-chuushin-ni": [
+  "〜を中心に",
+  "lấy làm trung tâm"
+ ],
+ "id:o-moto-ni": [
+  "〜をもとに",
+  "dựa vào tư liệu"
+ ],
+ "id:o-towazu": [
+  "〜を問わず",
+  "không phân biệt"
+ ],
+ "id:o-hajime": [
+  "〜をはじめ",
+  "đứng đầu là, tiêu biểu là"
+ ],
+ "id:o-to-shite": [
+  "〜を〜として",
+  "lấy … làm"
+ ],
+ "id:ka-to-iu-to": [
+  "〜かというと",
+  "nếu hỏi có phải … thì"
+ ],
+ "id:ka-to-omottara-ka-to-omou-to": [
+  "〜かと思ったら / 〜かと思うと",
+  "vừa mới … đã"
+ ],
+ "id:ka-nai-ka-no-uchi-ni": [
+  "〜か〜ないかのうちに",
+  "vừa kịp hoặc chưa kịp … thì"
+ ],
+ "id:kiri": [
+  "〜きり",
+  "chỉ, kể từ đó đến giờ"
+ ],
+ "id:ge": [
+  "〜げ",
+  "có vẻ (biểu hiện)"
+ ],
+ "id:kko-nai": [
+  "〜っこない",
+  "không đời nào có thể"
+ ],
+ "id:dokoro-ka": [
+  "〜どころか",
+  "nói gì đến, trái lại"
+ ],
+ "id:dokoro-de-wa-nai": [
+  "〜どころではない",
+  "không phải lúc để"
+ ],
+ "id:to-wa-kagiranai": [
+  "〜とは限らない",
+  "không hẳn lúc nào cũng"
+ ],
+ "id:to-iu-mono-da": [
+  "〜というものだ",
+  "đúng là, lẽ ra phải"
+ ],
+ "id:to-iu-mono-de-wa-nai": [
+  "〜というものではない",
+  "không phải cứ … là"
+ ],
+ "id:to-itte-mo": [
+  "〜といっても",
+  "nói là … nhưng"
+ ],
+ "id:to-ieba-to-iu-to": [
+  "〜といえば / 〜というと",
+  "nhắc đến"
+ ],
+ "id:hoka-nai": [
+  "〜ほかない",
+  "không còn cách nào khác"
+ ],
+ "id:mai": [
+  "〜まい",
+  "quyết không, chắc không"
+ ],
+ "id:you-de-wa-nai-ka": [
+  "〜（よ）うではないか",
+  "chúng ta hãy cùng"
+ ],
+ "id:mo-kamawazu": [
+  "〜もかまわず",
+  "bất chấp, không màng"
+ ],
+ "id:jou": [
+  "〜上",
+  "về mặt, trên phương diện"
+ ],
+ "id:osore-ga-aru": [
+  "〜おそれがある",
+  "có nguy cơ"
+ ],
+ "id:sei-ka": [
+  "〜せいか",
+  "có lẽ do"
+ ],
+ "id:dake-atte-dake-ni": [
+  "〜だけあって / 〜だけに",
+  "quả đúng vì, chính vì"
+ ],
+ "id:dake-no-koto-wa-aru": [
+  "〜だけのことはある",
+  "quả không uổng"
+ ],
+ "id:tatoe-te-mo": [
+  "たとえ〜ても",
+  "dù cho"
+ ],
+ "id:yara-yara": [
+  "〜やら〜やら",
+  "hết … lại …"
+ ],
+ "id:zu-ni-sumu-naide-sumu": [
+  "〜ずに済む / 〜ないで済む",
+  "khỏi phải làm"
+ ],
+ "id:you-ni-yotte-wa": [
+  "〜ようによっては",
+  "tùy cách làm mà có thể"
+ ]
+}

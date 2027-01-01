@@ -1,0 +1,394 @@
+{
+ "id:ageru-kureru-morau": [
+  "あげる / くれる / もらう",
+  "cho người khác, cho mình, nhận"
+ ],
+ "id:te-ageru": [
+  "〜てあげる",
+  "làm giúp người khác"
+ ],
+ "id:te-kureru": [
+  "〜てくれる",
+  "ai đó làm giúp mình"
+ ],
+ "id:te-morau": [
+  "〜てもらう",
+  "được ai làm giúp"
+ ],
+ "id:te-kudasaru-te-itadaku": [
+  "〜てくださる / 〜ていただく",
+  "người khác làm giúp, được giúp (lịch sự)"
+ ],
+ "id:te-iku": [
+  "〜ていく",
+  "làm rồi đi, tiếp diễn về sau"
+ ],
+ "id:te-kuru": [
+  "〜てくる",
+  "làm rồi đến, thay đổi đến hiện tại"
+ ],
+ "id:te-shimau-chau": [
+  "〜てしまう / 〜ちゃう",
+  "làm xong, lỡ làm"
+ ],
+ "id:te-oku": [
+  "〜ておく",
+  "làm sẵn để chuẩn bị"
+ ],
+ "id:te-miru": [
+  "〜てみる",
+  "thử làm"
+ ],
+ "id:te-aru": [
+  "〜てある",
+  "đã được làm sẵn"
+ ],
+ "id:toki": [
+  "〜とき",
+  "khi"
+ ],
+ "id:aida-aida-ni": [
+  "〜間 / 〜間に",
+  "trong suốt hoặc tại một lúc trong khoảng"
+ ],
+ "id:sou-da-appearance": [
+  "〜そうだ",
+  "trông có vẻ, sắp"
+ ],
+ "id:sou-da-hearsay": [
+  "〜そうだ",
+  "nghe nói"
+ ],
+ "id:rashii": [
+  "〜らしい",
+  "nghe đâu, có lẽ"
+ ],
+ "id:you-da": [
+  "〜ようだ",
+  "dường như, giống như"
+ ],
+ "id:mitai": [
+  "〜みたい",
+  "có vẻ, giống như (thân mật)"
+ ],
+ "id:sugiru": [
+  "〜すぎる",
+  "quá mức"
+ ],
+ "id:kata": [
+  "〜方",
+  "cách làm"
+ ],
+ "id:chuu-juu": [
+  "〜中",
+  "đang trong, suốt"
+ ],
+ "id:tsumori": [
+  "〜つもり",
+  "dự định"
+ ],
+ "id:yotei": [
+  "〜予定",
+  "kế hoạch"
+ ],
+ "id:koto-ni-suru": [
+  "〜ことにする",
+  "tự quyết định"
+ ],
+ "id:koto-ni-naru": [
+  "〜ことになる",
+  "được quyết định, đi đến kết quả"
+ ],
+ "id:koto-ga-dekiru": [
+  "〜ことができる",
+  "có thể làm"
+ ],
+ "id:eru-rareru-potential": [
+  "〜える / 〜られる",
+  "thể khả năng"
+ ],
+ "id:reru-rareru-passive": [
+  "〜れる / 〜られる",
+  "thể bị động"
+ ],
+ "id:seru-saseru": [
+  "〜せる / 〜させる",
+  "bắt hoặc cho phép làm"
+ ],
+ "id:serareru-saserareru": [
+  "〜せられる / 〜させられる",
+  "bị bắt làm"
+ ],
+ "id:ou-you": [
+  "〜おう / 〜よう",
+  "rủ rê hoặc thể hiện ý chí"
+ ],
+ "id:you-to-omou": [
+  "〜(よ)うと思う",
+  "định làm"
+ ],
+ "id:e-ro": [
+  "〜え / 〜ろ",
+  "ra lệnh"
+ ],
+ "id:na-prohibition": [
+  "〜な",
+  "cấm làm"
+ ],
+ "id:nasai": [
+  "〜なさい",
+  "hãy làm (chỉ thị)"
+ ],
+ "id:ba": [
+  "〜ば",
+  "nếu (điều kiện)"
+ ],
+ "id:tara": [
+  "〜たら",
+  "nếu, sau khi"
+ ],
+ "id:nara": [
+  "〜なら",
+  "nếu là, nói đến"
+ ],
+ "id:to": [
+  "〜と",
+  "hễ … thì"
+ ],
+ "id:te-mo-de-mo": [
+  "〜ても / 〜でも",
+  "dù, ngay cả khi"
+ ],
+ "id:noni-although": [
+  "〜のに",
+  "mặc dù, thế mà"
+ ],
+ "id:noni-purpose": [
+  "〜のに",
+  "dùng vào việc, để làm"
+ ],
+ "id:node": [
+  "〜ので",
+  "vì, do"
+ ],
+ "id:te-reason": [
+  "〜て",
+  "nêu nguyên nhân dẫn đến kết quả"
+ ],
+ "id:shi": [
+  "〜し",
+  "liệt kê lý do"
+ ],
+ "id:kedo-keredomo": [
+  "〜けど / 〜けれども",
+  "nhưng, tuy"
+ ],
+ "id:tame-ni": [
+  "〜ために",
+  "để, vì mục đích"
+ ],
+ "id:you-ni": [
+  "〜ように",
+  "để đạt trạng thái mong muốn"
+ ],
+ "id:you-ni-suru": [
+  "〜ようにする",
+  "cố gắng duy trì"
+ ],
+ "id:you-ni-naru": [
+  "〜ようになる",
+  "dần có thể, trở nên"
+ ],
+ "id:te-hoshii": [
+  "〜てほしい",
+  "muốn người khác làm"
+ ],
+ "id:tagaru": [
+  "〜たがる",
+  "người khác tỏ ý muốn làm"
+ ],
+ "id:garu": [
+  "〜がる",
+  "biểu hiện cảm xúc ra ngoài"
+ ],
+ "id:kamo-shirenai": [
+  "〜かもしれない",
+  "có thể, biết đâu"
+ ],
+ "id:darou": [
+  "〜だろう",
+  "có lẽ, đúng không"
+ ],
+ "id:hazu-da": [
+  "〜はずだ",
+  "theo lẽ thì"
+ ],
+ "id:hazu-ga-nai": [
+  "〜はずがない",
+  "không thể nào"
+ ],
+ "id:n-desu-no-desu": [
+  "〜んです / 〜のです",
+  "giải thích hoàn cảnh"
+ ],
+ "id:ka-dou-ka": [
+  "〜かどうか",
+  "có … hay không"
+ ],
+ "id:ka-embedded-question": [
+  "〜か",
+  "đưa câu hỏi vào giữa câu"
+ ],
+ "id:to-omou": [
+  "〜と思う",
+  "tôi nghĩ rằng"
+ ],
+ "id:to-iu-say": [
+  "〜と言う",
+  "nói rằng"
+ ],
+ "id:shika-nai": [
+  "〜しか〜ない",
+  "chỉ có (kèm phủ định)"
+ ],
+ "id:bakari": [
+  "〜ばかり",
+  "toàn là, chỉ"
+ ],
+ "id:ta-bakari": [
+  "〜たばかり",
+  "vừa mới làm"
+ ],
+ "id:tokoro-da": [
+  "〜ところだ",
+  "sắp, đang hoặc vừa làm"
+ ],
+ "id:yasui-nikui": [
+  "〜やすい / 〜にくい",
+  "dễ làm, khó làm"
+ ],
+ "id:hajimeru-owaru-tsuzukeru": [
+  "〜始める / 〜終わる / 〜続ける",
+  "bắt đầu, kết thúc hoặc tiếp tục làm"
+ ],
+ "id:dasu": [
+  "〜出す",
+  "đột nhiên bắt đầu"
+ ],
+ "id:hodo-nai": [
+  "〜ほど〜ない",
+  "không bằng"
+ ],
+ "id:nakanaka-nai": [
+  "なかなか〜ない",
+  "mãi mà không"
+ ],
+ "id:zutsu": [
+  "〜ずつ",
+  "mỗi lần, mỗi người một lượng"
+ ],
+ "id:mo-emphasis": [
+  "〜も",
+  "đến tận, tới những"
+ ],
+ "id:made-ni": [
+  "〜までに",
+  "chậm nhất vào"
+ ],
+ "id:koto-ga-aru": [
+  "〜ことがある",
+  "đôi khi làm"
+ ],
+ "id:nai-to-ikenai-nakucha": [
+  "〜ないといけない / 〜なくちゃ",
+  "phải làm"
+ ],
+ "id:sasete-kudasai": [
+  "〜させてください",
+  "xin cho phép tôi"
+ ],
+ "id:sonkeigo": [
+  "尊敬語",
+  "lời tôn kính nâng người khác"
+ ],
+ "id:kenjougo": [
+  "謙譲語",
+  "lời khiêm nhường hạ mình"
+ ],
+ "id:o-ni-naru": [
+  "お〜になる",
+  "cách nói tôn kính về hành động"
+ ],
+ "id:o-suru": [
+  "お〜する",
+  "cách nói khiêm nhường về hành động"
+ ],
+ "id:de-gozaimasu": [
+  "〜でございます",
+  "là (rất lịch sự)"
+ ],
+ "id:te-mo-kamawanai": [
+  "〜ても構わない",
+  "có làm cũng không sao"
+ ],
+ "id:no-koto-nominalizer": [
+  "〜の / 〜こと",
+  "biến cụm động từ thành danh từ"
+ ],
+ "id:ba-yokatta": [
+  "〜ばよかった",
+  "giá mà đã làm"
+ ],
+ "id:tara-dou": [
+  "〜たらどう",
+  "làm thử thì sao?"
+ ],
+ "id:hou-ga-ii": [
+  "〜ほうがいい",
+  "nên làm"
+ ],
+ "id:toka-toka": [
+  "〜とか〜とか",
+  "kể vài ví dụ"
+ ],
+ "id:nado": [
+  "〜など",
+  "vân vân, chẳng hạn"
+ ],
+ "id:de-mo-suggestion": [
+  "〜でも",
+  "gợi ý một lựa chọn"
+ ],
+ "id:sa": [
+  "〜さ",
+  "biến tính từ thành danh từ chỉ mức độ"
+ ],
+ "id:me": [
+  "〜目",
+  "thứ tự"
+ ],
+ "id:oki-ni": [
+  "〜おきに",
+  "cách mỗi khoảng"
+ ],
+ "id:ku-suru-ni-suru": [
+  "〜くする / 〜にする",
+  "làm cho trở nên"
+ ],
+ "id:ga-suru": [
+  "〜がする",
+  "cảm nhận mùi, vị hoặc âm thanh"
+ ],
+ "id:kana-kashira": [
+  "〜かな / 〜かしら",
+  "tự hỏi không biết"
+ ],
+ "id:te-kuremasen-ka-te-itadakemasen-ka": [
+  "〜てくれませんか / 〜ていただけませんか",
+  "có thể làm giúp tôi không?"
+ ],
+ "id:naide": [
+  "〜ないで",
+  "không làm mà, đừng làm"
+ ]
+}

@@ -13,6 +13,7 @@ for(const n of [5,4,3,2]){
   console.log(n,type,rows.length)
  }
 }
+require('./localize.cjs')(db)
 const xml=require('zlib').gunzipSync(read('strokes.gz')).toString()
 const strokes={}
 for(const [,id,body] of xml.matchAll(/<kanji id="kvg:kanji_([a-f0-9]+)">([\s\S]*?)<\/kanji>/g)){

@@ -14,7 +14,7 @@ function browse(l = filter) {
       .join('')
   view(
     2,
-    `<h2>Thư viện thẻ</h2><small>Nghĩa và ví dụ trong bộ N5–N2 dùng tiếng Anh. Phân cấp tham khảo.</small><div class="row"><select aria-label="Cấp" onchange="browse(this.value)">${options(['Kana', 'N5', 'N4', 'N3', 'N2'], l)}</select><select aria-label="Nhóm" onchange="kind=this.value;list()">${options(Object.keys(db[l]), kind)}</select></div><input id="query" oninput="list()" placeholder="Tìm trong nhóm này…"><div id="list"></div>`,
+    `<h2>Thư viện thẻ</h2><small>Đang Việt hóa từng nhóm thẻ. Phân cấp tham khảo.</small><div class="row"><select aria-label="Cấp" onchange="browse(this.value)">${options(['Kana', 'N5', 'N4', 'N3', 'N2'], l)}</select><select aria-label="Nhóm" onchange="kind=this.value;list()">${options(Object.keys(db[l]), kind)}</select></div><input id="query" oninput="list()" placeholder="Tìm trong nhóm này…"><div id="list"></div>`,
   )
   list()
 }

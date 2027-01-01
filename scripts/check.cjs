@@ -23,6 +23,7 @@ const assert = require('node:assert/strict')
     await p.screenshot({ path: '.tools/mobile.png' })
     console.log(
       await p.evaluate(() => {
+        if(db.N5.vocab[0][2]!=='gặp'||db.N4.vocab[4][2]!=='hợp, khớp'||!db.N2.grammar[0][3].includes('danh từ'))throw Error('Vietnamese decks')
         const keys = new Set()
         for (let day = 1; day <= 238; day++) {
           state.day = day

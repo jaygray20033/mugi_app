@@ -1,0 +1,326 @@
+{
+ "id:wa": [
+  "〜は",
+  "đánh dấu chủ đề"
+ ],
+ "id:ga-subject": [
+  "〜が",
+  "đánh dấu chủ ngữ hoặc thông tin mới"
+ ],
+ "id:o": [
+  "〜を",
+  "đánh dấu đối tượng của hành động"
+ ],
+ "id:ni-time": [
+  "〜に",
+  "mốc thời gian"
+ ],
+ "id:ni-destination": [
+  "〜に",
+  "đích đến"
+ ],
+ "id:ni-location": [
+  "〜に",
+  "nơi tồn tại"
+ ],
+ "id:ni-indirect-object": [
+  "〜に",
+  "người nhận tác động"
+ ],
+ "id:ni-frequency": [
+  "〜に",
+  "tần suất trong một khoảng"
+ ],
+ "id:e": [
+  "〜へ",
+  "hướng di chuyển"
+ ],
+ "id:de-place": [
+  "〜で",
+  "nơi diễn ra hành động"
+ ],
+ "id:de-means": [
+  "〜で",
+  "phương tiện, cách thức"
+ ],
+ "id:to-and": [
+  "〜と",
+  "và (liệt kê đủ)"
+ ],
+ "id:to-with": [
+  "〜と",
+  "cùng với"
+ ],
+ "id:ya": [
+  "〜や",
+  "liệt kê một số ví dụ"
+ ],
+ "id:ka-or": [
+  "〜か",
+  "hoặc"
+ ],
+ "id:mo": [
+  "〜も",
+  "cũng"
+ ],
+ "id:no": [
+  "〜の",
+  "sở hữu, quan hệ giữa hai danh từ"
+ ],
+ "id:kara-from": [
+  "〜から",
+  "từ, bắt đầu ở"
+ ],
+ "id:made": [
+  "〜まで",
+  "đến, cho đến khi"
+ ],
+ "id:ka-question": [
+  "〜か",
+  "đánh dấu câu hỏi"
+ ],
+ "id:ne": [
+  "〜ね",
+  "nhỉ, nhé (tìm sự đồng tình)"
+ ],
+ "id:yo": [
+  "〜よ",
+  "đấy (báo cho người nghe)"
+ ],
+ "id:yori": [
+  "〜より",
+  "hơn, so với"
+ ],
+ "id:no-hou-ga-yori": [
+  "〜の方が〜より",
+  "A hơn B về một mặt"
+ ],
+ "id:to-to-dochira-ga": [
+  "〜と〜とどちらが",
+  "giữa hai lựa chọn thì cái nào"
+ ],
+ "id:no-naka-de-ga-ichiban": [
+  "〜の中で〜が一番",
+  "nhất trong một nhóm"
+ ],
+ "id:desu": [
+  "〜です",
+  "là (lịch sự)"
+ ],
+ "id:da": [
+  "〜だ",
+  "là (thân mật)"
+ ],
+ "id:de-wa-arimasen-ja-nai": [
+  "〜ではありません / 〜じゃない",
+  "không phải"
+ ],
+ "id:deshita": [
+  "〜でした",
+  "đã là, từng là"
+ ],
+ "id:masu": [
+  "〜ます",
+  "đuôi động từ lịch sự"
+ ],
+ "id:masen": [
+  "〜ません",
+  "không làm (lịch sự)"
+ ],
+ "id:mashita": [
+  "〜ました",
+  "đã làm (lịch sự)"
+ ],
+ "id:masen-deshita": [
+  "〜ませんでした",
+  "đã không làm (lịch sự)"
+ ],
+ "id:nai": [
+  "〜ない",
+  "không làm (dạng ngắn)"
+ ],
+ "id:ta": [
+  "〜た",
+  "đã làm (dạng ngắn)"
+ ],
+ "id:mashou": [
+  "〜ましょう",
+  "hãy cùng làm"
+ ],
+ "id:mashou-ka": [
+  "〜ましょうか",
+  "để tôi làm nhé, cùng làm nhé?"
+ ],
+ "id:masen-ka": [
+  "〜ませんか",
+  "mời cùng làm"
+ ],
+ "id:tai": [
+  "〜たい",
+  "muốn làm"
+ ],
+ "id:ga-hoshii": [
+  "〜がほしい",
+  "muốn có"
+ ],
+ "id:o-kudasai": [
+  "〜をください",
+  "xin cho tôi"
+ ],
+ "id:te-kudasai": [
+  "〜てください",
+  "xin hãy làm"
+ ],
+ "id:naide-kudasai": [
+  "〜ないでください",
+  "xin đừng làm"
+ ],
+ "id:te-mo-ii": [
+  "〜てもいい",
+  "được phép làm"
+ ],
+ "id:te-wa-ikenai": [
+  "〜てはいけない",
+  "không được làm"
+ ],
+ "id:nakereba-naranai-nakute-wa-ikenai": [
+  "〜なければならない / 〜なくてはいけない",
+  "phải làm"
+ ],
+ "id:nakute-mo-ii": [
+  "〜なくてもいい",
+  "không cần làm"
+ ],
+ "id:te-iru": [
+  "〜ている",
+  "đang làm hoặc ở trạng thái"
+ ],
+ "id:te": [
+  "〜て",
+  "nối các hành động"
+ ],
+ "id:te-kara": [
+  "〜てから",
+  "sau khi làm xong"
+ ],
+ "id:tari-tari-suru": [
+  "〜たり〜たりする",
+  "liệt kê vài hoạt động tiêu biểu"
+ ],
+ "id:ta-koto-ga-aru": [
+  "〜たことがある",
+  "đã từng làm"
+ ],
+ "id:mae-ni": [
+  "〜前に",
+  "trước khi"
+ ],
+ "id:ato-de": [
+  "〜後で",
+  "sau khi"
+ ],
+ "id:nagara": [
+  "〜ながら",
+  "vừa làm việc này vừa làm việc kia"
+ ],
+ "id:ni-iku": [
+  "〜に行く",
+  "đi để làm gì"
+ ],
+ "id:ga-suki-ga-kirai": [
+  "〜が好き / 〜が嫌い",
+  "thích hoặc ghét"
+ ],
+ "id:ga-jouzu-ga-heta": [
+  "〜が上手 / 〜が下手",
+  "giỏi hoặc kém"
+ ],
+ "id:ga-aru-ga-iru": [
+  "〜がある / 〜がいる",
+  "có vật hoặc có người, con vật"
+ ],
+ "id:kara-reason": [
+  "〜から",
+  "vì, do"
+ ],
+ "id:ga-but": [
+  "〜が",
+  "nhưng"
+ ],
+ "id:deshou": [
+  "〜でしょう",
+  "có lẽ, phải không?"
+ ],
+ "id:ku-naru-ni-naru": [
+  "〜くなる / 〜になる",
+  "trở nên"
+ ],
+ "id:ni-suru": [
+  "〜にする",
+  "chọn, quyết định lấy"
+ ],
+ "id:mada-te-inai": [
+  "まだ〜ていない",
+  "vẫn chưa làm"
+ ],
+ "id:mou-ta": [
+  "もう〜た",
+  "đã làm rồi"
+ ],
+ "id:amari-nai": [
+  "あまり〜ない",
+  "không … lắm"
+ ],
+ "id:zenzen-nai": [
+  "全然〜ない",
+  "hoàn toàn không"
+ ],
+ "id:dake": [
+  "〜だけ",
+  "chỉ"
+ ],
+ "id:kurai-gurai": [
+  "〜くらい / 〜ぐらい",
+  "khoảng (số lượng)"
+ ],
+ "id:goro": [
+  "〜ごろ",
+  "khoảng (thời điểm)"
+ ],
+ "id:nani-mo-nai-dare-mo-nai": [
+  "何も〜ない / 誰も〜ない",
+  "không gì cả, không ai cả"
+ ],
+ "id:nani-ka-dare-ka-doko-ka": [
+  "何か / 誰か / どこか",
+  "gì đó, ai đó, đâu đó"
+ ],
+ "id:kore-sore-are-dore": [
+  "これ / それ / あれ / どれ",
+  "cái này, đó, kia, nào"
+ ],
+ "id:kono-sono-ano-dono": [
+  "この / その / あの / どの",
+  "này, đó, kia, nào trước danh từ"
+ ],
+ "id:koko-soko-asoko-doko": [
+  "ここ / そこ / あそこ / どこ",
+  "ở đây, đó, kia, đâu"
+ ],
+ "id:ku-nai-katta-ku-nakatta": [
+  "〜くない / 〜かった / 〜くなかった",
+  "phủ định, quá khứ và phủ định quá khứ của tính từ い"
+ ],
+ "id:na-na-adjective": [
+  "〜な（na-adjective）",
+  "nối tính từ な với danh từ"
+ ],
+ "id:kute-de": [
+  "〜くて / 〜で",
+  "nối các đặc điểm"
+ ],
+ "id:to-iu-named": [
+  "〜という",
+  "có tên là"
+ ]
+}
