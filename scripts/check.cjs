@@ -24,6 +24,9 @@ const assert = require('node:assert/strict')
     console.log(
       await p.evaluate(() => {
         if(db.N5.vocab[0][2]!=='gặp'||db.N4.vocab[4][2]!=='hợp, khớp'||!db.N2.grammar[0][3].includes('danh từ'))throw Error('Vietnamese decks')
+        for(const l of ['N5','N4','N3','N2']){
+          if(db[l].kanji.some(r=>!r[4].includes(r[0])||!r[5]||!rubyText(r[8]).includes('<rt>')))throw Error('kanji examples')
+        }
         const keys = new Set()
         for (let day = 1; day <= 238; day++) {
           state.day = day

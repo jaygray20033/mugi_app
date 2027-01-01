@@ -34,4 +34,24 @@ function translateDeck(db){
   }
  }
 }
-module.exports=translateDeck
+// Prefer a short compound over the isolated character.
+function addKanjiWords(db) {
+ const extra=[
+  ['諸国','しょこく','các nước'],['翌日','よくじつ','ngày hôm sau'],
+  ['一兆','いっちょう','một nghìn tỷ'],['宮殿','きゅうでん','cung điện'],
+  ['一冊','いっさつ','một quyển'],['一匹','いっぴき','một con vật nhỏ'],
+  ['一隻','いっせき','một chiếc tàu'],['伺う','うかがう','hỏi, ghé thăm (khiêm nhường)']
+ ]
+ const words=Object.values(db).flatMap(s=>s.vocab).concat(extra)
+ for(const {kanji} of Object.values(db)){
+  for(const row of kanji){
+   const candidates=words.filter(x=>x[0].includes(row[0]))
+   const word=candidates.find(x=>x[0].length===2)||candidates.find(x=>x[0].length>1)||candidates[0]
+   assert.ok(word,row[0])
+   row[4]=word[0]
+   row[5]=word[2]
+   row[8]='{'+word[0]+'|'+word[1]+'}'
+  }
+ }
+}
+module.exports=(db)=>{translateDeck(db);addKanjiWords(db)}

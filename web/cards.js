@@ -62,7 +62,7 @@ function card(i) {
  ${button('▶ Nghe', 'say(target())')} ${button('Luyện nói', 'speak(target())')}
  <p><small>Micro có thể dùng dịch vụ mạng. Chỉ so bản chép lời.</small></p>
  ${recall()} ${button('Lật thẻ', 'reveal()', 'primary')}
- <div id="answer" hidden><div class="jp">${esc(read)}</div><strong>${esc(def)}</strong><p>${esc(note)}</p>${example ? `<div class="soft"><div class="jp">${esc(example)}</div>${esc(en)} ${id ? '· Tatoeba #' + esc(id) : ''}<br>${button('Nghe câu', 'say(all[deck[pos]][4])')}</div>` : ''}
+ <div id="answer" hidden><div class="jp">${esc(read)}</div><strong>${esc(def)}</strong><p>${esc(note)}</p>${example ? `<div class="soft"><div class="jp">${rubyText(all[deck[i]][8]||example)}</div>${esc(en)} ${id ? '· Tatoeba #' + esc(id) : ''}<br>${button('Nghe ví dụ', 'say(all[deck[pos]][4])')}</div>` : ''}
  <div class="row">${button('Chưa nhớ', 'rate(false)')}${button('Đã nhớ', 'rate(true)', 'primary')}</div></div></article>
  ${chars.length ? `<article class="center"><h2>Luyện nét</h2>${chars.map((c) => button(c, `pad('${c}')`)).join(' ')}<div id="ink"></div></article>` : ''}`,
   )
@@ -139,4 +139,8 @@ function rate(ok) {
   }
   save()
   card(pos + 1)
+}
+
+function rubyText(text){
+ return esc(text).replace(/\{([^{}|]+)\|([^{}|]+)\}/g,'<ruby>$1<rt>$2</rt></ruby>')
 }
