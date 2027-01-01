@@ -6926,493 +6926,493 @@
  ],
  "N4-grammar-id:ageru-kureru-morau": [
   "{私|わたし}は{弟|おとうと}に{古|ふる}いゲームをあげた。",
-  "Tôi đã đưa trò chơi cũ cho em trai tôi.",
-  "mt"
+  "Tôi đã cho em trai trò chơi cũ của mình.",
+  "edited"
  ],
  "N4-grammar-id:te-ageru": [
   "{妹|いもうと}の{宿題|しゅくだい}を{手伝|てつだ}ってあげました。",
-  "Tôi giúp em gái tôi làm bài tập về nhà.",
-  "mt"
+  "Tôi đã giúp em gái làm bài tập về nhà.",
+  "edited"
  ],
  "N4-grammar-id:te-kureru": [
   "{友達|ともだち}が{引|ひ}っ{越|こ}しを{手伝|てつだ}ってくれた。",
-  "Một người bạn đã giúp tôi chuyển đi.",
-  "mt"
+  "Bạn tôi đã giúp tôi chuyển nhà.",
+  "edited"
  ],
  "N4-grammar-id:te-morau": [
   "{先輩|せんぱい}にレポートを{見|み}てもらった。",
-  "Tôi đã nhờ anh chị khóa trên xem giúp báo cáo.",
+  "Tôi đã nhờ một anh chị khóa trên xem giúp báo cáo.",
   "edited"
  ],
  "N4-grammar-id:te-kudasaru-te-itadaku": [
   "{先生|せんせい}が{私|わたし}の{作文|さくぶん}を{直|なお}してくださいました。",
-  "Cô giáo tử tế sửa bài luận văn của tôi.",
-  "mt"
+  "Thầy cô đã sửa bài văn giúp tôi.",
+  "edited"
  ],
  "N4-grammar-id:te-iku": [
   "{雨|あめ}が{降|ふ}りそうだから、{傘|かさ}を{持|も}っていきます。",
-  "Có vẻ như trời mưa, nên tôi sẽ lấy một cây dù.",
-  "mt"
+  "Trời có vẻ sắp mưa nên tôi sẽ mang ô theo.",
+  "edited"
  ],
  "N4-grammar-id:te-kuru": [
   "ちょっとコンビニに{行|い}ってきます。",
-  "Tôi chỉ đến cửa hàng tạp hóa.",
-  "mt"
+  "Tôi ra cửa hàng tiện lợi một lát rồi về.",
+  "edited"
  ],
  "N4-grammar-id:te-shimau-chau": [
   "{電車|でんしゃ}に{傘|かさ}を{忘|わす}れてしまいました。",
-  "Tôi để quên ô trên xe lửa.",
-  "mt"
+  "Tôi lỡ để quên ô trên tàu điện.",
+  "edited"
  ],
  "N4-grammar-id:te-oku": [
   "{旅行|りょこう}の{前|まえ}に、ホテルを{予約|よやく}しておきます。",
-  "Tôi sẽ đặt phòng khách sạn trước chuyến đi.",
-  "mt"
+  "Trước chuyến đi tôi sẽ đặt sẵn khách sạn.",
+  "edited"
  ],
  "N4-grammar-id:te-miru": [
   "このシャツ、{着|き}てみてもいいですか。",
-  "Tôi mặc áo này được không?",
-  "mt"
+  "Tôi mặc thử chiếc áo này được không?",
+  "edited"
  ],
  "N4-grammar-id:te-aru": [
   "{入|い}り{口|ぐち}に{地図|ちず}がはってあります。",
-  "Có một tấm bản đồ treo ở lối vào.",
-  "mt"
+  "Ở lối vào có dán sẵn bản đồ.",
+  "edited"
  ],
  "N4-grammar-id:toki": [
   "{子|こ}どものとき、よく{川|かわ}で{泳|およ}ぎました。",
-  "Khi còn nhỏ, tôi thường bơi dưới sông.",
-  "mt"
+  "Hồi nhỏ tôi thường bơi ở sông.",
+  "edited"
  ],
  "N4-grammar-id:aida-aida-ni": [
   "{夏休|なつやす}みの{間|あいだ}、{祖父|そふ}の{家|いえ}にいました。",
-  "Tôi ở nhà ông tôi trong kỳ nghỉ hè.",
-  "mt"
+  "Suốt kỳ nghỉ hè tôi ở nhà ông.",
+  "edited"
  ],
  "N4-grammar-id:sou-da-appearance": [
   "そのカレー、{辛|から}そうだね。",
-  "Món cà ri đó có vẻ cay.",
-  "mt"
+  "Món cà ri đó trông cay nhỉ.",
+  "edited"
  ],
  "N4-grammar-id:sou-da-hearsay": [
   "{天気|てんき}{予報|よほう}では、{明日|あした}は{雪|ゆき}が{降|ふ}るそうです。",
-  "Dự báo thời tiết nói ngày mai tuyết sẽ rơi.",
-  "mt"
+  "Theo dự báo thời tiết, nghe nói ngày mai tuyết sẽ rơi.",
+  "edited"
  ],
  "N4-grammar-id:rashii": [
   "{駅|えき}の{近|ちか}くに{新|あたら}しいカフェができたらしい。",
-  "Hình như quán cà phê mới đã mở gần trạm.",
-  "mt"
+  "Hình như có quán cà phê mới mở gần ga.",
+  "edited"
  ],
  "N4-grammar-id:you-da": [
   "{誰|だれ}もいないようですね。",
-  "Có vẻ như không có ai ở đây.",
-  "mt"
+  "Hình như không có ai nhỉ.",
+  "edited"
  ],
  "N4-grammar-id:mitai": [
   "{隣|となり}の{部屋|へや}に{誰|だれ}か{来|き}たみたい。",
-  "Có vẻ như có ai đó đã đến phòng bên cạnh.",
-  "mt"
+  "Có vẻ ai đó vừa đến phòng bên.",
+  "edited"
  ],
  "N4-grammar-id:sugiru": [
   "ゆうべ{飲|の}みすぎて、{頭|あたま}が{痛|いた}い。",
-  "Tối qua tôi uống nhiều quá, và giờ tôi bị nhức đầu.",
-  "mt"
+  "Tối qua tôi uống quá nhiều nên giờ đau đầu.",
+  "edited"
  ],
  "N4-grammar-id:kata": [
   "この{機械|きかい}の{使|つか}い{方|かた}を{教|おし}えてください。",
-  "Làm ơn chỉ cho tôi cách sử dụng cái máy này.",
-  "mt"
+  "Xin chỉ tôi cách dùng chiếc máy này.",
+  "edited"
  ],
  "N4-grammar-id:chuu-juu": [
   "{父|ちち}は{今|いま}、{電話|でんわ}{中|ちゅう}です。",
-  "Bố tôi đang gọi điện thoại.",
-  "mt"
+  "Bố tôi đang nghe điện thoại.",
+  "edited"
  ],
  "N4-grammar-id:tsumori": [
   "{夏休|なつやす}みは{北海道|ほっかいどう}を{旅行|りょこう}するつもりです。",
-  "Tôi định đi vòng quanh Hokkaido trong kỳ nghỉ hè.",
-  "mt"
+  "Kỳ nghỉ hè tôi định đi du lịch Hokkaidō.",
+  "edited"
  ],
  "N4-grammar-id:yotei": [
   "{来月|らいげつ}、{大阪|おおさか}に{引|ひ}っ{越|こ}す{予定|よてい}です。",
-  "Tôi sẽ chuyển tới Osaka vào tháng tới.",
-  "mt"
+  "Tôi dự kiến chuyển đến Osaka tháng sau.",
+  "edited"
  ],
  "N4-grammar-id:koto-ni-suru": [
   "{健康|けんこう}のために、{毎朝|まいあさ}{歩|ある}くことにした。",
-  "Tôi quyết định đi bộ mỗi sáng để khỏe mạnh.",
-  "mt"
+  "Vì sức khỏe, tôi quyết định đi bộ mỗi sáng.",
+  "edited"
  ],
  "N4-grammar-id:koto-ni-naru": [
   "{来年|らいねん}の{春|はる}から、{名古屋|なごや}の{店|みせ}で{働|はたら}くことになりました。",
-  "Đã quyết định là tôi sẽ làm việc ở cửa hàng bánh Nagoya từ mùa xuân tới.",
-  "mt"
+  "Tôi được sắp xếp làm ở cửa hàng tại Nagoya từ mùa xuân năm sau.",
+  "edited"
  ],
  "N4-grammar-id:koto-ga-dekiru": [
   "この{図書館|としょかん}では、{本|ほん}を{二|に}{週間|しゅうかん}{借|か}りることができます。",
-  "Ở thư viện này, bạn có thể mượn sách trong hai tuần.",
-  "mt"
+  "Ở thư viện này có thể mượn sách trong hai tuần.",
+  "edited"
  ],
  "N4-grammar-id:eru-rareru-potential": [
   "{私|わたし}は{漢字|かんじ}が{二|に}{百|ひゃく}ぐらい{読|よ}めます。",
-  "Tôi có thể đọc khoảng 200kji.",
-  "mt"
+  "Tôi đọc được khoảng hai trăm chữ Hán.",
+  "edited"
  ],
  "N4-grammar-id:reru-rareru-passive": [
   "{先生|せんせい}に{作文|さくぶん}をほめられました。",
-  "Bài luận của tôi được giáo viên khen ngợi.",
-  "mt"
+  "Tôi được giáo viên khen bài văn.",
+  "edited"
  ],
  "N4-grammar-id:seru-saseru": [
   "{母|はは}は{毎日|まいにち}{弟|おとうと}に{野菜|やさい}を{食|た}べさせる。",
-  "Mẹ tôi bắt em trai tôi ăn rau mỗi ngày.",
-  "mt"
+  "Ngày nào mẹ cũng bắt em trai tôi ăn rau.",
+  "edited"
  ],
  "N4-grammar-id:serareru-saserareru": [
   "{子|こ}どものころ、{母|はは}に{毎日|まいにち}ピアノを{練習|れんしゅう}させられた。",
-  "Khi tôi còn nhỏ, mẹ bắt tôi tập đàn piano mỗi ngày.",
-  "mt"
+  "Hồi nhỏ ngày nào tôi cũng bị mẹ bắt tập đàn dương cầm.",
+  "edited"
  ],
  "N4-grammar-id:ou-you": [
   "{疲|つか}れたね。{少|すこ}し{休|やす}もう。",
-  "Nghỉ một chút đi.",
-  "mt"
+  "Mệt rồi nhỉ. Nghỉ một chút đi.",
+  "edited"
  ],
  "N4-grammar-id:you-to-omou": [
   "{今年|ことし}の{夏|なつ}は{海|うみ}に{行|い}こうと{思|おも}っています。",
-  "Tôi đang nghĩ tới việc ra biển hè này.",
-  "mt"
+  "Hè này tôi đang định đi biển.",
+  "edited"
  ],
  "N4-grammar-id:e-ro": [
   "{早|はや}く{起|お}きろ！{遅刻|ちこく}するぞ。",
-  "Đứng dậy đi, anh sẽ trễ đấy.",
-  "mt"
+  "Dậy mau! Sắp muộn rồi đấy.",
+  "edited"
  ],
  "N4-grammar-id:na-prohibition": [
   "{危|あぶ}ないから、この{川|かわ}では{泳|およ}ぐな。",
-  "Nguy hiểm lắm, nên đừng bơi ở dòng sông này.",
-  "mt"
+  "Nguy hiểm lắm, đừng bơi ở sông này.",
+  "edited"
  ],
  "N4-grammar-id:nasai": [
   "もう{九|く}{時|じ}よ。{早|はや}く{寝|ね}なさい。",
-  "Đã chín giờ rồi, đi ngủ đi.",
-  "mt"
+  "Chín giờ rồi đấy. Mau đi ngủ đi.",
+  "edited"
  ],
  "N4-grammar-id:ba": [
   "この{道|みち}をまっすぐ{行|い}けば、{駅|えき}に{着|つ}きます。",
-  "Nếu anh đi thẳng theo con đường này, anh sẽ tới nhà ga.",
-  "mt"
+  "Nếu cứ đi thẳng đường này thì sẽ tới ga.",
+  "edited"
  ],
  "N4-grammar-id:tara": [
   "{駅|えき}に{着|つ}いたら、{電話|でんわ}してください。",
-  "Hãy gọi cho tôi khi anh đến nhà ga.",
-  "mt"
+  "Khi đến ga, hãy gọi điện cho tôi.",
+  "edited"
  ],
  "N4-grammar-id:nara": [
   "{京都|きょうと}へ{行|い}くなら、{秋|あき}がいいですよ。",
-  "Nếu anh định đi Kyoto, mùa thu là thời điểm tốt.",
-  "mt"
+  "Nếu đi Kyōto thì nên đi vào mùa thu đấy.",
+  "edited"
  ],
  "N4-grammar-id:to": [
   "このボタンを{押|お}すと、お{茶|ちゃ}が{出|で}ます。",
-  "Khi bạn bấm cái nút này, trà sẽ ra.",
-  "mt"
+  "Cứ nhấn nút này là trà chảy ra.",
+  "edited"
  ],
  "N4-grammar-id:te-mo-de-mo": [
   "{雨|あめ}が{降|ふ}っても、{試合|しあい}はあります。",
-  "Cho dù trời mưa, trò chơi vẫn tiếp tục.",
-  "mt"
+  "Dù trời mưa, trận đấu vẫn diễn ra.",
+  "edited"
  ],
  "N4-grammar-id:noni-although": [
   "{一生懸命|いっしょうけんめい}{勉強|べんきょう}したのに、{試験|しけん}に{落|お}ちてしまった。",
-  "Mặc dù học rất chăm chỉ, nhưng tôi đã thi rớt.",
-  "mt"
+  "Tôi đã học rất chăm chỉ mà vẫn trượt kỳ thi.",
+  "edited"
  ],
  "N4-grammar-id:noni-purpose": [
   "このかばんは{旅行|りょこう}に{行|い}くのに{便利|べんり}です。",
-  "Cái túi này dùng để đi du lịch.",
-  "mt"
+  "Chiếc túi này tiện cho việc đi du lịch.",
+  "edited"
  ],
  "N4-grammar-id:node": [
   "{頭|あたま}が{痛|いた}いので、{今日|きょう}は{早|はや}く{帰|かえ}ります。",
-  "Tôi bị đau đầu, nên hôm nay tôi về nhà sớm.",
-  "mt"
+  "Vì đau đầu nên hôm nay tôi sẽ về sớm.",
+  "edited"
  ],
  "N4-grammar-id:te-reason": [
   "ニュースを{聞|き}いて、びっくりしました。",
-  "Tôi ngạc nhiên khi nghe tin tức.",
-  "mt"
+  "Nghe tin đó tôi rất ngạc nhiên.",
+  "edited"
  ],
  "N4-grammar-id:shi": [
   "この{部屋|へや}は{広|ひろ}いし、{駅|えき}から{近|ちか}いし、とても{気|き}に{入|い}っています。",
-  "Căn hộ này rộng rãi và gần nhà ga, nên tôi rất thích.",
-  "mt"
+  "Phòng này vừa rộng vừa gần ga nên tôi rất thích.",
+  "edited"
  ],
  "N4-grammar-id:kedo-keredomo": [
   "この{店|みせ}は{高|たか}いけど、おいしい。",
-  "Nơi này đắt lắm, nhưng thức ăn ngon lắm.",
-  "mt"
+  "Quán này đắt nhưng ngon.",
+  "edited"
  ],
  "N4-grammar-id:tame-ni": [
   "{日本|にほん}の{大学|だいがく}に{入|はい}るために、{毎日|まいにち}{勉強|べんきょう}しています。",
-  "Tôi học mỗi ngày để vào trường đại học Nhật Bản.",
-  "mt"
+  "Tôi học mỗi ngày để vào đại học ở Nhật.",
+  "edited"
  ],
  "N4-grammar-id:you-ni": [
   "{後|うし}ろの{人|ひと}にも{聞|き}こえるように、{大|おお}きな{声|こえ}で{話|はな}してください。",
-  "Xin hãy nói lớn tiếng để mọi người ở phía sau cũng nghe thấy.",
-  "mt"
+  "Xin nói to để cả những người phía sau cũng nghe thấy.",
+  "edited"
  ],
  "N4-grammar-id:you-ni-suru": [
   "{毎日|まいにち}{野菜|やさい}を{食|た}べるようにしています。",
-  "Mỗi ngày tôi đều ăn rau.",
-  "mt"
+  "Tôi cố gắng ăn rau mỗi ngày.",
+  "edited"
  ],
  "N4-grammar-id:you-ni-naru": [
   "{練習|れんしゅう}して、{自転車|じてんしゃ}に{乗|の}れるようになりました。",
-  "Sau khi tập thể dục, tôi có thể đi xe đạp.",
-  "mt"
+  "Sau khi luyện tập tôi đã biết đi xe đạp.",
+  "edited"
  ],
  "N4-grammar-id:te-hoshii": [
   "もう{少|すこ}しゆっくり{話|はな}してほしいです。",
-  "Tôi muốn anh nói chậm hơn một chút.",
-  "mt"
+  "Tôi muốn bạn nói chậm hơn một chút.",
+  "edited"
  ],
  "N4-grammar-id:tagaru": [
   "{子|こ}どもたちは{外|そと}で{遊|あそ}びたがっている。",
-  "Bọn trẻ muốn ra ngoài chơi.",
-  "mt"
+  "Bọn trẻ tỏ vẻ muốn ra ngoài chơi.",
+  "edited"
  ],
  "N4-grammar-id:garu": [
   "{妹|いもうと}は{暗|くら}い{所|ところ}を{怖|こわ}がる。",
-  "Em gái tôi sợ những nơi tối tăm.",
-  "mt"
+  "Em gái tôi sợ chỗ tối.",
+  "edited"
  ],
  "N4-grammar-id:kamo-shirenai": [
   "{午後|ごご}から{雨|あめ}が{降|ふ}るかもしれません。",
-  "Trời có thể mưa vào buổi chiều.",
-  "mt"
+  "Từ chiều có thể trời sẽ mưa.",
+  "edited"
  ],
  "N4-grammar-id:darou": [
   "{明日|あした}はたぶん{晴|は}れるだろう。",
-  "Ngày mai trời sẽ nắng.",
-  "mt"
+  "Có lẽ ngày mai trời sẽ nắng.",
+  "edited"
  ],
  "N4-grammar-id:hazu-da": [
   "{荷物|にもつ}は{明日|あした}{届|とど}くはずです。",
-  "Ngày mai gói hàng sẽ đến.",
-  "mt"
+  "Theo dự kiến, ngày mai hàng sẽ đến.",
+  "edited"
  ],
  "N4-grammar-id:hazu-ga-nai": [
   "あんなにまじめな{人|ひと}がうそをつくはずがない。",
-  "Không đời nào một người có thể nói dối một cách chân thành như vậy.",
-  "mt"
+  "Người nghiêm túc như thế chắc chắn không nói dối đâu.",
+  "edited"
  ],
  "N4-grammar-id:n-desu-no-desu": [
   "どうしたんですか。{顔色|かおいろ}が{悪|わる}いですよ。",
-  "Sao vậy?",
-  "mt"
+  "Bạn sao thế? Sắc mặt bạn không tốt lắm.",
+  "edited"
  ],
  "N4-grammar-id:ka-dou-ka": [
   "{明日|あした}{行|い}けるかどうか、まだ{分|わ}かりません。",
-  "Tôi vẫn chưa biết ngày mai tôi có thể đi không.",
-  "mt"
+  "Tôi vẫn chưa biết ngày mai có đi được không.",
+  "edited"
  ],
  "N4-grammar-id:ka-embedded-question": [
   "{会議|かいぎ}が{何|なん}{時|じ}に{始|はじ}まるか、{教|おし}えてください。",
-  "Làm ơn cho tôi biết khi nào cuộc họp bắt đầu.",
-  "mt"
+  "Xin cho tôi biết cuộc họp bắt đầu lúc mấy giờ.",
+  "edited"
  ],
  "N4-grammar-id:to-omou": [
   "この{映画|えいが}はきっと{人気|にんき}が{出|で}ると{思|おも}う。",
-  "Tôi chắc là bộ phim này sẽ trở nên phổ biến.",
-  "mt"
+  "Tôi nghĩ bộ phim này chắc chắn sẽ được yêu thích.",
+  "edited"
  ],
  "N4-grammar-id:to-iu-say": [
   "{先生|せんせい}は「{明日|あした}はテストがあります」と{言|い}いました。",
-  "Cô giáo nói: \"Ngày mai sẽ có một bài kiểm tra.\"",
-  "mt"
+  "Giáo viên nói “Ngày mai sẽ có bài kiểm tra”.",
+  "edited"
  ],
  "N4-grammar-id:shika-nai": [
   "{財布|さいふ}に{五|ご}{百|ひゃく}{円|えん}しかない。",
-  "Tôi chỉ có 500 yên trong ví.",
-  "mt"
+  "Trong ví tôi chỉ còn năm trăm yên.",
+  "edited"
  ],
  "N4-grammar-id:bakari": [
   "{弟|おとうと}は{肉|にく}ばかり{食|た}べて、{野菜|やさい}を{食|た}べない。",
-  "Em trai tôi chẳng ăn gì ngoài thịt và không thèm ăn rau.",
-  "mt"
+  "Em trai tôi chỉ toàn ăn thịt mà không ăn rau.",
+  "edited"
  ],
  "N4-grammar-id:ta-bakari": [
   "{日本|にほん}に{来|き}たばかりなので、まだ{日本語|にほんご}がよく{分|わ}かりません。",
-  "Tôi chỉ vừa mới tới Nhật Bản, nên tôi vẫn chưa hiểu rõ tiếng Nhật.",
-  "mt"
+  "Tôi vừa mới đến Nhật nên vẫn chưa hiểu tiếng Nhật lắm.",
+  "edited"
  ],
  "N4-grammar-id:tokoro-da": [
   "{今|いま}から{出|で}かけるところです。",
-  "Tôi sắp ra ngoài rồi.",
-  "mt"
+  "Tôi đang chuẩn bị đi ra ngoài đây.",
+  "edited"
  ],
  "N4-grammar-id:yasui-nikui": [
   "このペンは{書|か}きやすいです。",
-  "Cái bút này dễ viết lắm.",
-  "mt"
+  "Cây bút này dễ viết.",
+  "edited"
  ],
  "N4-grammar-id:hajimeru-owaru-tsuzukeru": [
   "{去年|きょねん}からギターを{習|なら}い{始|はじ}めました。",
-  "Năm ngoái tôi bắt đầu học guitar.",
-  "mt"
+  "Tôi bắt đầu học ghi-ta từ năm ngoái.",
+  "edited"
  ],
  "N4-grammar-id:dasu": [
   "{赤|あか}ちゃんが{急|きゅう}に{泣|な}き{出|だ}した。",
-  "Đứa bé đột nhiên bật khóc.",
-  "mt"
+  "Em bé đột nhiên òa khóc.",
+  "edited"
  ],
  "N4-grammar-id:hodo-nai": [
   "{今年|ことし}の{夏|なつ}は{去年|きょねん}ほど{暑|あつ}くない。",
-  "Mùa hè này không nóng như năm ngoái.",
-  "mt"
+  "Mùa hè năm nay không nóng bằng năm ngoái.",
+  "edited"
  ],
  "N4-grammar-id:nakanaka-nai": [
   "バスがなかなか{来|こ}ない。",
-  "Xe buýt không đến được.",
-  "mt"
+  "Đợi mãi mà xe buýt vẫn chưa đến.",
+  "edited"
  ],
  "N4-grammar-id:zutsu": [
   "りんごを{一人|ひとり}に{二|ふた}つずつ{配|くば}った。",
-  "Tôi đưa hai trái táo cho mỗi người.",
-  "mt"
+  "Tôi đã phát cho mỗi người hai quả táo.",
+  "edited"
  ],
  "N4-grammar-id:mo-emphasis": [
   "{昨日|きのう}は{十|じゅう}{時間|じかん}も{寝|ね}てしまった。",
-  "Hôm qua tôi đã ngủ cả 10 tiếng rồi.",
-  "mt"
+  "Hôm qua tôi ngủ tới tận mười tiếng.",
+  "edited"
  ],
  "N4-grammar-id:made-ni": [
   "レポートは{金曜日|きんようび}までに{出|だ}してください。",
-  "Xin hãy nộp báo cáo vào thứ sáu.",
-  "mt"
+  "Vui lòng nộp báo cáo chậm nhất vào thứ sáu.",
+  "edited"
  ],
  "N4-grammar-id:koto-ga-aru": [
   "{忙|いそが}しいときは、{朝|あさ}ご{飯|はん}を{食|た}べないことがあります。",
-  "Khi bận, đôi khi tôi bỏ bữa sáng.",
-  "mt"
+  "Khi bận, đôi khi tôi không ăn sáng.",
+  "edited"
  ],
  "N4-grammar-id:nai-to-ikenai-nakucha": [
   "{明日|あした}は{早|はや}いから、もう{寝|ね}ないといけない。",
-  "Ngày mai tôi phải đi ngủ sớm, nên tôi phải đi nghỉ đây.",
-  "mt"
+  "Ngày mai phải dậy sớm nên giờ tôi phải ngủ thôi.",
+  "edited"
  ],
  "N4-grammar-id:sasete-kudasai": [
   "{少|すこ}し{考|かんが}えさせてください。",
-  "Hãy để tôi suy nghĩ một chút.",
-  "mt"
+  "Xin cho tôi suy nghĩ một chút.",
+  "edited"
  ],
  "N4-grammar-id:sonkeigo": [
   "{社長|しゃちょう}は{何|なん}{時|じ}ごろいらっしゃいますか。",
-  "Khoảng mấy giờ thì tổng thống công ty sẽ đến đây?",
-  "mt"
+  "Giám đốc sẽ đến vào khoảng mấy giờ ạ?",
+  "edited"
  ],
  "N4-grammar-id:kenjougo": [
   "{明日|あした}の{午後|ごご}、そちらに{伺|うかが}います。",
-  "Chiều mai tôi sẽ tới văn phòng của anh.",
-  "mt"
+  "Chiều mai tôi xin phép đến chỗ anh chị.",
+  "edited"
  ],
  "N4-grammar-id:o-ni-naru": [
   "{先生|せんせい}はもうお{帰|かえ}りになりました。",
-  "Thầy giáo đã về nhà rồi.",
-  "mt"
+  "Thầy cô đã về rồi ạ.",
+  "edited"
  ],
  "N4-grammar-id:o-suru": [
   "{重|おも}そうですね。お{持|も}ちしましょうか。",
-  "Trông có vẻ nặng đấy, để tôi xách cho anh nhé?",
-  "mt"
+  "Có vẻ nặng nhỉ. Để tôi mang giúp nhé?",
+  "edited"
  ],
  "N4-grammar-id:de-gozaimasu": [
   "お{手洗|てあら}いはあちらでございます。",
-  "Nhà vệ sinh ở đằng kia.",
-  "mt"
+  "Nhà vệ sinh ở phía kia ạ.",
+  "edited"
  ],
  "N4-grammar-id:te-mo-kamawanai": [
   "ここに{荷物|にもつ}を{置|お}いても{構|かま}いませんか。",
-  "Tôi để túi ở đây được không?",
-  "mt"
+  "Tôi để hành lý ở đây có phiền không?",
+  "edited"
  ],
  "N4-grammar-id:no-koto-nominalizer": [
   "{私|わたし}は{写真|しゃしん}を{撮|と}るのが{好|す}きです。",
   "Tôi thích chụp ảnh.",
-  "mt"
+  "edited"
  ],
  "N4-grammar-id:ba-yokatta": [
   "もっと{早|はや}く{家|いえ}を{出|で}ればよかった。",
-  "Đáng lẽ tôi nên rời khỏi nhà sớm hơn.",
-  "mt"
+  "Giá mà tôi ra khỏi nhà sớm hơn.",
+  "edited"
  ],
  "N4-grammar-id:tara-dou": [
   "{疲|つか}れているなら、{少|すこ}し{休|やす}んだらどう？",
-  "Nếu anh mệt, sao không nghỉ ngơi một chút?",
-  "mt"
+  "Nếu bạn mệt thì nghỉ một lát được không?",
+  "edited"
  ],
  "N4-grammar-id:hou-ga-ii": [
   "{熱|ねつ}があるなら、{病院|びょういん}に{行|い}ったほうがいいですよ。",
-  "Nếu anh bị sốt, tốt hơn anh nên đến bệnh viện.",
-  "mt"
+  "Nếu bị sốt thì bạn nên đến bệnh viện.",
+  "edited"
  ],
  "N4-grammar-id:toka-toka": [
   "{冷蔵庫|れいぞうこ}に{卵|たまご}とか{牛乳|ぎゅうにゅう}とかが{入|はい}っています。",
-  "Có những thứ như trứng và sữa trong tủ lạnh.",
-  "mt"
+  "Trong tủ lạnh có những thứ như trứng và sữa.",
+  "edited"
  ],
  "N4-grammar-id:nado": [
   "{机|つくえ}の{上|うえ}に{本|ほん}やノートなどがあります。",
-  "Trên bàn có sách vở, sổ tay và vân vân.",
-  "mt"
+  "Trên bàn có sách, vở và những thứ khác.",
+  "edited"
  ],
  "N4-grammar-id:de-mo-suggestion": [
   "ちょっと{休|やす}んで、コーヒーでも{飲|の}みませんか。",
-  "Sao chúng ta không nghỉ ngơi và uống cà phê hay gì đó?",
-  "mt"
+  "Nghỉ một lát rồi uống cà phê chẳng hạn, bạn nhé?",
+  "edited"
  ],
  "N4-grammar-id:sa": [
   "この{橋|はし}の{長|なが}さはどのくらいですか。",
-  "Cây cầu này còn bao lâu?",
-  "mt"
+  "Cây cầu này dài khoảng bao nhiêu?",
+  "edited"
  ],
  "N4-grammar-id:me": [
   "{右|みぎ}から{三|みっ}つ{目|め}の{建物|たてもの}が{図書館|としょかん}です。",
-  "Tòa nhà thứ ba bên phải là thư viện.",
-  "mt"
+  "Tòa nhà thứ ba từ bên phải là thư viện.",
+  "edited"
  ],
  "N4-grammar-id:oki-ni": [
   "このバスは{十|じゅう}{五|ご}{分|ふん}おきに{来|き}ます。",
-  "Mỗi 15 phút chiếc xe buýt này lại đến.",
-  "mt"
+  "Cứ mười lăm phút lại có một chuyến xe buýt này.",
+  "edited"
  ],
  "N4-grammar-id:ku-suru-ni-suru": [
   "テレビの{音|おと}を{小|ちい}さくしてください。",
-  "Làm ơn vặn nhỏ TV xuống.",
-  "mt"
+  "Xin vặn nhỏ tiếng ti vi.",
+  "edited"
  ],
  "N4-grammar-id:ga-suru": [
   "{台所|だいどころ}からいいにおいがする。",
-  "Có một mùi thơm từ nhà bếp.",
-  "mt"
+  "Từ bếp có mùi thơm tỏa ra.",
+  "edited"
  ],
  "N4-grammar-id:kana-kashira": [
   "{明日|あした}は{晴|は}れるかな。",
-  "Không biết ngày mai trời có nắng không.",
-  "mt"
+  "Không biết ngày mai trời có nắng không nhỉ.",
+  "edited"
  ],
  "N4-grammar-id:te-kuremasen-ka-te-itadakemasen-ka": [
   "すみません、{写真|しゃしん}を{撮|と}ってくれませんか。",
-  "Xin lỗi, anh chụp hình cho tôi được không?",
-  "mt"
+  "Xin lỗi, bạn có thể chụp ảnh giúp tôi không?",
+  "edited"
  ],
  "N4-grammar-id:naide": [
   "{今朝|けさ}は{朝|あさ}ご{飯|はん}を{食|た}べないで{学校|がっこう}に{行|い}った。",
   "Sáng nay tôi đi học mà không ăn sáng.",
-  "mt"
+  "edited"
  ],
  "N3-vocab-id:c3b1f16454": [
   "{愛|あい}とは{夢|ゆめ}にまで{彼女|かのじょ}を{見|み}ることだ。",
