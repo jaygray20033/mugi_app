@@ -5,6 +5,10 @@ const assert=require('node:assert/strict')
   try{
     const page=await browser.newPage({viewport:{width:360,height:800},isMobile:true,hasTouch:true})
     const errors=[]
+    await page.addInitScript(()=>{
+      speechSynthesis.getVoices=()=>[{lang:'en-US'}]
+      speechSynthesis.speak=u=>u.onend?.()
+    })
     page.on('pageerror',e=>{console.error(e);errors.push(e)})
     page.setDefaultTimeout(4000)
     await page.goto(process.env.MUGI_URL||'http://127.0.0.1:8787')
@@ -38,6 +42,13 @@ const assert=require('node:assert/strict')
         if(!s)break
         await checkWidth()
         if(s.mode==='listen'){
+          assert.ok(await page.locator('#sounds button').first().isDisabled())
+          if(d===1&&i===1){
+            await click('▶ Phát âm mẫu')
+            assert.match(await page.innerText('aside'),/giọng Nhật/)
+          }
+          await page.evaluate(()=>speechSynthesis.getVoices=()=>[])
+          await click('▶ Phát âm mẫu')
           const choice=d===1&&s.index===1?s.options.find(c=>c!==s.text):s.text
           await click(choice)
         }else if(s.mode==='read'){

@@ -1,9 +1,20 @@
 // Compare text only, not pitch.
-function say(text) {
+function hearPrompt(text) {
+  const group = $('#sounds')
+  say(text, () => { group.disabled = false })
+}
+function say(text, ended) {
   if (!window.speechSynthesis) return msg('Thiết bị chưa có dịch vụ đọc.')
   speechSynthesis.cancel()
   const u = new SpeechSynthesisUtterance(text)
   u.lang = 'ja-JP'
+  const voices = speechSynthesis.getVoices()
+  const japanese = voices.filter(v => /^ja([-_]|$)/i.test(v.lang))
+  if (voices.length && !japanese.length)
+    return msg('Chưa có giọng Nhật. Cài giọng tiếng Nhật hoặc chọn học bằng mắt.')
+  const voice = japanese.find(v=>v.localService) || japanese[0]
+  if (voice) u.voice = voice
+  if (ended) u.onend = ended
   u.rate = 0.9
   u.onerror = (e) => {
     if (!['canceled', 'interrupted'].includes(e.error))

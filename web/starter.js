@@ -32,10 +32,10 @@ function starterHome(d) {
     <h1>${lesson[0]}</h1><div lang="ja">${firstRows[d-1]||'あ 〜 ほ'}</div>
     <p>${empty?'Bạn chưa có chữ nào để ôn.':lesson[1]}</p>
     ${button(action,empty?'change(1)':'openStarter('+d+')')}
-    <progress value="${count}" max="7"></progress><small>${count}/7 buổi đã hoàn thành · khoảng 15 phút mỗi buổi</small></section>
+    <progress value="${count}" max="7"></progress><small>${count}/7 buổi · khoảng 15 phút/buổi</small></section>
     ${!bookDB?'<p role="alert">Cần cho phép lưu dữ liệu trang để học từng bước.</p>':''}
     ${other?button('Học tiếp buổi '+other,'change('+other+')','wide'):''}
-    <div id="weekly-recall"></div>
+
     ${resumePanel()}
     ${due().length?button('Ôn thẻ đến hạn · '+due().length,'study(studyPlan().review,home)','wide'):''}
     <article class="steps"><h2>Tuần đầu của bạn</h2>${rows}</article>
@@ -93,8 +93,8 @@ function showStarter(d) {
     if(d!==7)body+=letterTiles(text)+'<small>Chạm từng chữ để nghe giọng máy tiếng Nhật.</small><div class="soft">'+lesson[10]+'</div>'+button('Học không âm thanh','quietStarter('+d+')','wide')
     else body+='<p>Hôm nay ôn '+text.length+' chữ đã gặp.</p>'
   }
-  if(mode==='listen')body=`<div class="center">${listenButton(text,'▶ Phát âm mẫu')}</div>
-    <div class="kana-grid">${s.options.map(c=>button(c,`answerStarter(${d},'${c}')`,'jp')).join('')}</div>
+  if(mode==='listen')body=`<div class="center">${button('▶ Phát âm mẫu',`hearPrompt('${text}')`)}</div>
+    <fieldset disabled class="kana-grid" id="sounds">${s.options.map(c=>button(c,`answerStarter(${d},'${c}')`,'jp')).join('')}</fieldset>
     <small>Giọng máy · cần giọng Nhật trên thiết bị</small>${button('Chuyển sang học bằng mắt','quietStarter('+d+')','wide')}`
   if(mode==='words')body=lesson.slice(3,5).map(pair=>{
     const [word,vi]=splitWord(pair)
