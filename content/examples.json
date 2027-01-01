@@ -3372,407 +3372,407 @@
  "N5-grammar-id:wa": [
   "{私|わたし}は{学生|がくせい}です。",
   "Tôi là sinh viên.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:ga-subject": [
   "{雨|あめ}が{降|ふ}っています。",
   "Trời đang mưa.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:o": [
   "{毎朝|まいあさ}パンを{食|た}べます。",
   "Sáng nào tôi cũng ăn bánh mì.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:ni-time": [
   "{毎朝|まいあさ}7{時|じ}に{起|お}きます。",
-  "Tôi thức dậy lúc 7 giờ mỗi sáng.",
-  "mt"
+  "Sáng nào tôi cũng dậy lúc bảy giờ.",
+  "edited"
  ],
  "N5-grammar-id:ni-destination": [
   "{毎日|まいにち}バスで{学校|がっこう}に{行|い}きます。",
-  "Tôi đi học bằng xe buýt mỗi ngày.",
-  "mt"
+  "Hằng ngày tôi đến trường bằng xe buýt.",
+  "edited"
  ],
  "N5-grammar-id:ni-location": [
   "{机|つくえ}の{上|うえ}に{辞書|じしょ}があります。",
-  "Có một cuốn từ điển trên bàn.",
-  "mt"
+  "Trên bàn có một quyển từ điển.",
+  "edited"
  ],
  "N5-grammar-id:ni-indirect-object": [
   "{母|はは}に{手紙|てがみ}を{書|か}きます。",
-  "Tôi sẽ viết thư cho mẹ tôi.",
-  "mt"
+  "Tôi viết thư cho mẹ.",
+  "edited"
  ],
  "N5-grammar-id:ni-frequency": [
   "{一週間|いっしゅうかん}に{二|に}{回|かい}、プールで{泳|およ}ぎます。",
-  "Tôi bơi trong hồ bơi hai lần một tuần.",
-  "mt"
+  "Mỗi tuần tôi bơi ở hồ bơi hai lần.",
+  "edited"
  ],
  "N5-grammar-id:e": [
   "{夏休|なつやす}みに{北海道|ほっかいどう}へ{行|い}きます。",
-  "Tôi sẽ đi Hokkaido trong kỳ nghỉ hè.",
-  "mt"
+  "Kỳ nghỉ hè tôi sẽ đi Hokkaidō.",
+  "edited"
  ],
  "N5-grammar-id:de-place": [
   "{図書館|としょかん}で{本|ほん}を{読|よ}みます。",
   "Tôi đọc sách ở thư viện.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:de-means": [
   "{毎日|まいにち}{電車|でんしゃ}で{会社|かいしゃ}へ{行|い}きます。",
-  "Tôi đi làm bằng xe lửa mỗi ngày.",
-  "mt"
+  "Hằng ngày tôi đi tàu điện đến công ty.",
+  "edited"
  ],
  "N5-grammar-id:to-and": [
   "かばんの{中|なか}にペンとノートがあります。",
-  "Có một cây bút và một cuốn sổ trong túi xách của tôi.",
-  "mt"
+  "Trong cặp có bút và vở.",
+  "edited"
  ],
  "N5-grammar-id:to-with": [
   "{週末|しゅうまつ}、{友達|ともだち}と{映画|えいが}を{見|み}ました。",
-  "Tôi đã xem phim với một người bạn vào cuối tuần.",
-  "mt"
+  "Cuối tuần tôi đã xem phim cùng bạn.",
+  "edited"
  ],
  "N5-grammar-id:ya": [
   "{机|つくえ}の{上|うえ}に{本|ほん}や{雑誌|ざっし}があります。",
-  "Trên bàn làm việc có sách, tạp chí v.v...",
-  "mt"
+  "Trên bàn có những thứ như sách và tạp chí.",
+  "edited"
  ],
  "N5-grammar-id:ka-or": [
   "{飲|の}み{物|もの}はコーヒーか{紅茶|こうちゃ}がいいです。",
-  "Uống một ly, cà phê hay trà cũng được.",
-  "mt"
+  "Về đồ uống thì tôi muốn cà phê hoặc trà đen.",
+  "edited"
  ],
  "N5-grammar-id:mo": [
   "{私|わたし}も{学生|がくせい}です。",
   "Tôi cũng là sinh viên.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:no": [
   "これは{私|わたし}のかさです。",
   "Đây là ô của tôi.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:kara-from": [
   "{授業|じゅぎょう}は9{時|じ}からです。",
-  "Lớp học bắt đầu lúc 9 giờ.",
-  "mt"
+  "Giờ học bắt đầu từ chín giờ.",
+  "edited"
  ],
  "N5-grammar-id:made": [
   "{昼休|ひるやす}みは1{時|じ}までです。",
-  "Nghỉ ăn trưa là đến 1 giờ.",
-  "mt"
+  "Nghỉ trưa đến một giờ.",
+  "edited"
  ],
  "N5-grammar-id:ka-question": [
   "これはあなたのかばんですか。",
-  "Đây là túi của anh à?",
-  "mt"
+  "Đây là cặp của bạn phải không?",
+  "edited"
  ],
  "N5-grammar-id:ne": [
   "{今日|きょう}は{暑|あつ}いですね。",
-  "Hôm nay trời nóng phải không?",
-  "mt"
+  "Hôm nay nóng nhỉ.",
+  "edited"
  ],
  "N5-grammar-id:yo": [
   "このラーメンはとてもおいしいですよ。",
-  "Món mì này ngon lắm.",
-  "mt"
+  "Mì ramen này ngon lắm đấy.",
+  "edited"
  ],
  "N5-grammar-id:yori": [
   "{今日|きょう}はきのうより{寒|さむ}いです。",
   "Hôm nay lạnh hơn hôm qua.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:no-hou-ga-yori": [
   "{犬|いぬ}の{方|ほう}が{猫|ねこ}より{好|す}きです。",
   "Tôi thích chó hơn mèo.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:to-to-dochira-ga": [
   "コーヒーと{紅茶|こうちゃ}とどちらが{好|す}きですか。",
-  "Anh thích cà phê hay trà?",
-  "mt"
+  "Giữa cà phê và trà đen, bạn thích thứ nào hơn?",
+  "edited"
  ],
  "N5-grammar-id:no-naka-de-ga-ichiban": [
   "{果物|くだもの}の{中|なか}でりんごが{一番|いちばん}{好|す}きです。",
-  "Trong tất cả các loại trái cây, tôi thích táo nhất.",
-  "mt"
+  "Trong các loại trái cây, tôi thích táo nhất.",
+  "edited"
  ],
  "N5-grammar-id:desu": [
   "{私|わたし}はマリアです。",
   "Tôi là Maria.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:da": [
   "{今日|きょう}は{日曜日|にちようび}だ。",
-  "Hôm nay là Chủ nhật.",
-  "mt"
+  "Hôm nay là chủ nhật.",
+  "edited"
  ],
  "N5-grammar-id:de-wa-arimasen-ja-nai": [
   "{私|わたし}は{先生|せんせい}ではありません。{学生|がくせい}です。",
-  "Tôi không phải là giáo viên, tôi là sinh viên.",
-  "mt"
+  "Tôi không phải giáo viên. Tôi là sinh viên.",
+  "edited"
  ],
  "N5-grammar-id:deshita": [
   "きのうは{私|わたし}の{誕生|たんじょう}{日|び}でした。",
   "Hôm qua là sinh nhật tôi.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:masu": [
   "{毎朝|まいあさ}コーヒーを{飲|の}みます。",
   "Sáng nào tôi cũng uống cà phê.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:masen": [
   "{私|わたし}はお{酒|さけ}を{飲|の}みません。",
   "Tôi không uống rượu.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:mashita": [
   "きのう、{友達|ともだち}に{会|あ}いました。",
-  "Hôm qua tôi đã gặp một người bạn.",
-  "mt"
+  "Hôm qua tôi đã gặp bạn.",
+  "edited"
  ],
  "N5-grammar-id:masen-deshita": [
   "けさは{朝|あさ}ご{飯|はん}を{食|た}べませんでした。",
-  "Sáng nay tôi không ăn sáng.",
-  "mt"
+  "Sáng nay tôi đã không ăn sáng.",
+  "edited"
  ],
  "N5-grammar-id:nai": [
   "{今日|きょう}は{学校|がっこう}へ{行|い}かない。",
-  "Hôm nay con không đi học.",
-  "mt"
+  "Hôm nay tôi không đi học.",
+  "edited"
  ],
  "N5-grammar-id:ta": [
   "{週末|しゅうまつ}は{家|いえ}で{映画|えいが}を{見|み}た。",
-  "Tôi đã xem một bộ phim ở nhà vào cuối tuần.",
-  "mt"
+  "Cuối tuần tôi đã xem phim ở nhà.",
+  "edited"
  ],
  "N5-grammar-id:mashou": [
   "いっしょに{行|い}きましょう。",
-  "Hãy đi cùng nhau.",
-  "mt"
+  "Cùng đi nhé.",
+  "edited"
  ],
  "N5-grammar-id:mashou-ka": [
   "{窓|まど}を{開|あ}けましょうか。",
-  "Tôi mở cửa sổ nhé?",
-  "mt"
+  "Để tôi mở cửa sổ nhé?",
+  "edited"
  ],
  "N5-grammar-id:masen-ka": [
   "いっしょに{昼|ひる}ご{飯|はん}を{食|た}べませんか。",
-  "Anh có muốn ăn trưa cùng nhau không?",
-  "mt"
+  "Bạn có muốn cùng đi ăn trưa không?",
+  "edited"
  ],
  "N5-grammar-id:tai": [
   "{夏休|なつやす}みに{沖縄|おきなわ}へ{行|い}きたいです。",
-  "Tôi muốn đi Okinawa trong kỳ nghỉ hè.",
-  "mt"
+  "Kỳ nghỉ hè tôi muốn đến Okinawa.",
+  "edited"
  ],
  "N5-grammar-id:ga-hoshii": [
   "{新|あたら}しいパソコンがほしいです。",
-  "Tôi muốn một cái máy tính mới.",
-  "mt"
+  "Tôi muốn có một máy tính mới.",
+  "edited"
  ],
  "N5-grammar-id:o-kudasai": [
   "すみません、{水|みず}をください。",
-  "Xin lỗi, cho tôi xin ít nước được không?",
-  "mt"
+  "Xin lỗi, cho tôi xin nước.",
+  "edited"
  ],
  "N5-grammar-id:te-kudasai": [
   "もう{少|すこ}しゆっくり{話|はな}してください。",
-  "Làm ơn nói chậm hơn một chút.",
-  "mt"
+  "Xin hãy nói chậm hơn một chút.",
+  "edited"
  ],
  "N5-grammar-id:naide-kudasai": [
   "{教室|きょうしつ}で{食|た}べないでください。",
   "Xin đừng ăn trong lớp.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:te-mo-ii": [
   "この{辞書|じしょ}を{使|つか}ってもいいですか。",
-  "Tôi có thể dùng từ điển này không?",
-  "mt"
+  "Tôi dùng từ điển này được không?",
+  "edited"
  ],
  "N5-grammar-id:te-wa-ikenai": [
   "{図書館|としょかん}で{大|おお}きい{声|こえ}で{話|はな}してはいけません。",
-  "Anh không được nói lớn tiếng trong thư viện.",
-  "mt"
+  "Không được nói to trong thư viện.",
+  "edited"
  ],
  "N5-grammar-id:nakereba-naranai-nakute-wa-ikenai": [
   "{明日|あした}は6{時|じ}に{起|お}きなければなりません。",
-  "Tôi phải dậy lúc 6 giờ sáng mai.",
-  "mt"
+  "Ngày mai tôi phải dậy lúc sáu giờ.",
+  "edited"
  ],
  "N5-grammar-id:nakute-mo-ii": [
   "{明日|あした}は{学校|がっこう}へ{来|こ}なくてもいいです。",
-  "Ngày mai con không cần phải đến trường đâu.",
-  "mt"
+  "Ngày mai bạn không cần đến trường.",
+  "edited"
  ],
  "N5-grammar-id:te-iru": [
   "{弟|おとうと}は{今|いま}、{部屋|へや}でゲームをしています。",
-  "Em trai tôi đang chơi trò chơi trong phòng nó.",
-  "mt"
+  "Em trai tôi đang chơi trò chơi điện tử trong phòng.",
+  "edited"
  ],
  "N5-grammar-id:te": [
   "{朝|あさ}{起|お}きて、{顔|かお}を{洗|あら}います。",
-  "Sáng mai tôi thức dậy và rửa mặt.",
-  "mt"
+  "Buổi sáng tôi thức dậy rồi rửa mặt.",
+  "edited"
  ],
  "N5-grammar-id:te-kara": [
   "{手|て}を{洗|あら}ってから、ご{飯|はん}を{食|た}べましょう。",
-  "Hãy rửa tay rồi ăn.",
-  "mt"
+  "Rửa tay xong rồi cùng ăn cơm nhé.",
+  "edited"
  ],
  "N5-grammar-id:tari-tari-suru": [
   "{日曜日|にちようび}はそうじをしたり、{洗濯|せんたく}をしたりします。",
-  "Chủ nhật tôi làm những việc như giặt giũ và giặt giũ.",
-  "mt"
+  "Chủ nhật tôi làm những việc như dọn dẹp và giặt giũ.",
+  "edited"
  ],
  "N5-grammar-id:ta-koto-ga-aru": [
   "{富士山|ふじさん}に{登|のぼ}ったことがあります。",
-  "Tôi đã leo lên đỉnh Phú Sĩ.",
-  "mt"
+  "Tôi đã từng leo núi Phú Sĩ.",
+  "edited"
  ],
  "N5-grammar-id:mae-ni": [
   "{寝|ね}る{前|まえ}に{歯|は}をみがきます。",
-  "Tôi đánh răng trước khi đi ngủ.",
-  "mt"
+  "Tôi đánh răng trước khi ngủ.",
+  "edited"
  ],
  "N5-grammar-id:ato-de": [
   "{晩|ばん}ご{飯|はん}を{食|た}べた{後|あと}で、{散歩|さんぽ}をします。",
-  "Tôi đi dạo sau bữa tối.",
-  "mt"
+  "Sau khi ăn tối tôi đi dạo.",
+  "edited"
  ],
  "N5-grammar-id:nagara": [
   "{音楽|おんがく}を{聞|き}きながら{勉強|べんきょう}します。",
-  "Tôi học trong khi nghe nhạc.",
-  "mt"
+  "Tôi vừa nghe nhạc vừa học.",
+  "edited"
  ],
  "N5-grammar-id:ni-iku": [
   "デパートへ{服|ふく}を{買|か}いに{行|い}きます。",
-  "Tôi sẽ đi mua quần áo ở cửa hàng bách hóa.",
-  "mt"
+  "Tôi đến trung tâm bách hóa để mua quần áo.",
+  "edited"
  ],
  "N5-grammar-id:ga-suki-ga-kirai": [
   "{私|わたし}は{甘|あま}いものが{好|す}きです。",
-  "Tôi thích những thứ ngọt ngào.",
-  "mt"
+  "Tôi thích đồ ngọt.",
+  "edited"
  ],
  "N5-grammar-id:ga-jouzu-ga-heta": [
   "{姉|あね}はピアノが{上手|じょうず}です。",
-  "Em gái tôi chơi piano giỏi lắm.",
-  "mt"
+  "Chị tôi chơi đàn dương cầm giỏi.",
+  "edited"
  ],
  "N5-grammar-id:ga-aru-ga-iru": [
   "{公園|こうえん}に{大|おお}きい{木|き}があります。",
-  "Có một cái cây lớn trong công viên.",
-  "mt"
+  "Trong công viên có một cây lớn.",
+  "edited"
  ],
  "N5-grammar-id:kara-reason": [
   "{今日|きょう}は{寒|さむ}いから、コートを{着|き}ます。",
-  "Hôm nay trời lạnh, nên tôi sẽ mặc áo khoác.",
-  "mt"
+  "Vì hôm nay trời lạnh nên tôi mặc áo khoác.",
+  "edited"
  ],
  "N5-grammar-id:ga-but": [
   "この{店|みせ}は{安|やす}いですが、あまりおいしくないです。",
-  "Nhà hàng này rẻ tiền, nhưng thức ăn không ngon lắm.",
-  "mt"
+  "Quán này rẻ nhưng đồ ăn không ngon lắm.",
+  "edited"
  ],
  "N5-grammar-id:deshou": [
   "{明日|あした}は{雨|あめ}が{降|ふ}るでしょう。",
-  "Ngày mai trời sẽ mưa.",
-  "mt"
+  "Có lẽ ngày mai trời sẽ mưa.",
+  "edited"
  ],
  "N5-grammar-id:ku-naru-ni-naru": [
   "あたたかくなりましたね。",
-  "Trời ấm hơn rồi, phải không?",
-  "mt"
+  "Trời ấm lên rồi nhỉ.",
+  "edited"
  ],
  "N5-grammar-id:ni-suru": [
   "{私|わたし}はカレーにします。",
-  "Tôi sẽ ăn cà ri.",
-  "mt"
+  "Tôi chọn món cà ri.",
+  "edited"
  ],
  "N5-grammar-id:mada-te-inai": [
   "まだ{昼|ひる}ご{飯|はん}を{食|た}べていません。",
   "Tôi vẫn chưa ăn trưa.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:mou-ta": [
   "「もう{晩|ばん}ご{飯|はん}を{食|た}べましたか。」「はい、もう{食|た}べました。」",
-  "\"Bạn đã ăn tối chưa?\" \"Vâng, tôi đã ăn rồi.\"",
-  "mt"
+  "“Bạn ăn tối chưa?” “Rồi, tôi ăn rồi.”",
+  "edited"
  ],
  "N5-grammar-id:amari-nai": [
   "{私|わたし}はあまりテレビを{見|み}ません。",
-  "Tôi không xem TV nhiều.",
-  "mt"
+  "Tôi ít xem ti vi.",
+  "edited"
  ],
  "N5-grammar-id:zenzen-nai": [
   "この{問題|もんだい}は{全然|ぜんぜん}わかりません。",
-  "Tôi không hiểu câu hỏi này.",
-  "mt"
+  "Tôi hoàn toàn không hiểu câu hỏi này.",
+  "edited"
  ],
  "N5-grammar-id:dake": [
   "{財布|さいふ}に100{円|えん}だけあります。",
-  "Tôi chỉ có 100 yên trong ví.",
-  "mt"
+  "Trong ví chỉ có một trăm yên.",
+  "edited"
  ],
  "N5-grammar-id:kurai-gurai": [
   "{駅|えき}まで{歩|ある}いて10{分|ぷん}ぐらいです。",
-  "Chỉ khoảng 10 phút đi bộ đến nhà ga.",
-  "mt"
+  "Đi bộ đến ga mất khoảng mười phút.",
+  "edited"
  ],
  "N5-grammar-id:goro": [
   "{毎晩|まいばん}11{時|じ}ごろ{寝|ね}ます。",
-  "Tôi đi ngủ khoảng 11 giờ mỗi đêm.",
-  "mt"
+  "Tối nào tôi cũng ngủ vào khoảng mười một giờ.",
+  "edited"
  ],
  "N5-grammar-id:nani-mo-nai-dare-mo-nai": [
   "けさは{何|なに}も{食|た}べませんでした。",
-  "Sáng nay tôi không ăn gì hết.",
-  "mt"
+  "Sáng nay tôi không ăn gì cả.",
+  "edited"
  ],
  "N5-grammar-id:nani-ka-dare-ka-doko-ka": [
   "{何|なに}か{飲|の}みますか。",
-  "Anh muốn uống gì không?",
-  "mt"
+  "Bạn uống gì không?",
+  "edited"
  ],
  "N5-grammar-id:kore-sore-are-dore": [
   "これは{私|わたし}の{辞書|じしょ}です。",
   "Đây là từ điển của tôi.",
-  "mt"
+  "edited"
  ],
  "N5-grammar-id:kono-sono-ano-dono": [
   "このケーキはおいしいです。",
-  "Bánh này ngon quá.",
-  "mt"
+  "Bánh này ngon.",
+  "edited"
  ],
  "N5-grammar-id:koko-soko-asoko-doko": [
   "ここは{私|わたし}の{学校|がっこう}です。",
-  "Đây là trường học của tôi.",
-  "mt"
+  "Đây là trường của tôi.",
+  "edited"
  ],
  "N5-grammar-id:ku-nai-katta-ku-nakatta": [
   "この{部屋|へや}はあまり{広|ひろ}くないです。",
-  "Căn phòng này không rộng lắm.",
-  "mt"
+  "Phòng này không rộng lắm.",
+  "edited"
  ],
  "N5-grammar-id:na-na-adjective": [
   "{京都|きょうと}は{有名|ゆうめい}な{町|まち}です。",
-  "Kyoto là một thành phố nổi tiếng.",
-  "mt"
+  "Kyōto là một thành phố nổi tiếng.",
+  "edited"
  ],
  "N5-grammar-id:kute-de": [
   "この{店|みせ}は{安|やす}くておいしいです。",
-  "Nhà hàng này rẻ tiền và ngon lành.",
-  "mt"
+  "Quán này vừa rẻ vừa ngon.",
+  "edited"
  ],
  "N5-grammar-id:to-iu-named": [
   "これは「すきやき」という{料理|りょうり}です。",
-  "Đây là món ăn gọi là sukiyaki.",
-  "mt"
+  "Đây là món ăn có tên sukiyaki.",
+  "edited"
  ],
  "N4-vocab-id:4fff6d0441": [
   "あ！まずい！ガソリンが{切|き}れてきた。",
