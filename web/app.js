@@ -19,7 +19,7 @@ let state = JSON.parse(localStorage.mugi || 'null') || {
   cards: {},
   history: [],
 }
-let course,
+let legacy, course,
   db,
   paths,
   exams,
@@ -63,8 +63,8 @@ async function start() {
     return file.endsWith('json') ? r.json() : r.text()
   }
   let lessons, items
-  ;[db, paths, lessons, items] = await Promise.all(
-    ['db.json', 'strokes.json', 'course.txt', 'exams.txt'].map(load),
+  ;[db, paths, lessons, items, legacy] = await Promise.all(
+    ['db.json', 'strokes.json', 'course.txt', 'exams.txt', 'legacy.json'].map(load),
   )
   course = lessons
     .trim()
@@ -120,11 +120,32 @@ async function start() {
   for (const [l, sets] of Object.entries(db))
     for (const [type, rows] of Object.entries(sets))
       rows.forEach((row, i) => {
-        all[l + '-' + type + '-' + i] = row
+        if (l === 'Kana') row[7] = 'id:' + row[0]
+        all[cardKey(l,type,i)] = row
       })
+  legacy["Kana-kana"] = db.Kana.kana.map(r=>r[7])
+  migrateCards()
   home()
   if ('serviceWorker' in navigator)
     navigator.serviceWorker
       .register('/sw.js')
       .catch(() => msg('Chưa bật được chế độ ngoại tuyến.'))
+}
+
+function cardKey(l,type,i){
+ return l+'-'+type+'-'+db[l][type][i][7]
+}
+// Only the original deck used numeric positions.
+function migrateCards(){
+ for(const [key,record] of Object.entries(state.cards)){
+  const match = /^(.*)-(\d+)$/.exec(key)
+  if(!match) continue
+  const id=legacy[match[1]]?.[Number(match[2])]
+  if(!id) continue
+  const target=match[1]+'-'+id
+  if(!all[target]) continue
+  state.cards[target] ??= record
+  delete state.cards[key]
+ }
+ save()
 }

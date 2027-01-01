@@ -21,7 +21,7 @@ Dấu [x] chỉ phần đã có trong mã hoặc tài liệu. Một tính năng 
 ## 03 · Ưu tiên tiếp theo cho người mới
 
 - [ ] Thêm bộ bài nhập môn tiếng Việt theo ngày về âm ghép, trường âm, nhịp, trợ từ và chia động từ. Mỗi bài có ví dụ đúng, lỗi thường gặp và câu mới sau 24 giờ.
-- [ ] Thay chỉ số bằng ID ổn định, kiểm thử chuyển dữ liệu cũ trước khi cập nhật bộ thẻ.
+- [x] Thay chỉ số bằng ID ổn định, kiểm thử chuyển dữ liệu cũ trước khi cập nhật bộ thẻ.
 - [ ] Dịch và duyệt nghĩa theo ngữ cảnh từ N5 lên N2, thêm furigana và ví dụ còn thiếu. Ghi nguồn và người duyệt.
 - [ ] Chọn thời gian rảnh, tự điều chỉnh tải và lưu vị trí trong buổi. Đo tỷ lệ đúng lần đầu sau 1 và 7 ngày.
 

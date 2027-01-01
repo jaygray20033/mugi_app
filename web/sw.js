@@ -1,4 +1,4 @@
-const version = 'mugi-3'
+const version = 'mugi-4'
 self.oninstall = (e) =>
   e.waitUntil(
     caches
@@ -15,7 +15,7 @@ self.oninstall = (e) =>
           '/backup.js',
           '/start.js',
           '/style.css',
-          '/db.json',
+          '/db.json','/legacy.json',
           '/strokes.json',
           '/course.txt',
           '/exams.txt',

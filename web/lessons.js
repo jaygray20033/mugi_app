@@ -25,7 +25,7 @@ function batch() {
       i < Math.floor((size * (a + (d === 6 ? 6 : 1))) / n);
       i++
     )
-      ids.push(l + '-' + t + '-' + (i + (w === 1 ? 104 : 0)))
+      ids.push(cardKey(l,t,i + (w === 1 ? 104 : 0)))
   }
   return ids
 }

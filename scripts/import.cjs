@@ -8,7 +8,7 @@ for(const n of [5,4,3,2]){
    if(x.character)chars.add(x.character)
    const e=x.examples?.[0]
    return [x.word||x.pattern||x.character,x.reading||[...x.onyomi||[],...x.kunyomi||[]].join(' ・ '),
-    x.meaning||x.meanings.join(', '),x.formation||x.words?.join('、')||'',e?.ja||'',e?.en||'',e?.tatoeba_id||'']
+    x.meaning||x.meanings.join(', '),x.formation||x.words?.join('、')||'',e?.ja||'',e?.en||'',e?.tatoeba_id||'','id:'+ (x.id||x.character)]
   })
   console.log(n,type,rows.length)
  }

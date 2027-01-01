@@ -36,7 +36,7 @@ async function sync(upload) {
     if (!res.ok) return msg('Không thể đồng bộ. Kiểm tra mã và máy chủ.')
     if (!upload) {
       state = await res.json()
-      save()
+      migrateCards()
     }
     localStorage.mugiKey = token
     account()

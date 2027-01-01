@@ -48,6 +48,20 @@ const assert = require('node:assert/strict')
         return [keys.size, document.body.scrollWidth]
       }),
     )
+    await p.evaluate(()=>{
+      const original = state.cards
+      const sample = {due:1234,step:2}
+      const old={'N5-vocab-0':sample,'Kana-kana-0':sample,'N2-kanji-0':sample}
+      state.cards=old
+      db.N5.vocab.reverse()
+      migrateCards()
+      migrateCards()
+      if(Object.keys(state.cards).sort().map(k=>all[k][0]).join(',')!=='あ,党,会う')throw Error('legacy migration')
+      if(Object.values(state.cards).some(c=>c.due!==1234||c.step!==2))throw Error('schedule lost')
+      db.N5.vocab.reverse()
+      state.cards=original
+      save()
+    })
     await click('Kiểm tra nhanh')
     await click('i-e')
     assert.match(await p.innerText('#reason'), /Chính xác/)
