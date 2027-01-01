@@ -48,20 +48,54 @@ const assert = require('node:assert/strict')
         return [keys.size, document.body.scrollWidth]
       }),
     )
-    await p.evaluate(()=>{
+    await p.evaluate(() => {
       const original = state.cards
-      const sample = {due:1234,step:2}
-      const old={'N5-vocab-0':sample,'Kana-kana-0':sample,'N2-kanji-0':sample}
-      state.cards=old
+      const sample = { due: 1234, step: 2 }
+      const old = {
+        'N5-vocab-0': sample,
+        'Kana-kana-0': sample,
+        'N2-kanji-0': sample,
+      }
+      state.cards = old
       db.N5.vocab.reverse()
       migrateCards()
       migrateCards()
-      if(Object.keys(state.cards).sort().map(k=>all[k][0]).join(',')!=='あ,党,会う')throw Error('legacy migration')
-      if(Object.values(state.cards).some(c=>c.due!==1234||c.step!==2))throw Error('schedule lost')
+      if (
+        Object.keys(state.cards)
+          .sort()
+          .map((k) => all[k][0])
+          .join(',') !== 'あ,党,会う'
+      )
+        throw Error('legacy migration')
+      if (
+        Object.values(state.cards).some((c) => c.due !== 1234 || c.step !== 2)
+      )
+        throw Error('schedule lost')
       db.N5.vocab.reverse()
-      state.cards=original
+      state.cards = original
       save()
     })
+    await click('Luyện bài ngày 1')
+    await click('o-a')
+    assert.match(await p.innerText('#details'), /Chưa đúng/)
+    await click('a-o')
+    await p.evaluate(() => {
+      if (
+        intro.length !== 49 ||
+        intro.some(
+          (r) =>
+            r.length !== 11 || [6, 9].some((i) => r[i].split('/').length !== 2),
+        )
+      )
+        throw Error('daily content')
+      if (state.intro[0] < Date.now() + 86395000) throw Error('too early')
+      state.intro[0] = Date.now() - 1
+      home()
+    })
+    await click('Ôn sau 24 giờ · ngày 1')
+    await click('u-e')
+    assert.equal(await p.evaluate(() => state.intro[0]), 0)
+    await click('Hôm nay')
     await click('Kiểm tra nhanh')
     await click('i-e')
     assert.match(await p.innerText('#reason'), /Chính xác/)

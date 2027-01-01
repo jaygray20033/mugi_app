@@ -25,7 +25,7 @@ function batch() {
       i < Math.floor((size * (a + (d === 6 ? 6 : 1))) / n);
       i++
     )
-      ids.push(cardKey(l,t,i + (w === 1 ? 104 : 0)))
+      ids.push(cardKey(l, t, i + (w === 1 ? 104 : 0)))
   }
   return ids
 }
@@ -85,7 +85,7 @@ function home() {
     0,
     `<section><small>${level(w)}　/　TUẦN ${w + 1}　•　NGÀY ${d > 182 ? d - 182 : d} / ${d > 182 ? 56 : 182}</small>
  <h1>${title}</h1>${q.length ? button('Ôn ' + q.length + ' thẻ →', 'study(due(),home)') : ids.length ? button(review ? 'Ôn cả tuần →' : 'Học ' + ids.length + ' thẻ →', 'study(batch(),home)') : button('Luyện thi →', 'tests()')}
- <progress value="${Object.keys(state.done).filter((k) => state.done[k] && k > 182 === d > 182).length}" max="${d > 182 ? 56 : 182}"></progress></section>
+ <progress value="${Object.keys(state.done).filter((k) => state.done[k] && k > 182 === d > 182).length}" max="${d > 182 ? 56 : 182}"></progress></section>${introPanel()}
  <article><b>${review ? 'Ôn cuối tuần' : 'Bài học tuần ' + (w + 1)}</b><p>${theory}</p><div class="soft"><div class="jp" lang="ja">${jp}</div>${meaning}<div class="row">${button('▶ Nghe mẫu', 'say(course[week()][2])')}${button('Luyện nói', 'speak(course[week()][2])')}</div><small>Nhận giọng có thể gửi tiếng nói qua dịch vụ của thiết bị. Chỉ so bản chép lời.</small></div>
  <strong>${['Đọc và nhận diện', 'Viết từ trí nhớ', 'Đặt câu mới', 'Nghe rồi chép', 'Nói nhại', 'Tự kiểm tra', 'Chữa lỗi'][(d - 1) % 7]}</strong><p>${mock[w - 23]?.[(d - 1) % 7] || drills[(d - 1) % 7]}</p><p>${task}</p>${button('Kiểm tra nhanh', 'quick()', 'primary')} ${ids.length ? button('Bộ thẻ hôm nay', 'study(batch(),home)') : ''}</article>
  <article><h2>Gợi ý cho bạn</h2>${tip}<details><summary>Chia 180 phút thế nào?</summary>20′ ôn, 40′ từ và chữ, 30′ ngữ pháp, 30′ đọc, 40′ nghe và nói, 20′ chữa lỗi. Ngày thứ bảy kiểm tra nhẹ. <a href="https://hn.jpf.go.jp/irodori" target="_blank">Irodori tiếng Việt</a></details>
