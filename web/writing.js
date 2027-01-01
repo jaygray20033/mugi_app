@@ -3,6 +3,7 @@ let lines, draw
 function pad(c) {
   $('#ink').innerHTML =
     `<div class="pad"><svg viewBox="0 0 109 109">${paths[c].map((d, i) => `<path pathLength="1" style="animation-delay:${i * 0.55}s" d="${d}"/>`).join('')}</svg><canvas width="500" height="500" aria-label="Viết tay"></canvas></div>${button('Ẩn/hiện', `$('.pad').classList.toggle('muted')`)} ${button('Lùi nét', 'lines.pop();draw()')} ${button('Viết lại', `pad('${c}')`)}<p></p>${button('Chấm chữ', 'grade()', 'primary')}<p id="grade"></p>`
+  $('#ink').insertAdjacentHTML('afterbegin','<strong class="ink-label">'+esc(c)+' · '+paths[c].length+' nét</strong>')
   const cv = $('canvas'),
     ctx = cv.getContext('2d')
   lines = []

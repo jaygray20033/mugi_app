@@ -26,33 +26,42 @@ function starterHome(d) {
   const other=Object.keys(book.runs).find(k=>+k!==d)
   const empty=d===7&&!learnedLetters().length
   const action=run?'Tiếp tục · '+(run.index+1)+'/'+run.steps.length:done?'Luyện lại':empty?'Về buổi đầu':'Bắt đầu học'
+  const next=starter.findIndex((_,i)=>!book.completed[i+1])+1
   const rows=starter.map(([name,goal],i)=>
-    `<button class="route ${d===i+1?'selected':''}" onclick="change(${i+1})"><span>${book.completed[i+1]?'✓':i+1}</span><div>${name}<small>${goal}</small></div>›</button>`).join('')
+    `<button class="route ${d===i+1?'selected':''}" onclick="starterHome(${i+1})"><span>${book.completed[i+1]?'✓':i+1}</span><div>${name}<small>${goal}</small></div>›</button>`).join('')
   view(0,`<section class="begin"><small>HIRAGANA　 /　BUỔI ${d} TRÊN 7</small>
     <h1>${lesson[0]}</h1><div lang="ja">${firstRows[d-1]||'あ 〜 ほ'}</div>
     <p>${empty?'Bạn chưa có chữ nào để ôn.':lesson[1]}</p>
     ${button(action,empty?'change(1)':'openStarter('+d+')')}
     <progress value="${count}" max="7"></progress><small>${count}/7 buổi · khoảng 15 phút/buổi</small></section>
     ${!bookDB?'<p role="alert">Cần cho phép lưu dữ liệu trang để học từng bước.</p>':''}
-    ${other?button('Học tiếp buổi '+other,'change('+other+')','wide'):''}
+    ${other?button('Học tiếp buổi '+other,'openStarter('+other+')','wide'):done&&next&&next!==d?button('Sang buổi '+next+' →','change('+next+')','wide'):''}
+    ${done?button('Xem kết quả buổi '+d,'starterResult('+d+')','wide'):''}
 
     ${welcomeReview()}${resumePanel()}
     ${due().length?button('Ôn thẻ đến hạn · '+due().length,'study(studyPlan().review,home)','wide'):''}
     <article class="steps"><h2>Tuần đầu của bạn</h2>${rows}</article>
     ${d===7?bridgePanel()+button('Sang Katakana →','change(8)','wide'):''}
-    <details><summary>Thẻ học và bài luyện thêm</summary>${planPanel()}
+    ${state.day!==d?button('← Trở về buổi đang học','home()','wide'):`<details><summary>Thẻ học và bài luyện thêm</summary>${planPanel()}
       ${button('Học theo lịch thẻ','openPlan()','wide')}${d===1?introPanel()+button('Kiểm tra nhanh','quick()'):''}
-    </details>`)
+    </details>`}`)
 }
 function openStarter(d) {
+  state.day=d
+  save()
   if(book.runs[d])return showStarter(d)
-  const row=d===7?shuffle(learnedLetters()).slice(0,20):[...firstRows[d-1]]
+  const missed=new Set(starterErrors().map(a=>a.text))
+  const row=d===7?shuffle(learnedLetters()).sort((a,b)=>Number(missed.has(b))-Number(missed.has(a))).slice(0,20):[...firstRows[d-1]]
   if(!row.length)return home()
   const steps=[{mode:'teach',text:row.join('')}]
   if(d!==7) {
     const lesson=starter[d-1]
     for(const text of shuffle(row)){
-      const pool=[...new Set([...lesson[9],...row])].filter(c=>c!==text)
+      const pool=shuffle([...new Set([...lesson[9],...row])].filter(c=>c!==text&&learnable(c,d)))
+      if(lesson[9].includes(text)){
+        const twin=[...lesson[9]].find(c=>c!==text)
+        if(learnable(twin,d))pool.sort((a,b)=>Number(b===twin)-Number(a===twin))
+      }
       steps.push({mode:'listen',text,options:shuffle([text,...pool.slice(0,2)])})
     }
     steps.push({mode:'words'},{mode:'ink',text:lesson[8]})
@@ -66,6 +75,9 @@ function openStarter(d) {
     steps.push({mode:'join',text,meaning,options})
   }
   editBook(b=>b.runs[d]={steps,index:0,start:b.events.length},()=>showStarter(d))
+}
+function learnable(c,d) {
+  return firstRows[d-1].includes(c)||learnedLetters().includes(c)
 }
 function advanceStarter(d) {
   editBook(b=>{
@@ -100,7 +112,9 @@ function showStarter(d) {
     const [word,vi]=splitWord(pair)
     return `<div class="soft">${letterTiles(word)}<p>${spell(word)} · ${vi}</p>${listenButton(word,'▶ Nghe cả từ')}</div>`
   }).join('')
-  if(mode==='ink')body=`<p>Xem ${paths[text].length} nét của <strong lang="ja" class="jp">${text}</strong>. Tô theo mẫu, sau đó ẩn mẫu và thử viết lại. Điểm chỉ so hình nét.</p><div id="ink"></div>`
+  if(mode==='ink')body=`<p>Tô theo mẫu, sau đó ẩn mẫu và thử viết lại. Điểm chỉ so hình nét.</p>
+    <div class="kana-grid">${[...firstRows[d-1]].map(c=>button(c,`pad('${c}')`,'jp')).join('')}</div>
+    <div id="ink"></div>`
   if(mode==='read')body=`<div class="glyph" lang="ja">${text}</div>
     <form onsubmit="event.preventDefault();answerStarter(${d},$('#reading').value)">
     <label for="reading">Gõ phiên âm Latin</label>

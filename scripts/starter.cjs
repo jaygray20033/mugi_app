@@ -17,6 +17,21 @@ const assert=require('node:assert/strict')
     const click=label=>page.getByRole('button',{name:label,exact:true}).click()
     const checkWidth=async()=>assert.equal(await page.evaluate(()=>document.body.scrollWidth<=innerWidth),true)
     await checkWidth()
+    await page.locator('.route').nth(2).click()
+    assert.equal(await page.evaluate(()=>state.day),1)
+    await click('Hôm nay')
+    await page.evaluate(async()=>{
+      const original=bookDB.transaction
+      bookDB.transaction=()=>{throw new DOMException('No space','QuotaExceededError')}
+      try {
+        await editBook(b=>b.completed[1]={},()=>{})
+        if(book.completed[1]||!$('aside').textContent.includes('Chưa lưu'))throw Error('quota')
+      } finally {bookDB.transaction=original}
+      for(const k of Object.keys(all).slice(0,40))state.cards[k]={step:0,due:Date.now()-dayMs*3}
+      if(studyPlan().newCards.length||studyPlan().pending.length!==40)throw Error('overdue')
+      state.cards={}
+      home()
+    })
     await page.evaluate(()=>{
       starter.slice(0,6).forEach((l,i)=>{
         for(const pair of l.slice(3,8)){
@@ -62,6 +77,8 @@ const assert=require('node:assert/strict')
           for(const c of s.text)await click(c)
           await click('Kiểm tra')
         }else if(s.mode==='ink'){
+          await page.locator('#activity .kana-grid button').last().click()
+          assert.ok(await page.locator('.ink-label').count())
           await page.tap('canvas')
           await click('Chấm chữ')
           assert.match(await page.innerText('#grade'),/100/)
@@ -125,6 +142,9 @@ const assert=require('node:assert/strict')
       await restored.getByText('Khôi phục',{exact:true}).click()
       await restored.waitForFunction(()=>Object.keys(book.completed).length===7,null,{timeout:4000})
       assert.equal(await restored.evaluate(()=>book.runs[1].index),1)
+      assert.equal(await restored.evaluate(()=>book.events.length),await page.evaluate(()=>book.events.length))
+      await restored.getByText('Khôi phục',{exact:true}).click()
+      await restored.waitForFunction(()=>book.revision===2,null,{timeout:4000})
       assert.equal(await restored.evaluate(()=>book.events.length),await page.evaluate(()=>book.events.length))
       console.log('OK restore to a clean profile')
     }
