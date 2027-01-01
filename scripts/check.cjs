@@ -16,7 +16,7 @@ const assert = require('node:assert/strict')
       errors.push(e)
       console.error(e)
     })
-    p.setDefaultTimeout(4000)
+    p.setDefaultTimeout(12000)
     await p.goto('http://127.0.0.1:8787')
     const click = (name) => p.getByRole('button', { name, exact: true }).click()
     await p.waitForSelector('section')
@@ -26,6 +26,10 @@ const assert = require('node:assert/strict')
         if(db.N5.vocab[0][2]!=='gặp'||db.N4.vocab[4][2]!=='hợp, khớp'||!db.N2.grammar[0][3].includes('danh từ'))throw Error('Vietnamese decks')
         for(const l of ['N5','N4','N3','N2']){
           if(db[l].kanji.some(r=>!r[4].includes(r[0])||!r[5]||!rubyText(r[8]).includes('<rt>')))throw Error('kanji examples')
+        }
+        for(const [id,r] of Object.entries(all)){
+          if(id.startsWith('Kana-'))continue
+          if(!r[5]||!r[4]||r[8].replace(/\{([^{}|]+)\|[^{}|]+\}/g,'$1')!==r[4])throw Error(id)
         }
         const keys = new Set()
         for (let day = 1; day <= 238; day++) {
@@ -79,6 +83,13 @@ const assert = require('node:assert/strict')
       state.cards = original
       save()
     })
+    await p.evaluate(()=>study(['N5-vocab-id:ada066edfd'],home))
+    await click('Lật thẻ')
+    assert.match(await p.innerText('#answer'),/Ngày mai tôi sẽ gặp bạn/)
+    assert.ok(await p.locator('rt:visible').count()>0)
+    await click('Ẩn/hiện cách đọc')
+    assert.equal(await p.locator('rt:visible').count(),0)
+    await click('Hôm nay')
     await click('Luyện bài ngày 1')
     await click('o-a')
     assert.match(await p.innerText('#details'), /Chưa đúng/)

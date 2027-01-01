@@ -54,4 +54,23 @@ function addKanjiWords(db) {
   }
  }
 }
-module.exports=(db)=>{translateDeck(db);addKanjiWords(db)}
+function addSentences(db) {
+ const examples=require('../content/examples.json')
+ for(const [level,groups] of Object.entries(db)){
+  for(const type of ['vocab','grammar']){
+   for(const row of groups[type]){
+    const [furigana,vi,source]=examples[level+'-'+type+'-'+row[7]]
+    const ja=furigana.replace(/\{([^{}|]+)\|[^{}|]+\}/g,'$1')
+    if(source!=='mugi')assert.equal(row[4],ja)
+    else row[6]=''
+    assert.ok(ja&&vi)
+    assert.doesNotMatch(furigana.replace(/\{[^{}]+\}/g,''),/[一-龯]/)
+    row[4]=ja
+    row[5]=vi
+    row[8]=furigana
+    row[9]=source
+   }
+  }
+ }
+}
+module.exports=(db)=>{translateDeck(db);addKanjiWords(db);addSentences(db)}

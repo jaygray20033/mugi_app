@@ -14,7 +14,7 @@ function browse(l = filter) {
       .join('')
   view(
     2,
-    `<h2>Thư viện thẻ</h2><small>Đang Việt hóa từng nhóm thẻ. Phân cấp tham khảo.</small><div class="row"><select aria-label="Cấp" onchange="browse(this.value)">${options(['Kana', 'N5', 'N4', 'N3', 'N2'], l)}</select><select aria-label="Nhóm" onchange="kind=this.value;list()">${options(Object.keys(db[l]), kind)}</select></div><input id="query" oninput="list()" placeholder="Tìm trong nhóm này…"><div id="list"></div>`,
+    `<h2>Thư viện thẻ</h2><small>Nghĩa tiếng Việt · Câu dịch tự động có nhãn riêng. Phân cấp tham khảo.</small><div class="row"><select aria-label="Cấp" onchange="browse(this.value)">${options(['Kana', 'N5', 'N4', 'N3', 'N2'], l)}</select><select aria-label="Nhóm" onchange="kind=this.value;list()">${options(Object.keys(db[l]), kind)}</select></div><input id="query" oninput="list()" placeholder="Tìm trong nhóm này…"><div id="list"></div>`,
   )
   list()
 }
@@ -54,7 +54,7 @@ function card(i) {
       2,
       `<article><h2>Đã xem hết lượt</h2>${due().length} thẻ cần ôn. ${button('Trở về', 'returnTo()')}</article>`,
     )
-  const [word, read, def, note, example, en, id] = all[deck[i]]
+  const [word, read, def, note, example, vi, id, , ruby, source] = all[deck[i]]
   const chars = [...word].filter((c) => paths[c])
   view(
     2,
@@ -62,7 +62,7 @@ function card(i) {
  ${button('▶ Nghe', 'say(target())')} ${button('Luyện nói', 'speak(target())')}
  <p><small>Micro có thể dùng dịch vụ mạng. Chỉ so bản chép lời.</small></p>
  ${recall()} ${button('Lật thẻ', 'reveal()', 'primary')}
- <div id="answer" hidden><div class="jp">${esc(read)}</div><strong>${esc(def)}</strong><p>${esc(note)}</p>${example ? `<div class="soft"><div class="jp">${rubyText(all[deck[i]][8]||example)}</div>${esc(en)} ${id ? '· Tatoeba #' + esc(id) : ''}<br>${button('Nghe ví dụ', 'say(all[deck[pos]][4])')}</div>` : ''}
+ <div id="answer" hidden><div class="jp">${esc(read)}</div><strong>${esc(def)}</strong><p>${esc(note)}</p>${example ? `<div class="soft"><div class="jp">${rubyText(ruby||example)}</div>${esc(vi)}<br><small>${source==='mt'?'Dịch máy · chưa duyệt':source==='mugi'?'Ví dụ Mugi':source==='edited'?'Mugi biên dịch':'Từ minh họa'}</small> ${id ? '· Tatoeba #' + esc(id) : ''}<br>${button('Nghe ví dụ', 'say(all[deck[pos]][4])')} ${ruby?.includes('{')?button('Ẩn/hiện cách đọc', 'toggleRuby()'):''}</div>` : ''}
  <div class="row">${button('Chưa nhớ', 'rate(false)')}${button('Đã nhớ', 'rate(true)', 'primary')}</div></div></article>
  ${chars.length ? `<article class="center"><h2>Luyện nét</h2>${chars.map((c) => button(c, `pad('${c}')`)).join(' ')}<div id="ink"></div></article>` : ''}`,
   )
@@ -143,4 +143,8 @@ function rate(ok) {
 
 function rubyText(text){
  return esc(text).replace(/\{([^{}|]+)\|([^{}|]+)\}/g,'<ruby>$1<rt>$2</rt></ruby>')
+}
+
+function toggleRuby(){
+ document.querySelectorAll('#answer rt').forEach(rt=>rt.hidden=!rt.hidden)
 }
