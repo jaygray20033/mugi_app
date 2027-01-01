@@ -36,7 +36,7 @@ function starterHome(d) {
     ${!bookDB?'<p role="alert">Cần cho phép lưu dữ liệu trang để học từng bước.</p>':''}
     ${other?button('Học tiếp buổi '+other,'change('+other+')','wide'):''}
 
-    ${resumePanel()}
+    ${welcomeReview()}${resumePanel()}
     ${due().length?button('Ôn thẻ đến hạn · '+due().length,'study(studyPlan().review,home)','wide'):''}
     <article class="steps"><h2>Tuần đầu của bạn</h2>${rows}</article>
     ${d===7?bridgePanel()+button('Sang Katakana →','change(8)','wide'):''}
@@ -175,5 +175,5 @@ function starterResult(d) {
     <p>Ghép từ · ${combined.filter(a=>a.ok).length}/${combined.length}</p>
     ${d===7?'':'<p>Nghe · '+hearing.filter(a=>a.ok).length+'/5 đúng · '+(5-hearing.length)+' chưa thử</p>'}
     <p>${passed?'Bạn có thể đi tiếp.':'Hãy luyện lại nhóm này trước khi đi tiếp.'}</p></article>
-    ${d===7?bridgePanel():''}${button('Về hôm nay','home()')}`)
+    ${welcomeReview()}${d===7?bridgePanel():''}${button('Về hôm nay','home()')}`)
 }

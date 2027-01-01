@@ -82,6 +82,29 @@ const assert=require('node:assert/strict')
       if(d===2)assert.match(await page.innerText('main'),/4\/5 chữ/)
     }
     assert.deepEqual(await page.evaluate(()=>[learnedLetters().length,book.events.filter(e=>e.retry).length,book.events.filter(e=>e.d===2&&e.mode==='listen').length]),[30,1,0])
+    await page.evaluate(()=>{
+      const first=book.events.find(a=>a.mode==='read').at
+      for(const day of [1,7]){
+        const start=first+day*dayMs
+        const at=t=>reviewList(t).find(a=>a.d===1&&a.day===day)
+        if(at(start).start!==start||at(start).late||at(start+dayMs-1).late||!at(start+dayMs).late)throw Error('review boundary')
+      }
+      Date.now=()=>first+dayMs
+      home()
+    })
+    await click('Ôn ngay · 1 từ')
+    await click('Gợi ý')
+    await page.waitForFunction(()=>!writingBook)
+    await page.fill('#latin','U-E')
+    await click('Kiểm tra')
+    await page.waitForSelector('.kana-grid')
+    assert.match(await page.innerText('main'),/Đúng sau gợi ý/)
+    await page.evaluate(()=>{
+      Date.now=()=>book.events.find(a=>a.mode==='read').at+dayMs*7
+      if(!reviewList()[0].answer.hint||!starterErrors().length)throw Error('lost hints')
+      home()
+    })
+    assert.match(await page.innerText('main'),/Ôn ngay · 6 từ/)
     assert.deepEqual(errors,[])
     console.log('OK week, audio fallback, retry, hint, writing, offline resume')
   }finally{await browser.close()}
