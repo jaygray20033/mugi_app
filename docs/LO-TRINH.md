@@ -5,10 +5,12 @@
 1. Phân biệt Hiragana dùng ghi âm và đuôi ngữ pháp, Katakana hay dùng cho từ vay mượn, Kanji thường mang nghĩa. Ví dụ 水 là nước, đọc みず, còn コーヒー là cà phê. Romaji là cách ghi âm bằng chữ Latin để bắt đầu.
 2. Đọc あ a, い i, う u, え e, お o. Nghe từng chữ và nhắc lại. Đọc いえ (nhà) rồi あお (xanh). Nếu khó phân biệt, quay lại hai chữ một lần.
 3. Viết あ theo mẫu, xem hướng ba nét. Ẩn mẫu, viết lại rồi so. Khi chữ sai, sửa nét đầu tiên bị lệch. Ngừng nhìn phiên âm trước khi gõ.
-4. Chuyển sang か き く け こ. Nếu sau 10 phút vẫn nhầm, dừng ở nhóm đầu. Nếu chưa học hết 17 thẻ, giữ nguyên ngày trong ứng dụng rồi mở buổi mới.
+4. Dừng sau năm nguyên âm. Nếu ứng dụng hiện 17 thẻ, chỉ chọn năm chữ này để luyện. Chuyển sang hàng K ở buổi tiếp theo. Xem [mẫu bảy buổi 15 phút](BUOI-HOC-MAU.md).
 5. Trước khi ngủ, thử nhận diện theo thứ tự ngẫu nhiên. Sáng mai tự viết năm nguyên âm và đọc lại hai từ. Chỉ tính đúng khi chưa xem đáp án.
 
 ## Phân bổ theo năng lực
+
+Khung 26 tuần bên dưới dành cho lịch chuyên sâu. 182 ngày × 180 phút là 546 giờ theo kế hoạch. Với 15 phút mỗi ngày, cùng khoảng thời gian chỉ có 45,5 giờ. Sau mỗi tuần, ghi số buổi thực làm, bài còn dở và kết quả tự nhớ. Nếu chưa đạt, dành buổi kế tiếp để học bù và dời mốc dự kiến. Không ép hai lịch đi cùng tốc độ.
 
 | Tuần | Mốc | Sản phẩm tự kiểm tra |
 |---|---|---|

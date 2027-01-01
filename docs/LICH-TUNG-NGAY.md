@@ -1,5 +1,7 @@
 # Sổ học 182 ngày và 56 ngày chuyển tiếp N2
 
+> Đây là bảng phân bổ kho thẻ của phiên bản cũ. Dùng để tra phạm vi, tránh coi các khoảng số là chỉ tiêu phải thuộc. Người mới bắt đầu theo [bảy buổi mẫu](BUOI-HOC-MAU.md), sau đó xem [mốc năng lực](LO-TRINH.md). Ngày ôn chỉ lấy mục từng học.
+
 Mỗi dòng lịch ghi số thứ tự thẻ trong từng nhóm của cấp đó, tính từ 1. Ngày cuối tuần chỉ rà lại, chọn 20 mục để kiểm tra. Với Kana, tuần đầu dùng Hiragana, tuần sau dùng Katakana. Tuần 27 bắt đầu sau chiến dịch N3.
 
 ## Tuần 1 · Kana · Hiragana • Bắt đầu đọc
