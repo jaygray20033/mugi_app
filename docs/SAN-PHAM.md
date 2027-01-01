@@ -1,5 +1,7 @@
 # Sản phẩm và hướng phát triển gia sư
 
+Thứ tự ưu tiên và tiêu chí bàn giao theo [kế hoạch build](BUILD.md). Xem [bài mẫu](BUOI-HOC-MAU.md) để kiểm tra cách gia sư phản hồi từ vỡ lòng đến N2.
+
 ## Người học chính
 
 Người Việt chưa biết kana, tự học bằng điện thoại, có thể chia ngày thành nhiều buổi. Mỗi lần mở cần biết học gì, vì sao phải ôn mục đó và khi nào có thể đi tiếp. Chọn PWA để dùng chung một bản web trên Android và máy tính.
@@ -23,7 +25,7 @@ Luồng dự kiến gồm phát hiện lỗi từ câu trả lời, tìm bài đ
 
 ## Mục tiêu cho bản kế tiếp
 
-1. Chọn số phút mỗi ngày, ngày thi và trình độ ban đầu. Người mới được bỏ qua bài phân loại. Khi thiếu thời gian thì dời lịch hoặc hạ mục tiêu theo lựa chọn của người học.
+1. Đã có lựa chọn số phút. Bổ sung ngày thi, trình độ ban đầu và dự báo dựa trên số buổi thực học. Người mới được bỏ qua bài phân loại. Khi thiếu thời gian thì dời lịch hoặc hạ mục tiêu theo lựa chọn của người học.
 2. Dạy cách chia động từ trước các mẫu chứa thể て, た, ない, khả năng và bị động. Thêm bài theo tình huống và giải thích tiếng Việt cho từng nhóm từ thường gặp.
 3. Nhật ký lỗi lưu câu, lựa chọn, lý do sai, lần ôn tiếp theo và kết quả chuyển sang ngữ cảnh khác. Đề xuất theo dữ liệu nhiều buổi, tránh kết luận mạnh từ một bài ngắn.
 4. Chấm nói theo bản ghi được đồng ý, kiểm tra với giáo viên Nhật và nhóm người Việt. Hỗ trợ phát lại, từ chối gửi và xóa bản ghi. Ưu tiên trường âm, âm ngắt và nhịp.

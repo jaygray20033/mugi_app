@@ -2,6 +2,23 @@
 
 Dấu [x] chỉ phần đã có trong mã hoặc tài liệu. Một tính năng thử nghiệm chưa đồng nghĩa với đạt chuẩn phát hành.
 
+## Việc làm tiếp theo trong Phase 3
+
+Ưu tiên theo [kế hoạch build](docs/BUILD.md). Các mục đã xong bên dưới mô tả bản cũ. Mỗi ô triển khai cần test và commit riêng.
+
+- [x] [Đối chiếu hành trình học](docs/DOI-CHIEU.md), [soạn buổi mẫu](docs/BUOI-HOC-MAU.md) và đặt tiêu chí nghiệm thu.
+- [ ] A1.1 Tạo bài năm nguyên âm có ID cụ thể. Kiểm tra cùng 5 chữ ở 15 và 180 phút, mở đúng nội dung đã báo.
+- [ ] A1.2 Ngày ôn lọc mục đã học. Test lịch trống, học thiếu, nghỉ 3 ngày, 40 mục quá hạn. Bỏ đường tự mở cả lô khi kế hoạch rỗng.
+- [ ] A1.3 Hôm nay có một nút chính, mục tiêu và thời gian. Xem trước ngày khác không làm mất bài dở.
+- [ ] A2.1 Chuyển dữ liệu có bản sao, lưu từng câu và khôi phục khi ngoại tuyến. Test nhập lại hai lần và hết dung lượng.
+- [ ] A2.2 Biên soạn, duyệt và tích hợp bảy buổi đầu, gồm âm thanh, luyện nét, phản hồi từng lỗi, câu mới D1/D7.
+- [ ] A2.3 Sổ lỗi theo kỹ năng. Tách gợi ý, tự chấm và kết quả lần đầu. Kiểm tra biên giờ và câu đã gặp.
+- [ ] A2.4 Học thử bảy buổi trên Android thật và đo D7 buổi cuối. Ghi bằng chứng, lỗi và kết quả khôi phục.
+- [ ] B1 Liên kết khóa, tra trong câu, sổ tay và ôn. Test lưu trùng, trở về đúng vị trí và âm thanh.
+- [ ] B2 Hoàn thiện một chủ đề N5 đủ kỹ năng, nhập vai không cần micro và bài chuyển tình huống.
+- [ ] C Duyệt theo từng khóa, xuất thống kê bài thực học. Bổ sung bài ngày sau ngày 49, theo dõi riêng số thẻ và số bài đã duyệt.
+- [ ] D/E Theo dõi các mục 04–06 bên dưới. Kiểm tra di trú, đồng bộ và phục hồi theo [thiết kế Go](docs/KY-THUAT.md).
+
 ## 01 · Nghiên cứu và thiết kế
 
 - [x] Đối chiếu thời lượng, cách tính điểm, bộ luyện chính thức và quyền sử dụng.

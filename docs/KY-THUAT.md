@@ -1,5 +1,7 @@
 # Chạy, kiểm thử và phát triển
 
+Phần dưới mô tả bản đang chạy. Xem [kế hoạch build](BUILD.md) và phần thiết kế cuối trang trước khi đổi dữ liệu.
+
 ## Cấu trúc
 
 - main.go nhúng thư mục web bằng embed.FS. HTTP mặc định chỉ nghe 127.0.0.1:8787. Biến MUGI_ADDR đổi địa chỉ lắng nghe. Không mở máy chủ thử nghiệm trực tiếp ra Internet.
@@ -53,3 +55,25 @@ Kiểm thử dùng hồ sơ tạm, duyệt 238 ngày, kiểm tra cấu trúc bà
 Chạy scripts/data.ps1 để tải nguồn cố định và tạo lại web/db.json với web/strokes.json bằng Node. Xem [ghi công OpenJLPT](../web/NOTICE.txt). Bộ thẻ rút gọn giữ một ví dụ nếu có, giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tọa độ tách từ [KanjiVG](https://kanjivg.tagaini.net/) © Ulrich Apel theo [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Hai tệp dữ liệu được phân phối riêng theo giấy phép tương ứng.
 
 web/course.txt có 8 trường phân cách bằng dấu | gồm tiêu đề, lý thuyết, mẫu, nghĩa, bài làm, câu hỏi, lựa chọn và lý do. web/exams.txt dùng dòng cấp rồi từng câu theo nhóm, đề, lựa chọn, lý do và lời thoại tùy chọn. Các lựa chọn cách bằng /, đáp án đúng đứng đầu trong nguồn rồi đảo khi hiển thị. Chạy `node scripts/docs.cjs` sau khi sửa bài. Đồng bộ quy tắc chia ngày trong lessons.js và scripts/docs.cjs khi đổi lịch.
+
+## Thiết kế tiếp theo cho Go và PWA
+
+Đề xuất, chưa có API v2. Giữ Go và embed.FS. Đợt A chạy được hoàn toàn trên máy cá nhân. Chỉ thêm đồng bộ khi đã chứng minh có thể khôi phục dữ liệu cũ.
+
+| Bản ghi | Trường chính cần có | Bất biến cần kiểm thử |
+|---|---|---|
+| Lesson | id, version, goalVi, prerequisites, steps, itemIds, minutes, reviewStatus | Đổi thứ tự dữ liệu không đổi liên kết. Chỉ tham chiếu mục hợp lệ. |
+| Question | id, version, conceptId, skill, prompt, choices, acceptedIds, rationaleVi, evidence, mediaId, variantGroup, pool | Chấm theo ID lựa chọn sau khi đảo. Câu cùng họ với đề giữ riêng không lọt vào ôn. |
+| Media | id, hash, durationMs, segments, transcriptJa, translationVi, rights | Mốc nằm trong bản thu. Thiếu bản thu thì tắt thi nghe và cho tải lại. |
+| Session | id, contentVersion, mode, order, cursor, deadline, revision, status | Giữ thứ tự, hạn và câu đang làm qua lần tải lại. |
+| Attempt | eventId, sessionId, questionId, version, attemptNo, answer, hintUsed, result, elapsedMs, occurredAt | Ghi một lần, giữ lần đầu kể cả sau khi làm lại. |
+| Review | conceptId, skill, errorType, sourceIds, dueAt, lastAttemptId | Có thể tính lại từ lịch sử mới và mốc dữ liệu cũ. |
+
+1. **Tách dữ liệu khỏi màn hình.** Tạo hàm thuần lập kế hoạch nhận bài, lịch, ngân sách và thời điểm. Dùng chung kết quả cho hiển thị và khi bấm học. Kiểm thử mốc 23 giờ 59, 24, 48, 168 và 192 giờ. Lưu thời điểm UTC, dùng múi giờ hồ sơ để gom ngày học.
+2. **Chuyển dữ liệu.** Cho xuất bản sao trước khi chuyển. Đọc localStorage.mugi bằng ánh xạ cũ, ghi vào IndexedDB trong một giao dịch có schemaVersion. Đối chiếu số mục, hạn, trạng thái ngày và lịch sử 8 câu. Thiếu ID thì giữ bản gốc và báo mục chưa khớp. Không tự tạo lần trả lời giả từ tiến độ cũ. Chạy lại không nhân đôi. Khi lỗi vẫn mở được bản cũ.
+3. **Ghi tại máy trước.** Sau mỗi câu, ghi Attempt, vị trí Session, lịch và hàng chờ gửi trong cùng giao dịch. Chỉ báo đã lưu khi thành công. Đầy bộ nhớ thì giữ câu trên màn hình, cho xuất và thử lại. Lưu bản nháp thi khi đổi đáp án, chỉ tạo kết quả cuối khi nộp. Khóa phiên thứ hai hoặc kiểm tra revision.
+4. **Go đồng bộ theo đợt.** Giữ /api/progress cho bản cũ. Đề xuất POST /api/v2/events với khóa duy nhất (owner, eventId), GET /api/v2/events?after=cursor để lấy thay đổi, PUT /api/v2/sessions/{id} kèm If-Match cho nháp. Lấy owner từ phiên đã xác thực. Ghi giao dịch vào SQLite với một máy chủ. Gửi lại cùng ID và dữ liệu trả xác nhận cũ, khác dữ liệu trả 409. Nháp sai phiên bản trả 412 và cho chọn bản cần giữ. Giới hạn kích thước từng đợt, chia nhỏ khi gặp 413. Xóa hàng chờ sau xác nhận. Không đẩy cả lịch sử vào JSON cũ giới hạn 1 MiB.
+5. **Học ngoại tuyến.** Tải theo gói có phiên bản, dung lượng và mã kiểm tra. Kiểm đủ bài, phông cần thiết và audio trước khi báo dùng ngoại tuyến. Mất mạng giữa lúc tải thì giữ gói trước. Không cache API cá nhân. Hoãn đổi service worker khi còn buổi dở. Giữ phiên bản đã dùng để chữa đề cũ.
+6. **Vận hành.** Trước khi mở công khai, thử từ hai tài khoản không thể đọc chéo, thu hồi phiên, xóa bản thu và khôi phục từ sao lưu. Log mã lỗi, độ trễ, phiên bản, số sự kiện chưa đồng bộ. Loại mã truy cập, nội dung câu trả lời và âm thanh khỏi log. Khi bản mới làm sai lịch hoặc mất dữ liệu, dừng phát hành, quay về gói trước và kiểm tra lại từ bản sao.
+
+Mỗi đợt lưu báo cáo gồm commit, thiết bị, phiên bản trình duyệt, trạng thái mạng, thao tác, kỳ vọng, kết quả thực và lỗi tồn. Dùng dữ liệu thử. Các test hiện có không xác nhận các yêu cầu v2 này.

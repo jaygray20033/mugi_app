@@ -1,5 +1,19 @@
 # Luyện thi và chữa bài
 
+Luyện thi là một nhánh của [hành trình học](BUILD.md). Người học có thể vào từ một lỗi cụ thể, luyện đúng dạng rồi quay lại bài chính.
+
+## Ba cách luyện cần xây
+
+| Chế độ | Trong lúc làm | Sau khi làm |
+|---|---|---|
+| Học một dạng | Chọn cấp, kỹ năng và dạng. Được tra, nghe lại, xin gợi ý. Ghi lần trợ giúp. | Chữa từng câu, tô đoạn căn cứ, phát đúng đoạn âm thanh, thử biến thể. |
+| Luyện một phần | Chọn có hoặc không bấm giờ. Hiện số câu trống, đã chọn, đánh dấu và còn lại. Giữ nháp khi rời trang. | Nộp riêng, báo số đúng, sai, trống và thời gian. Chọn lỗi đưa vào sổ. |
+| Thi mô phỏng | Dùng đề giữ riêng, kiểm tra âm lượng và gói tải trước khi bắt đầu. Tắt tra, gợi ý, dịch và furigana bổ sung. Đồng hồ từng phần, khóa phần đã nộp, nghe một lượt. | Chỉ mở lời giải khi kết thúc. Đánh dấu đề đã thấy. Tách kết quả có gián đoạn và đề làm lại. |
+
+Mỗi cấp có cấu hình riêng. [Đặc tả N3](https://www.jlpt.jp/e/guideline/pdf/n3_e.pdf) có 5 dạng từ, 3 ngữ pháp, 4 đọc và 5 nghe. Kiểm kê nghe theo nhiệm vụ, thông tin trọng tâm, hiểu khái quát, chọn cách diễn đạt và phản hồi nhanh. Với [N2](https://www.jlpt.jp/e/guideline/pdf/n2_e.pdf) phải có đọc đối chiếu và nghe tổng hợp. Kiểm tra từng cấp theo [bảng dạng câu JLPT](https://www.jlpt.jp/e/guideline/testsections.html) trước khi xuất bản. Số câu lấy từ gói đề đã duyệt. Không cố định 102 câu theo [một ví dụ VNJPCLUB](DOI-CHIEU.md).
+
+Khi ứng dụng trở lại từ nền, tính thời gian từ hạn đã lưu. Quá hạn thì chốt phần đúng một lần, tính câu trống vào mẫu số. Khi audio hỏng giữa phần nghe, giữ đáp án, báo phiên gián đoạn, cho chuyển sang luyện. Không tự đổi sang giọng máy. Báo cáo chia theo nhóm điểm thực tế và dạng câu. Với hai câu chỉ ghi kết quả như 1/2 và đề xuất luyện thêm, tránh xếp hạng kỹ năng từ mẫu nhỏ.
+
 ## Đề chính thức
 
 Mở [kho bài tập chính thức JLPT](https://www.jlpt.jp/e/samples/sampleindex.html), chọn cấp N5, N4, N3 hoặc N2, chọn tập 2012 hoặc Vol. 2 năm 2018. Mỗi tập gần bằng một đề thật về số câu. Mở phần câu hỏi và âm thanh trước. Sau khi hoàn thành mới mở đáp án và lời thoại. Ví dụ [đáp án N3 tập 2018](https://www.jlpt.jp/samples/sample2018/pdf/N3answer.pdf).

@@ -13,13 +13,16 @@ Mở [Mugi trên máy này](http://127.0.0.1:8787). Nếu máy chủ chưa chạ
 
 ## Mục lục
 
+- [Kế hoạch build và điều kiện dùng hằng ngày](docs/BUILD.md) · [Tiến độ triển khai](todo.md)
+- [Đối chiếu VNJPCLUB, DeKiru, Nhai Kanji và các nền tảng khác](docs/DOI-CHIEU.md)
+- [Bảy buổi đầu và mẫu chữa bài N5–N2](docs/BUOI-HOC-MAU.md) · Bản thảo để triển khai, chưa tích hợp vào app.
+
 - [Nghiên cứu, nguồn và giới hạn](docs/NGHIEN-CUU.md)
 - [Cách học và xử lý khi chậm kế hoạch](docs/LO-TRINH.md)
 - [Lịch từng ngày, bài tập và giải thích](docs/LICH-TUNG-NGAY.md)
 - [Thiết kế sản phẩm và gia sư](docs/SAN-PHAM.md)
 - [Kho đề, đáp án và quy trình biên soạn](docs/JLPT.md)
 - [Backend Go, Android, API và kiểm thử](docs/KY-THUAT.md)
-- [Tiến độ triển khai](todo.md)
 
 ## Xây dựng lại
 
