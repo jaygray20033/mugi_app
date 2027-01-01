@@ -106,7 +106,7 @@ function showStarter(d) {
     <label for="reading">Gõ phiên âm Latin</label>
     <input id="reading" autocapitalize="none" autocomplete="off" spellcheck="false" required maxlength="8">
     <button class="primary wide">Kiểm tra</button></form>${button('Gợi ý','starterHint('+d+')')}`
-  if(mode==='join')body=`<div class="soft center"><strong class="jp">${spell(text)}</strong><br>${s.meaning}</div>
+  if(mode==='join')body=`<div class="soft center"><strong class="jp">${spell(text)}</strong><br>${esc(s.meaning)}</div>
     <div class="glyph" id="tiles" lang="ja"></div><div class="kana-grid">${s.options.map(c=>button(c,`addTile('${c}',${text.length})`,'jp')).join('')}</div>
     ${button('Xóa một chữ',"$('#tiles').textContent=$('#tiles').textContent.slice(0,-1)")}
     ${button('Kiểm tra',`answerStarter(${d},$('#tiles').textContent)`,'wide primary')}`
@@ -158,7 +158,7 @@ function starterFeedback(d,s) {
     s.mode==='listen'?a.answer+' đọc là '+soundOf(a.answer)+'.':(d<7?starter[d-1][10]:'Đọc chậm rồi nhắc lại.')
   $('#activity').innerHTML=`<div class="glyph" lang="ja">${s.text}</div><p class="center jp">${spell(s.text)}</p>`
   $('#coach').innerHTML=`<div class="feedback ${a.ok?'':'bad'}"><strong>${a.ok?(a.hint?'Đúng sau gợi ý':'Chính xác'):'Bạn đã nhập '+esc(a.answer)}</strong>
-    <p>${a.ok?(s.meaning||'Hãy thử đọc to một lần nữa.'):explain}</p>${listenButton(s.text,'▶ Nghe mẫu')}
+    <p>${a.ok?esc(s.meaning||'Hãy thử đọc to một lần nữa.'):explain}</p>${listenButton(s.text,'▶ Nghe mẫu')}
     ${!a.ok&&s.mode==='listen'?listenButton(a.answer,'So sánh '+a.answer):''}</div>`
 }
 function starterResult(d) {

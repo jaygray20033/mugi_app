@@ -10,6 +10,7 @@ function account() {
   )
 }
 async function sync(upload) {
+  if(!bookDB||writingBook)return msg('Chờ lưu buổi học hoặc kiểm tra bộ nhớ trước khi đồng bộ.')
   let token = $('#token').value.trim()
   if (!token && upload)
     token = Array.from(crypto.getRandomValues(new Uint8Array(32)), (x) =>
@@ -31,11 +32,21 @@ async function sync(upload) {
         Authorization: 'Bearer ' + token,
         'Content-Type': 'application/json',
       },
-      body: upload ? JSON.stringify(state) : undefined,
+      body: upload ? JSON.stringify({...state,week:book}) : undefined,
     })
     if (!res.ok) return msg('Không thể đồng bộ. Kiểm tra mã và máy chủ.')
     if (!upload) {
-      state = await res.json()
+      const {week,...restored}=await res.json()
+      if(week){
+        const saved=await editBook(b=>{
+          b.runs=week.runs
+          b.completed=week.completed
+          b.events=week.events
+          b.hints=week.hints||{}
+        },()=>{},true)
+        if(!saved)return
+      }
+      state = restored
       localStorage.removeItem('mugiSession')
       migrateCards()
     }

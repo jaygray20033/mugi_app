@@ -27,7 +27,7 @@ async function loadBook() {
     bookDB=null
   }
 }
-async function editBook(update,render) {
+async function editBook(update,render,restore=false) {
   if(writingBook)return
   writingBook=true
   const page=$('main').firstElementChild
@@ -41,6 +41,7 @@ async function editBook(update,render) {
       const read=store.get('week')
       read.onsuccess=()=>{
         if(read.result?.revision!==book.revision)return tx.abort()
+        if(restore)store.put({book,state},'before-restore')
         store.put(next,'week')
       }
       tx.oncomplete=resolve
@@ -54,4 +55,5 @@ async function editBook(update,render) {
     writingBook=false
   }
   if(page?.isConnected) render()
+  return true
 }

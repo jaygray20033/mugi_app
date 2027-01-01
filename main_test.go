@@ -27,6 +27,13 @@ func TestBackup(t *testing.T) {
 	call("GET", "../bad", "", 401)
 	call("PUT", key, "{}", 400)
 	data := `{"day":5,"cards":{},"done":{},"history":[]}`
+	week := `{"week":{"runs":{"1":{"steps":[{"mode":"read","text":"あ"}],"index":0}},"completed":{},"events":[]},` + data[1:]
+	call("PUT", key, week, 204)
+	if !strings.Contains(call("GET", key, "", 200), "あ") {
+		t.Fatal("lost lesson")
+	}
+	call("PUT", key, strings.Replace(week, "あ", "wrong", 1), 400)
+	call("PUT", key, strings.Replace(week, `"index":0`, `"index":1`, 1), 400)
 	call("PUT", key, strings.Replace(data, "{", `{"minutes":13,`, 1), 400)
 	call("PUT", key, strings.Replace(data, "{", `{"minutes":30,`, 1), 204)
 	call("PUT", key, data, 204)
