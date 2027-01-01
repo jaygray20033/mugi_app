@@ -15711,503 +15711,503 @@
  ],
  "N3-grammar-id:wake-de-wa-nai": [
   "{料理|りょうり}が{嫌|きら}いなわけではないが、{毎日|まいにち}{作|つく}る{時間|じかん}がない。",
-  "Không phải là tôi không thích nấu ăn, nhưng tôi không có thời gian nấu ăn mỗi ngày.",
-  "mt"
+  "Không phải tôi ghét nấu ăn, chỉ là tôi không có thời gian nấu mỗi ngày.",
+  "edited"
  ],
  "N3-grammar-id:wake-ga-nai": [
   "こんなに{練習|れんしゅう}したんだから、{負|ま}けるわけがない。",
-  "Chúng ta đã luyện tập rất chăm chỉ, nên sẽ không có cách nào thua được.",
-  "mt"
+  "Đã luyện tập nhiều thế này thì không thể nào thua được.",
+  "edited"
  ],
  "N3-grammar-id:wake-ni-wa-ikanai": [
   "{明日|あした}は{大事|だいじ}な{会議|かいぎ}があるから、{休|やす}むわけにはいかない。",
-  "Ngày mai có một cuộc họp quan trọng, nên tôi không thể nghỉ hôm nay được.",
-  "mt"
+  "Mai có cuộc họp quan trọng nên tôi không thể nghỉ được.",
+  "edited"
  ],
  "N3-grammar-id:mono-da": [
   "{子|こ}どものころは、この{川|かわ}でよく{泳|およ}いだものだ。",
-  "Khi còn nhỏ, tôi thường bơi ở dòng sông này rất nhiều.",
-  "mt"
+  "Hồi nhỏ tôi thường bơi ở con sông này.",
+  "edited"
  ],
  "N3-grammar-id:mono-de-wa-nai": [
   "{人|ひと}の{失敗|しっぱい}を{笑|わら}うものではない。",
-  "Anh không nên cười vào lỗi lầm của người khác.",
-  "mt"
+  "Không nên cười nhạo thất bại của người khác.",
+  "edited"
  ],
  "N3-grammar-id:mono-mon": [
   "「どうして{食|た}べないの？」「だって、ピーマン{嫌|きら}いなんだもん。」",
-  "\"Tại sao bạn không ăn?\" \"Vì tôi ghét tiêu xanh! \"",
-  "mt"
+  "“Sao con không ăn?” “Vì con ghét ớt chuông mà.”",
+  "edited"
  ],
  "N3-grammar-id:mono-dakara-mono-de": [
   "{道|みち}がすごく{混|こ}んでいたものだから、{約束|やくそく}の{時間|じかん}に{間|ま}に{合|あ}わなかった。",
-  "Đường xá rất đông đúc, nên tôi không thể đến đúng giờ.",
-  "mt"
+  "Vì đường đông quá nên tôi không kịp giờ hẹn.",
+  "edited"
  ],
  "N3-grammar-id:koto-da": [
   "{日本語|にほんご}が{上手|じょうず}になりたいなら、{毎日|まいにち}{少|すこ}しずつでも{話|はな}すことだ。",
-  "Nếu muốn học tiếng Nhật tốt, bạn nên nói mỗi ngày, dù chỉ một chút.",
-  "mt"
+  "Muốn giỏi tiếng Nhật thì mỗi ngày nên nói dù chỉ một chút.",
+  "edited"
  ],
  "N3-grammar-id:koto-wa-nai": [
   "{簡単|かんたん}な{手術|しゅじゅつ}ですから、そんなに{心配|しんぱい}することはありませんよ。",
-  "Đó chỉ là một chiến dịch đơn giản, nên không cần phải lo lắng quá nhiều.",
-  "mt"
+  "Chỉ là phẫu thuật đơn giản nên bạn không cần lo đến vậy đâu.",
+  "edited"
  ],
  "N3-grammar-id:koto-ni-shite-iru": [
   "{健康|けんこう}のために、{週|しゅう}に{三|さん}{回|かい}はジムに{通|かよ}うことにしている。",
-  "Vì sức khỏe, tôi đặt ra luật là đi tập thể dục ít nhất ba lần một tuần.",
-  "mt"
+  "Để giữ sức khỏe, tôi đặt lệ đi tập ít nhất ba lần mỗi tuần.",
+  "edited"
  ],
  "N3-grammar-id:koto-ni-natte-iru": [
   "この{寮|りょう}では、{夜|よる}{十|じゅう}{一|いち}{時|じ}までに{戻|もど}ることになっている。",
-  "Ở ký túc xá này, đáng lẽ anh phải về trước 11 giờ tối.",
-  "mt"
+  "Ký túc xá này quy định phải về chậm nhất lúc 11 giờ đêm.",
+  "edited"
  ],
  "N3-grammar-id:koto-instruction": [
   "レポートは、{来週|らいしゅう}の{金曜日|きんようび}までに{提出|ていしゅつ}すること。",
-  "Báo cáo phải được đệ trình vào thứ sáu tới.",
-  "mt"
+  "Phải nộp báo cáo chậm nhất vào thứ sáu tuần sau.",
+  "edited"
  ],
  "N3-grammar-id:you-ni-iu-you-ni-tanomu": [
   "{医者|いしゃ}に、お{酒|さけ}を{飲|の}みすぎないように{言|い}われた。",
-  "Bác sĩ bảo tôi không được uống quá nhiều.",
-  "mt"
+  "Bác sĩ dặn tôi đừng uống quá nhiều rượu.",
+  "edited"
  ],
  "N3-grammar-id:you-to-suru": [
   "ドアを{開|あ}けようとしたが、{鍵|かぎ}がかかっていて{開|あ}かなかった。",
-  "Tôi đã cố mở cửa, nhưng nó bị khóa và không mở.",
-  "mt"
+  "Tôi định mở cửa nhưng cửa đã khóa nên không mở được.",
+  "edited"
  ],
  "N3-grammar-id:sou-ni-nai-sou-mo-nai": [
   "この{雨|あめ}は、{夕方|ゆうがた}までやみそうにない。",
-  "Mưa không thể dừng lại trước khi trời tối.",
-  "mt"
+  "Xem ra mưa sẽ không tạnh trước chiều tối.",
+  "edited"
  ],
  "N3-grammar-id:ippou-da": [
   "この{町|まち}の{人口|じんこう}は、{減|へ}る{一方|いっぽう}だ。",
-  "Dân số thị trấn này cứ thu hẹp lại.",
-  "mt"
+  "Dân số thị trấn này cứ giảm dần.",
+  "edited"
  ],
  "N3-grammar-id:ippou-de": [
   "インターネットは{便利|べんり}な{一方|いっぽう}で、{危険|きけん}な{面|めん}もある。",
-  "Internet thuận tiện, nhưng mặt khác, nó có những mối nguy hiểm.",
-  "mt"
+  "Internet tiện lợi nhưng cũng có những mặt nguy hiểm.",
+  "edited"
  ],
  "N3-grammar-id:ni-taishite": [
   "お{客様|きゃくさま}に{対|たい}して、そんな{言|い}い{方|かた}をしてはいけない。",
-  "Anh không được nói với khách hàng như vậy.",
-  "mt"
+  "Không được nói với khách hàng kiểu đó.",
+  "edited"
  ],
  "N3-grammar-id:ni-tsuite": [
   "{今日|きょう}の{授業|じゅぎょう}では、{日本|にほん}の{食|しょく}{文化|ぶんか}について{話|はな}し{合|あ}いました。",
-  "Trong lớp học ngày nay, chúng ta đã thảo luận về văn hóa thực phẩm Nhật Bản.",
-  "mt"
+  "Trong giờ học hôm nay chúng tôi đã thảo luận về văn hóa ẩm thực Nhật Bản.",
+  "edited"
  ],
  "N3-grammar-id:ni-yotte-ni-yoru": [
   "この{橋|はし}は、{有名|ゆうめい}な{建築|けんちく}{家|か}によって{設計|せっけい}された。",
-  "Cây cầu này được thiết kế bởi một kiến trúc sư nổi tiếng.",
-  "mt"
+  "Cầu này do một kiến trúc sư nổi tiếng thiết kế.",
+  "edited"
  ],
  "N3-grammar-id:ni-yoru-to-ni-yoreba": [
   "{天気|てんき}{予報|よほう}によると、{週末|しゅうまつ}は{大雪|おおゆき}になるそうだ。",
-  "Theo dự báo thời tiết, cuối tuần này sẽ có tuyết rơi dày.",
-  "mt"
+  "Theo dự báo thời tiết, cuối tuần tuyết sẽ rơi dày.",
+  "edited"
  ],
  "N3-grammar-id:bakari-de-naku": [
   "この{映画|えいが}は{子|こ}どもばかりでなく、{大人|おとな}も{楽|たの}しめる。",
-  "Không chỉ trẻ con mà cả người lớn cũng có thể thích bộ phim này.",
-  "mt"
+  "Phim này không chỉ trẻ em mà người lớn xem cũng thích.",
+  "edited"
  ],
  "N3-grammar-id:dake-de-naku": [
   "この{店|みせ}は{料理|りょうり}がおいしいだけでなく、{値段|ねだん}も{安|やす}い。",
-  "Nhà hàng này không chỉ có thức ăn ngon mà còn rẻ nữa.",
-  "mt"
+  "Quán này đồ ăn vừa ngon vừa rẻ.",
+  "edited"
  ],
  "N3-grammar-id:mo-ba-mo": [
   "{彼女|かのじょ}は{歌|うた}も{歌|うた}えば、ピアノも{弾|ひ}く。",
-  "Cô ấy vừa hát vừa chơi piano.",
-  "mt"
+  "Cô ấy vừa biết hát vừa biết chơi dương cầm.",
+  "edited"
  ],
  "N3-grammar-id:rashii-typical-of": [
   "{今日|きょう}は{春|はる}らしい{暖|あたた}かい{一|いち}{日|にち}だった。",
-  "Hôm nay là một ngày ấm áp, như mùa xuân vậy.",
-  "mt"
+  "Hôm nay là một ngày ấm áp đúng chất mùa xuân.",
+  "edited"
  ],
  "N3-grammar-id:ppoi": [
   "この{服|ふく}はちょっと{子|こ}どもっぽいから、{別|べつ}のにしよう。",
-  "Bộ đồ này hơi trẻ con một chút, nên hãy đi với bộ khác.",
-  "mt"
+  "Bộ này hơi trẻ con, chọn bộ khác đi.",
+  "edited"
  ],
  "N3-grammar-id:teki": [
   "{日本|にほん}の{伝統|でんとう}{的|てき}な{料理|りょうり}を{食|た}べてみたい。",
-  "Tôi muốn thử đồ ăn Nhật truyền thống.",
-  "mt"
+  "Tôi muốn ăn thử món truyền thống của Nhật.",
+  "edited"
  ],
  "N3-grammar-id:you-na-you-ni-like": [
   "{私|わたし}も、あなたのような{優|やさ}しい{看護|かんご}{師|し}になりたいです。",
-  "Tôi cũng muốn trở thành một y tá tốt bụng như cô.",
-  "mt"
+  "Tôi cũng muốn trở thành một điều dưỡng dịu dàng như bạn.",
+  "edited"
  ],
  "N3-grammar-id:marude-you-da": [
   "この{部屋|へや}は{広|ひろ}くて{明|あか}るくて、まるでホテルのようだ。",
-  "Căn phòng này quá to và sáng, nó giống như một khách sạn.",
-  "mt"
+  "Phòng này rộng và sáng, cứ như khách sạn vậy.",
+  "edited"
  ],
  "N3-grammar-id:ni-chigai-nai": [
   "{隣|となり}の{家|いえ}は{何|なん}{日|にち}も{電気|でんき}が{消|き}えている。{家族|かぞく}で{旅行|りょこう}に{出|で}かけたに{違|ちが}いない。",
-  "Mấy ngày nay đèn nhà bên cạnh tắt rồi, gia đình hẳn phải đi chơi xa lắm.",
-  "mt"
+  "Nhà bên tắt đèn mấy ngày rồi. Chắc hẳn cả nhà đã đi du lịch.",
+  "edited"
  ],
  "N3-grammar-id:ni-kimatte-iru": [
   "{練習|れんしゅう}もしないで{試合|しあい}に{出|で}たら、{負|ま}けるに{決|き}まっている。",
-  "Nếu bạn chơi trận đấu mà không luyện tập, bạn sẽ thua.",
-  "mt"
+  "Không tập mà đi thi đấu thì chắc chắn thua.",
+  "edited"
  ],
  "N3-grammar-id:ki-ga-suru": [
   "この{人|ひと}とは、どこかで{会|あ}ったことがある{気|き}がする。",
-  "Tôi cảm thấy như tôi đã gặp người này ở đâu đó trước đây.",
-  "mt"
+  "Tôi có cảm giác từng gặp người này ở đâu đó.",
+  "edited"
  ],
  "N3-grammar-id:zu-ni": [
   "けさは{朝|あさ}ご{飯|はん}を{食|た}べずに{家|いえ}を{出|で}た。",
-  "Sáng nay tôi rời nhà mà không ăn sáng.",
-  "mt"
+  "Sáng nay tôi ra khỏi nhà mà không ăn sáng.",
+  "edited"
  ],
  "N3-grammar-id:mama": [
   "エアコンをつけたまま{寝|ね}てしまい、{風邪|かぜ}をひいた。",
-  "Tôi ngủ gật với máy điều hòa và bị cảm lạnh.",
-  "mt"
+  "Tôi ngủ quên khi vẫn bật điều hòa nên bị cảm.",
+  "edited"
  ],
  "N3-grammar-id:uchi-ni": [
   "{若|わか}いうちに、いろいろな{国|くに}を{旅行|りょこう}したほうがいい。",
-  "Bạn nên du lịch đến nhiều quốc gia khi bạn còn trẻ.",
-  "mt"
+  "Khi còn trẻ, bạn nên đi du lịch nhiều nước.",
+  "edited"
  ],
  "N3-grammar-id:tokoro-ni-tokoro-e-tokoro-o": [
   "{出|で}かけようとしているところに、{友達|ともだち}から{電話|でんわ}がかかってきた。",
-  "Ngay khi tôi chuẩn bị ra ngoài, một người bạn gọi.",
-  "mt"
+  "Đúng lúc tôi định ra ngoài thì bạn gọi đến.",
+  "edited"
  ],
  "N3-grammar-id:ba-hodo": [
   "{日本語|にほんご}は、{勉強|べんきょう}すればするほど{面白|おもしろ}くなる。",
-  "Càng học tiếng Nhật, bạn càng thấy thú vị.",
-  "mt"
+  "Tiếng Nhật càng học càng thú vị.",
+  "edited"
  ],
  "N3-grammar-id:hodo": [
   "{昨日|きのう}は、{立|た}っていられないほど{疲|つか}れていた。",
-  "Hôm qua tôi mệt đến nỗi không đứng nổi.",
-  "mt"
+  "Hôm qua tôi mệt đến mức không đứng nổi.",
+  "edited"
  ],
  "N3-grammar-id:kurai-gurai-extent": [
   "おなかが{痛|いた}くて、{歩|ある}けないくらいだった。",
-  "Bụng tôi đau đến mức không thể đi nổi.",
-  "mt"
+  "Tôi đau bụng đến mức gần như không đi được.",
+  "edited"
  ],
  "N3-grammar-id:sae": [
   "{忙|いそが}しくて、{昼|ひる}ご{飯|はん}を{食|た}べる{時間|じかん}さえなかった。",
-  "Tôi bận đến mức không có thời gian để ăn trưa.",
-  "mt"
+  "Tôi bận đến mức ngay cả thời gian ăn trưa cũng không có.",
+  "edited"
  ],
  "N3-grammar-id:sae-ba": [
   "このアプリさえあれば、どこでも{日本語|にほんご}の{勉強|べんきょう}ができる。",
-  "Miễn là bạn có ứng dụng này, bạn có thể học tiếng Nhật ở bất cứ đâu.",
-  "mt"
+  "Chỉ cần có ứng dụng này là có thể học tiếng Nhật ở bất cứ đâu.",
+  "edited"
  ],
  "N3-grammar-id:koso": [
   "「いつもありがとう。」「いえ、こちらこそ。」",
-  "'Cảm ơn cho tất cả mọi thứ.' 'Không, cảm ơn!'",
-  "mt"
+  "“Cảm ơn bạn đã luôn giúp tôi.” “Không, chính tôi mới phải cảm ơn.”",
+  "edited"
  ],
  "N3-grammar-id:to-shite": [
   "{兄|あに}は、エンジニアとしてアメリカの{会社|かいしゃ}で{働|はたら}いている。",
-  "Anh trai tôi làm kỹ sư tại một công ty Mỹ.",
-  "mt"
+  "Anh tôi làm kỹ sư ở một công ty Mỹ.",
+  "edited"
  ],
  "N3-grammar-id:ni-totte": [
   "{私|わたし}にとって、{家族|かぞく}は{何|なに}よりも{大切|たいせつ}なものです。",
-  "Với tôi, gia đình quan trọng hơn bất cứ điều gì.",
-  "mt"
+  "Với tôi, gia đình quan trọng hơn bất cứ thứ gì.",
+  "edited"
  ],
  "N3-grammar-id:ni-shite-wa": [
   "{初|はじ}めて{作|つく}ったにしては、このケーキはよくできている。",
-  "Lần thử đầu tiên, chiếc bánh này rất ngon.",
-  "mt"
+  "Lần đầu làm mà bánh này được thế là giỏi rồi.",
+  "edited"
  ],
  "N3-grammar-id:ni-shite-mo": [
   "{忙|いそが}しかったにしても、{電話|でんわ}{一本|いっぽん}ぐらいできたでしょう。",
-  "Ngay cả khi bận rộn, bạn cũng có thể gọi một cuộc điện thoại.",
-  "mt"
+  "Dù bận thì ít ra bạn cũng gọi được một cuộc điện thoại chứ.",
+  "edited"
  ],
  "N3-grammar-id:ni-kanshite-ni-kansuru": [
   "{新|あたら}しいサービスに{関|かん}してご{質問|しつもん}がある{方|かた}は、{受付|うけつけ}までどうぞ。",
-  "Bất cứ ai có thắc mắc về dịch vụ mới, vui lòng đến bàn tiếp tân.",
-  "mt"
+  "Ai có câu hỏi về dịch vụ mới xin mời đến quầy tiếp tân.",
+  "edited"
  ],
  "N3-grammar-id:ni-kurabete": [
   "{今年|ことし}の{夏|なつ}は、{去年|きょねん}に{比|くら}べてずいぶん{涼|すず}しい。",
-  "Mùa hè này tuyệt hơn nhiều so với năm ngoái.",
-  "mt"
+  "So với năm ngoái, hè năm nay mát hơn hẳn.",
+  "edited"
  ],
  "N3-grammar-id:ni-kawatte": [
   "{入院|にゅういん}{中|ちゅう}の{社長|しゃちょう}に{代|か}わって、{副|ふく}{社長|しゃちょう}があいさつをした。",
-  "Phó tổng thống đã phát biểu thay mặt Tổng thống, đang ở bệnh viện.",
-  "mt"
+  "Phó giám đốc thay mặt giám đốc đang nằm viện phát biểu chào mừng.",
+  "edited"
  ],
  "N3-grammar-id:kawari-ni": [
   "{今日|きょう}は{外|そと}で{食|た}べる{代|か}わりに、{家|いえ}でカレーを{作|つく}った。",
-  "Thay vì ăn ở ngoài hôm nay, tôi làm cà ri ở nhà.",
-  "mt"
+  "Hôm nay thay vì ăn ngoài, tôi nấu cà ri ở nhà.",
+  "edited"
  ],
  "N3-grammar-id:ni-shitagatte": [
   "{係|かかり}の{人|ひと}の{指示|しじ}に{従|したが}って、{落|お}ち{着|つ}いて{避難|ひなん}してください。",
-  "Xin hãy bình tĩnh sơ tán, làm theo chỉ thị của nhân viên.",
-  "mt"
+  "Xin bình tĩnh sơ tán theo hướng dẫn của người phụ trách.",
+  "edited"
  ],
  "N3-grammar-id:ni-tsurete": [
   "{年|とし}をとるにつれて、{朝|あさ}{早|はや}く{目|め}が{覚|さ}めるようになった。",
-  "Khi tôi già đi, tôi bắt đầu thức dậy sớm vào buổi sáng.",
-  "mt"
+  "Càng lớn tuổi tôi càng hay thức giấc sớm.",
+  "edited"
  ],
  "N3-grammar-id:to-tomo-ni": [
   "{社長|しゃちょう}は、{社員|しゃいん}とともに{新|あたら}しい{工場|こうじょう}の{完成|かんせい}を{喜|よろこ}んだ。",
-  "Tổng thống công ty đã ăn mừng việc hoàn thành nhà máy mới cùng với nhân viên.",
-  "mt"
+  "Giám đốc cùng nhân viên vui mừng vì nhà máy mới đã hoàn thành.",
+  "edited"
  ],
  "N3-grammar-id:tabi-ni": [
   "この{写真|しゃしん}を{見|み}るたびに、{大学|だいがく}{時代|じだい}を{思|おも}い{出|だ}す。",
-  "Mỗi lần nhìn bức ảnh này, tôi đều nhớ những ngày học đại học của mình.",
-  "mt"
+  "Mỗi khi nhìn bức ảnh này, tôi lại nhớ thời đại học.",
+  "edited"
  ],
  "N3-grammar-id:goto-ni": [
   "このバスは{十|じゅう}{五|ご}{分|ふん}ごとに{出|で}ています。",
-  "Mỗi 15 phút chiếc xe buýt này lại rời đi.",
-  "mt"
+  "Cứ mười lăm phút lại có một chuyến xe buýt này khởi hành.",
+  "edited"
  ],
  "N3-grammar-id:saichuu-ni": [
   "{大事|だいじ}な{会議|かいぎ}の{最中|さいちゅう}に、{携帯|けいたい}{電話|でんわ}が{鳴|な}ってしまった。",
-  "Điện thoại di động của tôi bị hư ngay giữa cuộc họp quan trọng.",
-  "mt"
+  "Điện thoại của tôi lỡ đổ chuông ngay giữa cuộc họp quan trọng.",
+  "edited"
  ],
  "N3-grammar-id:tsuide-ni": [
   "{郵便|ゆうびん}{局|きょく}へ{行|い}くついでに、この{手紙|てがみ}も{出|だ}してきてくれる？",
-  "Từ khi anh đến bưu điện, anh cũng có thể gửi bức thư này không?",
-  "mt"
+  "Nhân tiện đi bưu điện, bạn gửi luôn lá thư này giúp tôi nhé?",
+  "edited"
  ],
  "N3-grammar-id:okage-de": [
   "{先輩|せんぱい}が{手伝|てつだ}ってくれたおかげで、{仕事|しごと}が{早|はや}く{終|お}わった。",
-  "Nhờ sự giúp đỡ của đồng nghiệp cũ của tôi, công việc đã xong sớm.",
-  "mt"
+  "Nhờ người đi trước giúp đỡ nên tôi xong việc sớm.",
+  "edited"
  ],
  "N3-grammar-id:sei-de": [
   "{電車|でんしゃ}が{遅|おく}れたせいで、{面接|めんせつ}に{遅刻|ちこく}してしまった。",
-  "Vì xe lửa bị trễ, nên tôi trễ giờ phỏng vấn.",
-  "mt"
+  "Tại tàu trễ nên tôi đến phỏng vấn muộn.",
+  "edited"
  ],
  "N3-grammar-id:ta-totan-ta-totan-ni": [
   "{立|た}ち{上|あ}がったとたんに、めまいがした。",
-  "Lúc tôi đứng dậy, tôi cảm thấy chóng mặt.",
-  "mt"
+  "Vừa đứng dậy tôi liền thấy chóng mặt.",
+  "edited"
  ],
  "N3-grammar-id:tara-ta": [
   "{窓|まど}を{開|あ}けたら、{外|そと}は{一|いち}{面|めん}の{雪|ゆき}だった。",
-  "Khi tôi mở cửa sổ ra, mọi thứ bên ngoài đều phủ đầy tuyết.",
-  "mt"
+  "Mở cửa sổ ra thì thấy bên ngoài tuyết phủ trắng xóa.",
+  "edited"
  ],
  "N3-grammar-id:tatte-datte": [
   "{今|いま}から{急|いそ}いだって、もう{間|ま}に{合|あ}わないよ。",
-  "Ngay cả khi anh nhanh lên, anh cũng không làm được đâu.",
-  "mt"
+  "Giờ có vội cũng không kịp nữa đâu.",
+  "edited"
  ],
  "N3-grammar-id:nai-koto-wa-nai": [
   "{辛|から}い{料理|りょうり}は{食|た}べられないことはないけど、あまり{好|す}きじゃない。",
-  "Không phải là tôi không thể ăn thức ăn cay, nhưng tôi thực sự không thích nó.",
-  "mt"
+  "Đồ cay thì không phải tôi không ăn được, nhưng tôi không thích lắm.",
+  "edited"
  ],
  "N3-grammar-id:te-shou-ga-nai-te-shikata-ga-nai": [
   "{昨日|きのう}あまり{寝|ね}ていないので、{眠|ねむ}くてしょうがない。",
-  "Tối qua tôi hầu như không ngủ, nên tôi rất buồn ngủ.",
-  "mt"
+  "Hôm qua ngủ ít nên giờ tôi buồn ngủ không chịu được.",
+  "edited"
  ],
  "N3-grammar-id:te-tamaranai": [
   "この{部屋|へや}はエアコンがなくて、{暑|あつ}くてたまらない。",
-  "Căn phòng này không có điều hòa, nó nóng không thể chịu nổi.",
-  "mt"
+  "Phòng này không có điều hòa, nóng không chịu nổi.",
+  "edited"
  ],
  "N3-grammar-id:te-hajimete": [
   "{病気|びょうき}になってはじめて、{健康|けんこう}のありがたさが{分|わ}かった。",
-  "Chỉ sau khi bị bệnh, tôi mới biết quý trọng sức khỏe quý giá như thế nào.",
-  "mt"
+  "Đến khi bị bệnh tôi mới hiểu sức khỏe quý giá thế nào.",
+  "edited"
  ],
  "N3-grammar-id:te-bakari-iru": [
   "{弟|おとうと}は{休|やす}みの{日|ひ}、ゲームをしてばかりいる。",
-  "Ngày nghỉ, em trai tôi không làm gì ngoài việc chơi đùa.",
-  "mt"
+  "Ngày nghỉ em trai tôi chỉ toàn chơi điện tử.",
+  "edited"
  ],
  "N3-grammar-id:ba-ii": [
   "「この{書類|しょるい}、どこに{出|だ}せばいいですか。」「{二|に}{階|かい}の{受付|うけつけ}に{出|だ}してください。」",
-  "'Tôi nên bàn tay trong hình thức này?' 'Xin vui lòng đưa nó đến bàn tiếp tân trên tầng hai.'",
-  "mt"
+  "“Tôi nên nộp giấy tờ này ở đâu?” “Xin nộp tại quầy tiếp tân tầng hai.”",
+  "edited"
  ],
  "N3-grammar-id:baai-wa": [
   "{雨|あめ}の{場合|ばあい}は、{試合|しあい}は{中止|ちゅうし}になります。",
-  "Trong trường hợp có mưa, trò chơi sẽ bị hủy bỏ.",
-  "mt"
+  "Nếu trời mưa, trận đấu sẽ bị hủy.",
+  "edited"
  ],
  "N3-grammar-id:to-sureba-to-shitara": [
   "もし{宝|たから}くじで{一|いち}{億|おく}{円|えん}{当|あ}たったとしたら、{何|なに}に{使|つか}いますか。",
-  "Nếu bạn thắng 100 triệu yên trong xổ số, bạn sẽ tiêu nó vào đâu?",
-  "mt"
+  "Giả sử trúng xổ số một trăm triệu yên, bạn sẽ dùng vào việc gì?",
+  "edited"
  ],
  "N3-grammar-id:to-shite-mo": [
   "{親|おや}に{反対|はんたい}されたとしても、{私|わたし}は{留学|りゅうがく}するつもりだ。",
-  "Dù cha mẹ tôi có phản đối, tôi cũng định đi du học.",
-  "mt"
+  "Dù bố mẹ phản đối tôi vẫn định đi du học.",
+  "edited"
  ],
  "N3-grammar-id:toka-hearsay": [
   "{駅前|えきまえ}の{本屋|ほんや}、{今月|こんげつ}で{閉店|へいてん}するとか。{寂|さび}しくなりますね。",
-  "Tôi nghe nói hiệu sách ở nhà ga sẽ đóng cửa vào cuối tháng này.",
-  "mt"
+  "Nghe nói hiệu sách trước ga sẽ đóng cửa vào cuối tháng này. Rồi sẽ buồn lắm nhỉ.",
+  "edited"
  ],
  "N3-grammar-id:tte": [
   "{彼女|かのじょ}、{今日|きょう}は{来|こ}られないって。",
-  "Cô ấy nói không thể đến hôm nay.",
-  "mt"
+  "Cô ấy bảo hôm nay không đến được.",
+  "edited"
  ],
  "N3-grammar-id:to-iu-koto-da": [
   "{駅員|えきいん}さんの{話|はなし}では、{事故|じこ}のため{電車|でんしゃ}は{一|いち}{時間|じかん}ほど{止|と}まるということです。",
-  "Theo nhân viên trạm xe lửa, xe lửa sẽ dừng lại khoảng một tiếng vì tai nạn.",
-  "mt"
+  "Theo nhân viên nhà ga, vì tai nạn nên tàu sẽ dừng khoảng một giờ.",
+  "edited"
  ],
  "N3-grammar-id:to-iu-no-wa": [
   "「{割|わ}り{勘|かん}」というのは、{食事|しょくじ}{代|だい}などをみんなで{同|おな}じ{金額|きんがく}ずつ{払|はら}うことです。",
-  "\"Warikan\" nghĩa là tất cả mọi người đều trả cùng một phần của một bữa ăn hoặc dự luật khác.",
-  "mt"
+  "“Warikan” nghĩa là mọi người chia đều tiền ăn hoặc các khoản tương tự.",
+  "edited"
  ],
  "N3-grammar-id:to-iu-yori": [
   "{今日|きょう}は{涼|すず}しいというより、{寒|さむ}いくらいだ。",
-  "Hôm nay nó không mát bằng lạnh.",
-  "mt"
+  "Hôm nay nói là lạnh thì đúng hơn là mát.",
+  "edited"
  ],
  "N3-grammar-id:wari-ni-wari-ni-wa": [
   "この{店|みせ}は{値段|ねだん}のわりに、{量|りょう}が{多|おお}くておいしい。",
-  "Với cái giá đó, nhà hàng này sẽ cho bạn những phần lớn, ngon miệng.",
-  "mt"
+  "So với giá thì quán này cho khẩu phần nhiều mà lại ngon.",
+  "edited"
  ],
  "N3-grammar-id:kuse-ni": [
   "{自分|じぶん}では{何|なに}もしないくせに、{人|ひと}の{仕事|しごと}には{文句|もんく}ばかり{言|い}う。",
-  "Anh ta không bao giờ tự mình làm gì cả, nhưng anh ta luôn phàn nàn về công việc của người khác.",
-  "mt"
+  "Bản thân chẳng làm gì mà cứ phàn nàn về việc của người khác.",
+  "edited"
  ],
  "N3-grammar-id:kara-ni-kakete": [
   "{今夜|こんや}から{明日|あした}の{朝|あさ}にかけて、{強|つよ}い{雨|あめ}が{降|ふ}るでしょう。",
-  "Cơn mưa nặng nề sẽ xảy ra từ tối nay đến sáng mai.",
-  "mt"
+  "Có lẽ trời sẽ mưa to từ tối nay đến sáng mai.",
+  "edited"
  ],
  "N3-grammar-id:buri": [
   "{五|ご}{年|ねん}ぶりに{高校|こうこう}の{友達|ともだち}に{会|あ}って、{話|はなし}が{止|と}まらなかった。",
-  "Tôi gặp bạn học lần đầu tiên trong năm năm, và chúng tôi không thể ngừng nói chuyện.",
-  "mt"
+  "Năm năm rồi mới gặp lại bạn cấp ba, chúng tôi nói chuyện mãi không dứt.",
+  "edited"
  ],
  "N3-grammar-id:kke": [
   "あれ、{会議|かいぎ}って{何|なん}{時|じ}からだっけ？",
-  "Đợi đã, cuộc họp bắt đầu lúc mấy giờ?",
-  "mt"
+  "Ơ, cuộc họp bắt đầu từ mấy giờ ấy nhỉ?",
+  "edited"
  ],
  "N3-grammar-id:masu-you-ni": [
   "{試験|しけん}に{合格|ごうかく}できますように。",
-  "Hy vọng tôi vượt qua được kỳ thi.",
-  "mt"
+  "Mong sao tôi thi đỗ.",
+  "edited"
  ],
  "N3-grammar-id:furi-o-suru": [
   "{母|はは}に{呼|よ}ばれたが、{聞|き}こえないふりをしてゲームを{続|つづ}けた。",
-  "Mẹ gọi tôi, nhưng tôi giả vờ không nghe và tiếp tục chơi trò chơi của mình.",
-  "mt"
+  "Mẹ gọi nhưng tôi giả vờ không nghe thấy và tiếp tục chơi điện tử.",
+  "edited"
  ],
  "N3-grammar-id:muki-muke": [
   "この{料理|りょうり}は{作|つく}り{方|かた}が{簡単|かんたん}なので、{初心者|しょしんしゃ}{向|む}きだ。",
-  "Cái đĩa này rất dễ làm, nên nó rất phù hợp với những người mới bắt đầu.",
-  "mt"
+  "Cách làm món này đơn giản nên phù hợp với người mới.",
+  "edited"
  ],
  "N3-grammar-id:gachi": [
   "{冬|ふゆ}になると、つい{家|いえ}にこもりがちになる。",
-  "Khi mùa đông đến, tôi thường bị nhốt trong nhà.",
-  "mt"
+  "Đến mùa đông tôi thường bất giác ru rú trong nhà.",
+  "edited"
  ],
  "N3-grammar-id:gimi": [
   "{少|すこ}し{風邪|かぜ}{気味|ぎみ}なので、{今日|きょう}は{早|はや}めに{帰|かえ}ります。",
-  "Tôi bị cảm lạnh, nên hôm nay tôi sẽ về nhà sớm.",
-  "mt"
+  "Tôi hơi có dấu hiệu cảm nên hôm nay sẽ về sớm một chút.",
+  "edited"
  ],
  "N3-grammar-id:darake": [
   "{子|こ}どもたちは、{泥|どろ}だらけになって{帰|かえ}ってきた。",
-  "Bọn trẻ về nhà đầy bùn.",
-  "mt"
+  "Bọn trẻ về đến nhà, người đầy bùn.",
+  "edited"
  ],
  "N3-grammar-id:kiru-kirenai": [
   "{三|さん}{時間|じかん}かけて、{長|なが}い{小説|しょうせつ}を{最後|さいご}まで{読|よ}み{切|き}った。",
-  "Phải mất ba tiếng, nhưng tôi đã đọc cuốn tiểu thuyết dài cho đến cuối cùng.",
-  "mt"
+  "Tôi dành ba giờ đọc hết cuốn tiểu thuyết dài.",
+  "edited"
  ],
  "N3-grammar-id:kakeru": [
   "{読|よ}みかけの{本|ほん}が、{机|つくえ}の{上|うえ}に{置|お}いてある。",
-  "Có một cuốn sách đọc dở trên bàn.",
-  "mt"
+  "Quyển sách đang đọc dở được đặt trên bàn.",
+  "edited"
  ],
  "N3-grammar-id:au": [
   "{困|こま}ったときは、お{互|たが}いに{助|たす}け{合|あ}いましょう。",
-  "Hãy giúp đỡ lẫn nhau khi mọi chuyện trở nên khó khăn.",
-  "mt"
+  "Lúc khó khăn hãy giúp đỡ lẫn nhau.",
+  "edited"
  ],
  "N3-grammar-id:naosu": [
   "{名前|なまえ}を{間違|まちが}えたので、{書類|しょるい}を{書|か}き{直|なお}した。",
-  "Tôi đã nhầm tên, nên tôi viết lại tài liệu.",
-  "mt"
+  "Tôi viết nhầm tên nên phải viết lại giấy tờ.",
+  "edited"
  ],
  "N3-grammar-id:zurai": [
   "この{靴|くつ}は{少|すこ}し{小|ちい}さくて、{歩|ある}きづらい。",
-  "Đôi giày này hơi nhỏ, nên rất khó để bước vào.",
-  "mt"
+  "Giày này hơi nhỏ nên đi lại khó.",
+  "edited"
  ],
  "N3-grammar-id:beki-da-beki-de-wa-nai": [
   "{自分|じぶん}が{悪|わる}いと{思|おも}ったら、すぐに{謝|あやま}るべきだ。",
-  "Nếu nghĩ mình sai, bạn nên xin lỗi ngay.",
-  "mt"
+  "Nếu thấy mình sai thì nên xin lỗi ngay.",
+  "edited"
  ],
  "N3-grammar-id:hodo-wa-nai": [
   "{仕事|しごと}の{後|あと}に{飲|の}む{冷|つめ}たいビールほどおいしいものはない。",
-  "Không có gì ngon bằng bia lạnh sau giờ làm.",
-  "mt"
+  "Không gì ngon bằng cốc bia lạnh sau giờ làm.",
+  "edited"
  ],
  "N3-grammar-id:shika-nai-no-choice": [
   "{終電|しゅうでん}に{乗|の}り{遅|おく}れたから、タクシーで{帰|かえ}るしかない。",
-  "Tôi đã lỡ chuyến tàu cuối, nên tôi không còn lựa chọn nào khác ngoài đón taxi về nhà.",
-  "mt"
+  "Tôi lỡ chuyến tàu cuối nên chỉ còn cách đi tắc xi về.",
+  "edited"
  ],
  "N3-grammar-id:made-even": [
   "{最近|さいきん}は、{小学生|しょうがくせい}までスマホを{持|も}っている。",
-  "Ngày nay ngay cả trẻ em tiểu học cũng có điện thoại thông minh.",
-  "mt"
+  "Gần đây ngay cả học sinh tiểu học cũng có điện thoại thông minh.",
+  "edited"
  ],
  "N3-grammar-id:tokoro-datta": [
   "{考|かんが}え{事|ごと}をしていて、もう{少|すこ}しで{車|くるま}にひかれるところだった。",
-  "Tôi bị lạc trong suy nghĩ và suýt nữa thì bị xe tông.",
-  "mt"
+  "Tôi mải nghĩ ngợi nên suýt bị ô tô đâm.",
+  "edited"
  ],
  "N3-grammar-id:kara-to-itte": [
   "{日本人|にほんじん}だからといって、みんなが{敬語|けいご}を{正|ただ}しく{使|つか}えるわけではない。",
-  "Chỉ vì ai đó là người Nhật không có nghĩa là họ có thể sử dụng keigo đúng cách.",
-  "mt"
+  "Không phải cứ là người Nhật thì ai cũng dùng kính ngữ đúng.",
+  "edited"
  ],
  "N3-grammar-id:toori-ni-doori-ni": [
   "{説明|せつめい}{書|しょ}に{書|か}いてあるとおりに{組|く}み{立|た}てたのに、うまく{動|うご}かない。",
-  "Tôi đặt nó vào đúng như hướng dẫn sử dụng, nhưng nó không hoạt động đúng cách.",
-  "mt"
+  "Tôi đã lắp đúng theo hướng dẫn mà máy vẫn không hoạt động tốt.",
+  "edited"
  ],
  "N3-grammar-id:nanka-nante": [
   "{私|わたし}なんか、まだまだ{初心者|しょしんしゃ}です。",
-  "Một người như tôi vẫn chỉ mới bắt đầu.",
-  "mt"
+  "Người như tôi vẫn chỉ là người mới thôi.",
+  "edited"
  ],
  "N2-vocab-id:42c4654587": [
   "{彼|かれ}は{相変|あいか}わらず{忙|いそが}しい。",
