@@ -1,5 +1,7 @@
 # Nghiên cứu cho người Việt bắt đầu từ số 0
 
+Xem [đối chiếu toàn bộ hành trình học](DOI-CHIEU.md) để biết điểm mạnh, giới hạn kiểm chứng và quyết định thiết kế từ VNJPCLUB, DeKiru, Nhai Kanji cùng các nền tảng khác.
+
 ## Kết luận có ảnh hưởng trực tiếp đến cách xây ứng dụng
 
 **Sáu tháng là kế hoạch tăng tốc có điều kiện.** 26 tuần × 6 buổi × 3 giờ = 468 giờ tập trung, chưa tính ngày ôn nhẹ. [Japan Foundation ước tính Irodori](https://www.irodori.jpf.go.jp/en/faq.html) cần khoảng 80–100 giờ mỗi phần Starter, Elementary 1, Elementary 2, cộng lại 240–300 giờ. 12 tuần đầu của kế hoạch Mugi chỉ có 216 giờ. Nếu học đủ ba phần theo thời lượng ấy, người mới có thể cần thêm 24–84 giờ chỉ cho nền tảng. Kết quả phụ thuộc vào thời gian thực học, chất lượng phản hồi và mức quen với chữ Hán. Không có căn cứ từ các nguồn này để gán xác suất đỗ N3 cho người mới.
