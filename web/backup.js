@@ -43,6 +43,7 @@ async function sync(upload) {
           b.completed=week.completed
           b.events=week.events
           b.hints=week.hints||{}
+          b.words=week.words||{}
         },()=>{},true)
         if(!saved)return
       }

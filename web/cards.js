@@ -16,6 +16,7 @@ function browse(l = filter) {
     2,
     `<h2>Thư viện thẻ</h2><small>Nghĩa tiếng Việt · Câu dịch tự động có nhãn riêng. Phân cấp tham khảo.</small><div class="row"><select aria-label="Cấp" onchange="browse(this.value)">${options(['Kana', 'N5', 'N4', 'N3', 'N2'], l)}</select><select aria-label="Nhóm" onchange="kind=this.value;list()">${options(Object.keys(db[l]), kind)}</select></div><input id="query" oninput="list()" placeholder="Tìm trong nhóm này…"><div id="list"></div>`,
   )
+  $('#query').insertAdjacentHTML('beforebegin',glossaryButton())
   list()
 }
 function list(n = 30) {

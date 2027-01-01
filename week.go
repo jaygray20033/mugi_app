@@ -3,8 +3,9 @@ package main
 import "regexp"
 
 type weekNotes struct {
-	Revision  int64              `json:"revision"`
-	Runs      map[string]weekRun `json:"runs"`
+	Words     map[string][]string `json:"words,omitempty"`
+	Revision  int64               `json:"revision"`
+	Runs      map[string]weekRun  `json:"runs"`
 	Completed map[string]struct {
 		At    int64 `json:"at"`
 		Start int   `json:"start"`

@@ -41,6 +41,7 @@ function starterHome(d) {
     ${welcomeReview()}${resumePanel()}
     ${due().length?button('Ôn thẻ đến hạn · '+due().length,'study(studyPlan().review,home)','wide'):''}
     <article class="steps"><h2>Tuần đầu của bạn</h2>${rows}</article>
+    ${glossaryButton()}
     ${d===7?bridgePanel()+button('Sang Katakana →','change(8)','wide'):''}
     ${state.day!==d?button('← Trở về buổi đang học','home()','wide'):`<details><summary>Thẻ học và bài luyện thêm</summary>${planPanel()}
       ${button('Học theo lịch thẻ','openPlan()','wide')}${d===1?introPanel()+button('Kiểm tra nhanh','quick()'):''}
@@ -110,7 +111,8 @@ function showStarter(d) {
     <small>Giọng máy · cần giọng Nhật trên thiết bị</small>${button('Chuyển sang học bằng mắt','quietStarter('+d+')','wide')}`
   if(mode==='words')body=lesson.slice(3,5).map(pair=>{
     const [word,vi]=splitWord(pair)
-    return `<div class="soft">${letterTiles(word)}<p>${spell(word)} · ${vi}</p>${listenButton(word,'▶ Nghe cả từ')}</div>`
+    return `<div class="soft">${letterTiles(word)}<p>${spell(word)} · ${vi}</p>${listenButton(word,'▶ Nghe cả từ')}
+      ${button('Tra và lưu '+word,`wordDialog('Buổi ${d}',['basic-${word}'])`)}</div>`
   }).join('')
   if(mode==='ink')body=`<p>Tô theo mẫu, sau đó ẩn mẫu và thử viết lại. Điểm chỉ so hình nét.</p>
     <div class="kana-grid">${[...firstRows[d-1]].map(c=>button(c,`pad('${c}')`,'jp')).join('')}</div>

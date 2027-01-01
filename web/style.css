@@ -26,6 +26,11 @@
 .guided progress { accent-color:#278a75; }
 #sounds { border:0; padding:0; min-width:0; }
 .notes summary { padding:10px 0; }
+.dictionary { width:min(96%,560px); max-height:80dvh; margin:auto auto 0; border:0; border-radius:22px 22px 0 0; color:inherit; }
+.dictionary::backdrop { background:#12363280; }
+.dictionary .row { position:sticky; top:-16px; background:white; padding:8px 0; }
+.dictionary small { display:block; }
+.dictionary button { margin:4px; min-height:48px; }
 .guided button { min-height:48px; margin:4px 0; }
 .guided .wide { text-align:center; margin-top:12px; }
 .kana-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(48px,1fr)); gap:6px; margin:12px 0; }
