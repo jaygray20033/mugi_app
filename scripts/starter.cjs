@@ -1,0 +1,77 @@
+const {chromium}=require(process.env.PLAYWRIGHT_PATH || process.env.TEMP+'/jp-browser-test/node_modules/playwright-core')
+const assert=require('node:assert/strict')
+;(async()=>{
+  const browser=await chromium.launch({channel:'msedge'})
+  try{
+    const page=await browser.newPage({viewport:{width:360,height:800},isMobile:true,hasTouch:true})
+    const errors=[]
+    page.on('pageerror',e=>{console.error(e);errors.push(e)})
+    page.setDefaultTimeout(4000)
+    await page.goto(process.env.MUGI_URL||'http://127.0.0.1:8787')
+    await page.waitForSelector('.begin')
+    await page.screenshot({path:'.tools/week.png'})
+    const click=label=>page.getByRole('button',{name:label,exact:true}).click()
+    const checkWidth=async()=>assert.equal(await page.evaluate(()=>document.body.scrollWidth<=innerWidth),true)
+    await checkWidth()
+    await page.evaluate(()=>{
+      starter.slice(0,6).forEach((l,i)=>{
+        for(const pair of l.slice(3,8)){
+          for(const c of splitWord(pair)[0])if(!letters(i+1).includes(c))throw Error(pair)
+        }
+        if(!paths[l[8]])throw Error(l[8])
+      })
+    })
+    for(let d=1;d<=7;d++){
+      await page.evaluate(d=>change(d),d)
+      await click('Bắt đầu học')
+      await page.waitForSelector('.guided')
+      if(d===1)await page.screenshot({path:'.tools/teach.png'})
+      if(d===2)await click('Học không âm thanh')
+      for(let i=0;i<35;i++){
+        await page.waitForFunction(()=>!writingBook)
+        const s=await page.evaluate(d=>{
+          const r=book.runs[d]
+          if(!r)return null
+          const s=r.steps[r.index]
+          return {...s,index:r.index,latin:s.mode==='read'?soundOf(s.text):''}
+        },d)
+        if(!s)break
+        await checkWidth()
+        if(s.mode==='listen'){
+          const choice=d===1&&s.index===1?s.options.find(c=>c!==s.text):s.text
+          await click(choice)
+        }else if(s.mode==='read'){
+          if(d===2&&!await page.evaluate(()=>book.events.some(a=>a.d===2&&a.mode==='read'))){
+            await click('Gợi ý')
+            await page.waitForFunction(()=>!writingBook)
+          }
+          await page.fill('#reading',s.latin.toUpperCase())
+          await click('Kiểm tra')
+        }else if(s.mode==='join'){
+          for(const c of s.text)await click(c)
+          await click('Kiểm tra')
+        }else if(s.mode==='ink'){
+          await page.tap('canvas')
+          await click('Chấm chữ')
+          assert.match(await page.innerText('#grade'),/100/)
+        }
+        await page.waitForSelector('#forward button:visible')
+        await page.click('#forward button')
+        await page.waitForFunction(()=>!writingBook)
+        if(d===1&&i===3){
+          await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true))
+          await page.context().setOffline(true)
+          await page.reload()
+          await page.click('.begin button')
+          await page.waitForSelector('.guided')
+          assert.equal(await page.evaluate(()=>book.runs[1].index),4)
+        }
+      }
+      assert.ok(await page.evaluate(d=>book.completed[d],d))
+      if(d===2)assert.match(await page.innerText('main'),/4\/5 chữ/)
+    }
+    assert.deepEqual(await page.evaluate(()=>[learnedLetters().length,book.events.filter(e=>e.retry).length,book.events.filter(e=>e.d===2&&e.mode==='listen').length]),[30,1,0])
+    assert.deepEqual(errors,[])
+    console.log('OK week, audio fallback, retry, hint, writing, offline resume')
+  }finally{await browser.close()}
+})()

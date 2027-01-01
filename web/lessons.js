@@ -78,6 +78,7 @@ const mock = [
   ],
 ]
 function home() {
+  if(state.day<=7)return starterHome(state.day)
   const d = state.day,
     w = week(),
     [title, theory, jp, meaning, task] = course[w],

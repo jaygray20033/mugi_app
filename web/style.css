@@ -1,6 +1,35 @@
 * {
   box-sizing: border-box;
 }
+.begin h1 { margin: 10px 0 4px; }
+.begin p { max-width: 59%; }
+.begin [lang] { font-size: clamp(24px,6vw,32px); letter-spacing: .08em; margin-bottom: 14px; }
+.begin button { min-height: 50px; }
+.begin::before { top: 13%; right: 7%; }
+.begin::after { width: 42%; height: 68%; }
+.steps button.route {
+  display: grid;
+  grid-template-columns: 38px 1fr 14px;
+  width: 100%;
+  align-items: center;
+  text-align: left;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 8px;
+  gap: 10px;
+}
+.route span { padding: 6px; background:#edf5ef; text-align:center; border-radius:50%; }
+.route small { display:block; font-weight:400; }
+.route.selected { background:#edf5ef; }
+.selected span { color:white; background:#24554d; }
+.guided h2 { margin:20px 0 14px; }
+.guided progress { accent-color:#278a75; }
+.guided button { min-height:48px; margin:4px 0; }
+.guided .wide { text-align:center; margin-top:12px; }
+.kana-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(48px,1fr)); gap:6px; margin:12px 0; }
+.kana-grid button { padding:10px 2px; min-height:58px; }
+.kana-grid span { display:block; font-size:clamp(25px,6vw,38px); line-height:1.3; }
+.glyph { font-size:clamp(56px,14vw,82px); background:#f8f6ef; text-align:center; border-radius:18px; min-height:1.55em; margin-bottom:14px; }
 body {
   background: #f8f6ef;
   color: #173c39;
