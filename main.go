@@ -57,8 +57,11 @@ func server(dir string) http.Handler {
 				Intro   map[string]int64 `json:"intro,omitempty"`
 				Day     int              `json:"day"`
 				Cards   map[string]struct {
-					Step int   `json:"step"`
-					Due  int64 `json:"due"`
+					First int64 `json:"first,omitempty"`
+					D1    *bool `json:"d1,omitempty"`
+					D7    *bool `json:"d7,omitempty"`
+					Step  int   `json:"step"`
+					Due   int64 `json:"due"`
 				} `json:"cards"`
 				Done    map[string]bool `json:"done"`
 				History []struct {
@@ -80,7 +83,7 @@ func server(dir string) http.Handler {
 				return
 			}
 			for _, c := range p.Cards {
-				if c.Step < 0 || c.Step > 6 || c.Due < 0 {
+				if c.First < 0 || c.Step < 0 || c.Step > 6 || c.Due < 0 {
 					http.Error(w, "card", 400)
 					return
 				}

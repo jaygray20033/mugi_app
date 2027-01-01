@@ -3,7 +3,7 @@ function account() {
   view(
     -1,
     `<h2>Tiến độ của bạn</h2><article>${Object.values(state.done).filter(Boolean).length} ngày đã đánh dấu · ${Object.keys(state.cards).length} thẻ đã tự chấm · ${due().length} đến hạn<p>${state.history.length} bài đã nộp</p>${due().length ? button('Ôn ngay', 'study(due(),account)') : ''}</article>
- <article><h2>Sao lưu trên máy chủ Go</h2><p>Tiến độ mặc định lưu trong trình duyệt. Sao lưu gửi ngày học, lịch ôn và 100 lượt thi gần nhất đến máy chủ này. Ai có mã đều có thể đọc hoặc ghi đè bản lưu. Giữ mã ở nơi riêng tư.</p>
+ <article><h2>Đúng lần đầu</h2>${reviewStats()}${recallPanel()}<small>Tính lần gõ hoặc chọn đầu tiên trong khoảng 24–48 giờ và 168–192 giờ sau lần trả lời hoặc tự chấm đầu. Bỏ qua thẻ chưa kiểm tra. Tự chấm không cộng điểm.</small></article><article><h2>Sao lưu trên máy chủ Go</h2><p>Tiến độ mặc định lưu trong trình duyệt. Sao lưu gửi ngày học, lịch ôn và 100 lượt thi gần nhất đến máy chủ này. Ai có mã đều có thể đọc hoặc ghi đè bản lưu. Giữ mã ở nơi riêng tư.</p>
  <input id="token" type="password" autocomplete="off" placeholder="Mã của bạn hoặc để trống để tạo mới" value="${esc(localStorage.mugiKey || '')}">
  ${button('Ẩn/hiện mã', `$('#token').type=$('#token').type==='text'?'password':'text'`)}
  <div class="row">${button('Sao lưu', 'sync(true)', 'primary')}${button('Khôi phục', 'sync(false)')}</div></article>${button('← Hôm nay', 'home()')}`,

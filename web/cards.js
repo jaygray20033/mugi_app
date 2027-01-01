@@ -111,13 +111,15 @@ function checkReading() {
 }
 function chooseMeaning(ok) {
   const k = deck[pos]
+  trackAnswer(k,ok)
+  save()
   reveal()
   $('#answer').insertAdjacentHTML(
     'afterbegin',
     ok ? '<b>Khớp đáp án</b>' : '<b>Chưa khớp · Đã thêm vào hàng ôn</b>',
   )
   if (!ok) {
-    state.cards[k] = { step: 0, due: Date.now() }
+    Object.assign(state.cards[k],{ step: 0, due: Date.now() })
     save()
   }
 }
@@ -134,6 +136,8 @@ function rate(ok) {
   const k = deck[pos],
     step = ok ? Math.min(6, (state.cards[k]?.step || 0) + 1) : 0
   state.cards[k] = {
+    ...state.cards[k],
+    first:state.cards[k]?.first||Date.now(),
     step,
     due: Date.now() + [0, 1, 3, 7, 14, 30, 60][step] * 86400000,
   }

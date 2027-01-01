@@ -101,6 +101,19 @@ const assert = require('node:assert/strict')
       state.cards={}
       setMinutes(180)
     })
+    await p.evaluate(()=>{
+      const k=Object.keys(all)[0],start=Date.now()-7*dayMs
+      trackAnswer(k,true,start)
+      trackAnswer(k,true,start+dayMs-1)
+      if(state.cards[k].d1!==undefined)throw Error('early score')
+      trackAnswer(k,false,start+dayMs)
+      trackAnswer(k,true,start+dayMs+1)
+      if(state.cards[k].d1!==false||!recallDue().includes(k))throw Error('first score')
+      trackAnswer(k,true,start+dayMs*7)
+      if(recallDue().includes(k)||!reviewStats().includes('100%'))throw Error('day seven')
+      state.cards={}
+      save()
+    })
     await click('Luyện bài ngày 1')
     await click('o-a')
     assert.match(await p.innerText('#details'), /Chưa đúng/)
