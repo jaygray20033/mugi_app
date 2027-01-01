@@ -2,7 +2,7 @@ const fs=require('node:fs')
 const rows=fs.readFileSync('web/course.txt','utf8').trim().split(/\r?\n/).map(x=>x.split('|'))
 const db=require('../web/db.json')
 const lev=w=>w<2?'Kana':w<7?'N5':w<12?'N4':w<26?'N3':'N2'
-let out='# Sổ học 182 ngày và 56 ngày chuyển tiếp N2\n\nMỗi dòng lịch ghi số thứ tự thẻ trong từng nhóm của cấp đó, tính từ 1. Ngày cuối tuần chỉ rà lại, chọn 20 mục để kiểm tra. Với Kana, tuần đầu dùng Hiragana, tuần sau dùng Katakana. Tuần 27 bắt đầu sau chiến dịch N3.\n\n'
+let out='# Sổ học 182 ngày và 56 ngày chuyển tiếp N2\n\n> Đây là bảng phân bổ kho thẻ của phiên bản cũ. Dùng để tra phạm vi, tránh coi các khoảng số là chỉ tiêu phải thuộc. Người mới bắt đầu theo [bảy buổi mẫu](BUOI-HOC-MAU.md), sau đó xem [mốc năng lực](LO-TRINH.md). Ngày ôn chỉ lấy mục từng học.\n\nMỗi dòng lịch ghi số thứ tự thẻ trong từng nhóm của cấp đó, tính từ 1. Ngày cuối tuần chỉ rà lại, chọn 20 mục để kiểm tra. Với Kana, tuần đầu dùng Hiragana, tuần sau dùng Katakana. Tuần 27 bắt đầu sau chiến dịch N3.\n\n'
 const drills=['Che phần nghĩa. Đọc mẫu 3 lần và tìm từ khóa.','Viết từ trí nhớ 5 mục, so từng nét và sửa ngay.','Thay chủ thể hoặc thời gian, đặt 3 câu mới.','Nghe 3 lần, chép một câu rồi so với bản chữ.','Nói nhại 5 lượt và tự kể lại trong 30 giây.','Làm bài ứng dụng bên trên và giải thích đáp án.','Kiểm tra sau một đêm. Ghi 3 lỗi và hẹn ngày ôn.']
 const mock=[
 ['Chuẩn bị tập 2012, tách đáp án.','Làm đủ ba phần có đồng hồ.','Chữa từ và ngữ pháp, ghi đáp án đoán.','Chữa đọc, đánh dấu căn cứ từng câu.','Chép đoạn nghe sai rồi nghe lại.','Giải lại 10 câu khó, không nhìn lời giải.','So tỷ lệ đúng từng nhóm, chọn điểm yếu nhất.'],
