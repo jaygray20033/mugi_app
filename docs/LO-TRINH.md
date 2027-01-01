@@ -5,7 +5,7 @@
 1. Phân biệt Hiragana dùng ghi âm và đuôi ngữ pháp, Katakana hay dùng cho từ vay mượn, Kanji thường mang nghĩa. Ví dụ 水 là nước, đọc みず, còn コーヒー là cà phê. Romaji là cách ghi âm bằng chữ Latin để bắt đầu.
 2. Đọc あ a, い i, う u, え e, お o. Nghe từng chữ và nhắc lại. Đọc いえ (nhà) rồi あお (xanh). Nếu khó phân biệt, quay lại hai chữ một lần.
 3. Viết あ theo mẫu, xem hướng ba nét. Ẩn mẫu, viết lại rồi so. Khi chữ sai, sửa nét đầu tiên bị lệch. Ngừng nhìn phiên âm trước khi gõ.
-4. Chuyển sang か き く け こ. Nếu sau 10 phút vẫn nhầm, dừng ở nhóm đầu. Phần còn lại của 17 thẻ có thể chuyển sang ngày sau.
+4. Chuyển sang か き く け こ. Nếu sau 10 phút vẫn nhầm, dừng ở nhóm đầu. Nếu chưa học hết 17 thẻ, giữ nguyên ngày trong ứng dụng rồi mở buổi mới.
 5. Trước khi ngủ, thử nhận diện theo thứ tự ngẫu nhiên. Sáng mai tự viết năm nguyên âm và đọc lại hai từ. Chỉ tính đúng khi chưa xem đáp án.
 
 ## Phân bổ theo năng lực

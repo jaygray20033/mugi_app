@@ -3,10 +3,10 @@
 ## Cấu trúc
 
 - main.go nhúng thư mục web bằng embed.FS. HTTP mặc định chỉ nghe 127.0.0.1:8787. Biến MUGI_ADDR đổi địa chỉ lắng nghe. Không mở máy chủ thử nghiệm trực tiếp ra Internet.
-- web/app.js nạp JSON và tệp bài học, tạo mã thẻ theo cấp, nhóm, chỉ số. lessons.js chia thẻ theo ngày. cards.js xử lý gõ, chọn nghĩa và lịch ôn. speech.js và writing.js xử lý phản hồi trên trình duyệt. exam.js chấm bài ngắn. backup.js đồng bộ thủ công. start.js khởi động sau khi tải các tệp.
+- web/app.js nạp JSON và tệp bài học, tạo mã theo cấp, nhóm và ID nguồn. web/legacy.json giữ ánh xạ từ chỉ số cũ để chuyển lịch ôn khi khởi động và khôi phục. lessons.js chia thẻ theo ngày. cards.js xử lý gõ, chọn nghĩa và lịch ôn. speech.js và writing.js xử lý phản hồi trên trình duyệt. exam.js chấm bài ngắn. backup.js đồng bộ thủ công. start.js khởi động sau khi tải các tệp.
 - web/sw.js lưu tài nguyên tĩnh, bỏ qua API. Tăng phiên bản cache mỗi lần phát hành. Đóng các tab cũ rồi mở lại để kích hoạt bản mới.
 - localStorage.mugi lưu tiến độ theo origin. Cổng, tên miền và trình duyệt khác có kho riêng. Xóa dữ liệu website sẽ mất bản cục bộ. Bản sao trên máy chủ nằm trong var tương đối với thư mục chạy.
-- Không thay thứ tự thẻ khi cập nhật dữ liệu nếu chưa có bước di trú. Phiên bản này dùng chỉ số làm khóa.
+- Không tạo lại web/legacy.json khi đảo thứ tự. Giữ nguyên ID nguồn cho cùng một thẻ. Mọi thay đổi mã cần bước chuyển tương thích.
 
 ## Android
 
@@ -25,7 +25,7 @@
 Ví dụ dữ liệu hợp lệ
 
 ```json
-{"day":1,"cards":{"Kana-kana-0":{"step":1,"due":1800000000000}},"done":{"1":true},"history":[{"level":"N3","at":1800000000000,"answers":[0,1,2,3,-1,0,1,2]}]}
+{"day":1,"cards":{"Kana-kana-id:あ":{"step":1,"due":1800000000000}},"done":{"1":true},"history":[{"level":"N3","at":1800000000000,"answers":[0,1,2,3,-1,0,1,2]}]}
 ```
 
 Thời gian tính bằng mili giây Unix. Lựa chọn gốc 0 là đúng, -1 là bỏ trống. Mã sai định dạng nhận 401, dữ liệu không hợp lệ nhận 400. Backend dùng tệp tạm rồi đổi tên, tuần tự hóa ghi trong một tiến trình. Không có hợp nhất thay đổi. Mã ngẫu nhiên là quyền truy cập, cần giữ riêng. Tên tệp dùng SHA-256 của mã. Nội dung trên đĩa chưa mã hóa. Không lưu âm thanh hay tọa độ viết vào bản sao.

@@ -6,7 +6,7 @@ Web app tiếng Việt dạng PWA, chạy bằng Go. Bản hiện tại dành ch
 
 Mở [Mugi trên máy này](http://127.0.0.1:8787). Nếu máy chủ chưa chạy, mở PowerShell trong thư mục dự án và chạy `.\mugi.exe`. Tệp đã nhúng học liệu. Dùng Ctrl+C trong cửa sổ máy chủ để dừng nếu khởi chạy trực tiếp.
 
-1. Chọn **Hôm nay**, đọc ví dụ. Bấm **Học 17 thẻ**. Ngày đầu chỉ cần làm chắc năm nguyên âm trước.
+1. Chọn **Hôm nay**, đọc ví dụ. Chọn thời lượng rồi bấm **Học thẻ**. Ngày đầu chỉ cần làm chắc năm nguyên âm trước.
 2. Gõ cách đọc, lật thẻ, viết lên khung mẫu và chọn **Chấm chữ**. Chọn **Chưa nhớ** để ôn lại.
 3. Làm **Kiểm tra nhanh**. Đánh dấu ngày đã học rồi chủ động chuyển ngày. Mở **Lộ trình** để quay về bất kỳ ngày nào.
 4. Vào **Tiến độ** để tạo bản sao lưu riêng trên máy chủ. Giữ kín mã. Xóa dữ liệu trang sẽ mất tiến độ cục bộ và mã trên máy.
@@ -32,4 +32,4 @@ Dùng Go 1.23 trở lên. Máy hiện tại đã có Go riêng trong `.tools/go`
 
 Chỉ chạy một máy chủ trên cùng cổng. Khi sửa web cần biên dịch lại và tăng phiên bản trong web/sw.js để cập nhật bản đã cache. Không cần tải lại bộ dữ liệu để biên dịch.
 
-**Phạm vi** — 34 bài tuần ngắn, 34 câu tự kiểm tra, 4 bài luyện 8 câu, 6.387 thẻ gồm 208 mục kana. Thẻ OpenJLPT có nghĩa tiếng Anh. Phần N2 mới là bước chuyển tiếp. Chưa có ngân hàng đủ đề trọn bộ, chấm âm vị hay hội thoại AI.
+**Phạm vi** — 34 bài tuần ngắn, 34 câu tự kiểm tra, 4 bài luyện 8 câu, 6.387 thẻ gồm 208 mục kana. Có 49 bài ngày cho người mới. Thẻ N5–N2 có nghĩa tiếng Việt, ví dụ và furigana. [Theo dõi bản dịch chưa duyệt](docs/VIET-HOA.md). Phần N2 mới là bước chuyển tiếp. Chưa có ngân hàng đủ đề trọn bộ, chấm âm vị hay hội thoại AI.

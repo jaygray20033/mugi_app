@@ -12,7 +12,7 @@ Dấu [x] chỉ phần đã có trong mã hoặc tài liệu. Một tính năng 
 
 - [x] Backend Go nhúng web, API lưu và đọc tiến độ theo mã.
 - [x] PWA có biểu tượng, cache học liệu và xem bài ngoại tuyến.
-- [x] 208 mục kana, 4.738 từ, 1.038 mục kanji, 403 mẫu ngữ pháp. Kho N5–N2 có nghĩa tiếng Anh.
+- [x] 208 mục kana, 4.738 từ, 1.038 mục kanji, 403 mẫu ngữ pháp. Kho N5–N2 có nghĩa tiếng Việt.
 - [x] 34 bài dẫn nhập tiếng Việt và 34 câu kiểm tra theo tuần. Chọn ngày, lịch ôn và thẻ sai.
 - [x] Nghe bằng giọng máy, so bản nhận dạng, chấm gần đúng thứ tự và hình nét.
 - [x] 4 bài ngắn tự soạn, tổng 32 câu. Đảo lựa chọn, tính giờ, lời giải, lưu lịch sử và gợi ý theo phần yếu.
@@ -22,8 +22,9 @@ Dấu [x] chỉ phần đã có trong mã hoặc tài liệu. Một tính năng 
 
 - [x] 49 ngày. Thêm bộ bài nhập môn tiếng Việt theo ngày về âm ghép, trường âm, nhịp, trợ từ và chia động từ. Mỗi bài có ví dụ đúng, lỗi thường gặp và câu mới sau 24 giờ.
 - [x] Thay chỉ số bằng ID ổn định, kiểm thử chuyển dữ liệu cũ trước khi cập nhật bộ thẻ.
-- [ ] Dịch và duyệt nghĩa theo ngữ cảnh từ N5 lên N2, thêm furigana và ví dụ còn thiếu. Ghi nguồn và người duyệt.
-- [ ] Chọn thời gian rảnh, tự điều chỉnh tải và lưu vị trí trong buổi. Đo tỷ lệ đúng lần đầu sau 1 và 7 ngày.
+- [x] Soạn nghĩa tiếng Việt cho 6.179 thẻ N5–N2, công thức và 403 câu ngữ pháp. Thêm furigana và ví dụ. Có [hướng dẫn rà soát](docs/VIET-HOA.md).
+- [ ] Duyệt độc lập nghĩa và cách đọc theo ngữ cảnh. Còn 4.521 bản dịch máy trong ví dụ từ vựng gồm N5 628, N4 612, N3 1.623 và N2 1.658. Ghi người duyệt thực tế sau khi xác nhận.
+- [x] Chọn thời gian rảnh, tự điều chỉnh tải và lưu vị trí trong buổi. Đo tỷ lệ đúng lần đầu sau 1 và 7 ngày.
 
 ## 04 · JLPT
 
