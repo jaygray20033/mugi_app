@@ -4,6 +4,9 @@ Phần dưới mô tả bản đang chạy. Xem [kế hoạch build](BUILD.md) v
 
 ## Cấu trúc
 
+- web/starter.js quản lý bảy buổi đầu. web/weekly.js tính lịch ôn và nhóm lỗi. web/glossary.js tra, lưu từ. web/library.js là bài N5 ngày 25.
+- web/notebook.js lưu bước, thứ tự, câu đã gửi, sổ tay và kết quả vào IndexedDB mugi-study. Lần đầu giữ bản sao dữ liệu thẻ trong before-week. Kiểm tra revision trước mỗi lần ghi để tránh ghi đè từ tab cũ. Dữ liệu thẻ cũ vẫn dùng localStorage.
+
 - main.go nhúng thư mục web bằng embed.FS. HTTP mặc định chỉ nghe 127.0.0.1:8787. Biến MUGI_ADDR đổi địa chỉ lắng nghe. Không mở máy chủ thử nghiệm trực tiếp ra Internet.
 - web/app.js nạp JSON và tệp bài học, tạo mã theo cấp, nhóm và ID nguồn. web/legacy.json giữ ánh xạ từ chỉ số cũ để chuyển lịch ôn khi khởi động và khôi phục. lessons.js chia thẻ theo ngày. cards.js xử lý gõ, chọn nghĩa và lịch ôn. speech.js và writing.js xử lý phản hồi trên trình duyệt. exam.js chấm bài ngắn. backup.js đồng bộ thủ công. start.js khởi động sau khi tải các tệp.
 - web/sw.js lưu tài nguyên tĩnh, bỏ qua API. Tăng phiên bản cache mỗi lần phát hành. Đóng các tab cũ rồi mở lại để kích hoạt bản mới.
@@ -30,6 +33,8 @@ Ví dụ dữ liệu hợp lệ
 {"day":1,"cards":{"Kana-kana-id:あ":{"step":1,"due":1800000000000}},"done":{"1":true},"history":[{"level":"N3","at":1800000000000,"answers":[0,1,2,3,-1,0,1,2]}]}
 ```
 
+Trường week tùy chọn chứa tiến độ buổi hướng dẫn, câu trả lời, gợi ý, sổ tay và bài thư viện theo week.go. Nhập bản cũ thiếu week giữ phần mới trên máy. Khôi phục có week thay phần mới và giữ bản sao trong before-restore. Sao lưu còn giới hạn 1 MiB cho toàn bộ hồ sơ, chưa có đồng bộ tăng dần.
+
 Thời gian tính bằng mili giây Unix. Lựa chọn gốc 0 là đúng, -1 là bỏ trống. Mã sai định dạng nhận 401, dữ liệu không hợp lệ nhận 400. Backend dùng tệp tạm rồi đổi tên, tuần tự hóa ghi trong một tiến trình. Không có hợp nhất thay đổi. Mã ngẫu nhiên là quyền truy cập, cần giữ riêng. Tên tệp dùng SHA-256 của mã. Nội dung trên đĩa chưa mã hóa. Không lưu âm thanh hay tọa độ viết vào bản sao.
 
 ## Xây dựng và kiểm thử
@@ -46,7 +51,10 @@ Dùng một cửa sổ PowerShell khác để chạy kiểm thử giao diện v�
 npm install --prefix .tools --no-save playwright-core
 $env:PLAYWRIGHT_PATH = "$pwd\.tools\node_modules\playwright-core"
 node scripts/check.cjs
+node scripts/starter.cjs
 ```
+
+Test tuần đầu dùng Edge ở 360 px với phát âm mô phỏng. Bao gồm 7 buổi, lỗi lưu, tải lại ngoại tuyến, gợi ý, sổ tay và bài N5. Đặt MUGI_URL nếu dùng cổng khác. Chỉ đặt MUGI_TEST_BACKUP=1 khi dùng máy chủ thử riêng để kiểm tra ghi và phục hồi qua Go bằng hồ sơ mới. Không dùng dữ liệu thật. Thử thủ công trên Android để xác nhận giọng Nhật, nghe đúng âm, cảm ứng và độ ổn định qua nhiều ngày.
 
 Kiểm thử dùng hồ sơ tạm, duyệt 238 ngày, kiểm tra cấu trúc bài, chạm canvas, đáp án, N2, nộp bài N3 và tải lại ngoại tuyến. Chưa xác nhận âm thanh hoặc cảm ứng thiết bị thật. Để dùng lại cổng cần dừng đúng tiến trình Mugi cũ trước khi chạy bản mới.
 

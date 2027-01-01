@@ -1,5 +1,7 @@
 # Kế hoạch xây Mugi để tự học hằng ngày
 
+**Bản dùng thử** đã có buổi 1–7, ôn D1/D7 cho sáu hàng chữ, tra từ và bài N5 Hẹn ở thư viện. Các vấn đề trong bảng mục 1 mô tả bản trước khi triển khai. Đã thử trên trình duyệt giả lập kích thước di động. Còn thiếu biên tập độc lập, bản thu và xác nhận dài ngày trên Android thật. Xem [hướng dẫn kiểm thử](KY-THUAT.md).
+
 **Mốc đầu tiên cần bàn giao** là học được bảy buổi liên tục trên điện thoại, nghỉ giữa chừng rồi tiếp tục, hiểu vì sao sai và tự làm được câu khác sau một tuần. Người mới có thể bắt đầu mà chưa biết chữ Nhật. Chỉ mở rộng khóa khi kiểm tra được toàn bộ chu trình này.
 
 Tài liệu này quy định thứ tự phát triển tiếp theo. [Cách chạy](KY-THUAT.md) mô tả phần đã có. [Đối chiếu nền tảng](DOI-CHIEU.md) giải thích các quyết định. [Bài mẫu](BUOI-HOC-MAU.md) dùng làm đầu vào cho biên tập và kiểm thử.

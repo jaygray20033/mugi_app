@@ -4,18 +4,21 @@ Web app tiếng Việt dạng PWA, chạy bằng Go. Bản hiện tại dành ch
 
 ## Bắt đầu
 
-Mở [Mugi trên máy này](http://127.0.0.1:8787). Nếu máy chủ chưa chạy, mở PowerShell trong thư mục dự án và chạy `.\mugi.exe`. Tệp đã nhúng học liệu. Dùng Ctrl+C trong cửa sổ máy chủ để dừng nếu khởi chạy trực tiếp.
+Mở [Mugi trên máy này](http://127.0.0.1:8787). Khi máy chủ chưa chạy, mở PowerShell trong thư mục dự án và chạy `.\.tools\go\bin\go.exe run .` để dùng mã hiện tại. Tệp exe đã biên dịch trước đó vẫn chứa bản web cũ. Dùng Ctrl+C để dừng máy chủ nếu khởi chạy trực tiếp.
 
-1. Chọn **Hôm nay**, đọc ví dụ. Chọn thời lượng rồi bấm **Học thẻ**. Ngày đầu chỉ cần làm chắc năm nguyên âm trước.
-2. Gõ cách đọc, lật thẻ, viết lên khung mẫu và chọn **Chấm chữ**. Chọn **Chưa nhớ** để ôn lại.
-3. Làm **Kiểm tra nhanh**. Đánh dấu ngày đã học rồi chủ động chuyển ngày. Mở **Lộ trình** để quay về bất kỳ ngày nào.
-4. Vào **Tiến độ** để tạo bản sao lưu riêng trên máy chủ. Giữ kín mã. Xóa dữ liệu trang sẽ mất tiến độ cục bộ và mã trên máy.
+Khi cần chạy thử bên cạnh máy chủ cũ, đặt `$env:MUGI_ADDR='127.0.0.1:8790'` trước lệnh chạy rồi mở [bản thử](http://127.0.0.1:8790). Hai cổng có dữ liệu trình duyệt riêng. Có thể dùng mã sao lưu để chuyển tiến độ nếu chạy từ cùng thư mục. Giữ một mã mới riêng cho bản thử để tránh ghi đè bản cũ.
+
+1. Mở **Hôm nay → Bắt đầu học**. Nếu đã ở tuần sau, chọn **Lộ trình → 1**. Buổi đầu học あいうえお. Chạm từng âm để nghe hoặc chọn **Học không âm thanh** nếu chưa có giọng Nhật.
+2. Nghe và chọn chữ, đọc từ, tập viết, gõ phiên âm Latin rồi ghép chữ. Dùng **Tạm dừng** để quay lại đúng bước. Các nét đang vẽ và câu chưa gửi không được lưu.
+3. Ôn từ mới sau 1 và 7 ngày ở **Hôm nay** hoặc **Tiến độ**. Sáu buổi đầu giới thiệu 30 chữ. Buổi 7 kiểm tra tối đa 20 chữ từng gặp. Học tiếp các nhóm Hiragana còn lại trước khi sang Katakana.
+4. Chọn **Thẻ học → Tra từ và sổ tay** để tìm từ đã lưu. Học thử **Lộ trình → N5 · Hẹn ở thư viện** để phân biệt に và で. Có thể ghép câu nếu chưa có bàn phím Nhật.
+5. Vào **Tiến độ** để tạo bản sao lưu trên máy chủ. Giữ kín mã. Xóa dữ liệu trang sẽ mất tiến độ cục bộ và mã trên máy.
 
 ## Mục lục
 
 - [Kế hoạch build và điều kiện dùng hằng ngày](docs/BUILD.md)
 - [Đối chiếu VNJPCLUB, DeKiru, Nhai Kanji và các nền tảng khác](docs/DOI-CHIEU.md)
-- [Bảy buổi đầu và mẫu chữa bài N5–N2](docs/BUOI-HOC-MAU.md) · Bản thảo để triển khai, chưa tích hợp vào app.
+- [Bảy buổi đầu và mẫu chữa bài N5–N2](docs/BUOI-HOC-MAU.md) · Đã tích hợp tuần đầu và tình huống thư viện N5. Phần N4–N2 trong tài liệu này còn là mẫu thiết kế.
 
 - [Nghiên cứu, nguồn và giới hạn](docs/NGHIEN-CUU.md)
 - [Cách học và xử lý khi chậm kế hoạch](docs/LO-TRINH.md)

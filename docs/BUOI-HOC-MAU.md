@@ -1,6 +1,6 @@
 # Mẫu bài dùng để xây và kiểm thử
 
-Đây là bản thảo tự soạn. Cần biên tập, thu âm, duyệt và tích hợp trước khi xuất hiện trong khóa chính. Mỗi hàng dưới đây phải có thể làm trên điện thoại. Người học chỉ thấy lời giải sau khi trả lời hoặc chủ động xin xem.
+Đã có bản dùng thử bảy buổi đầu và bài N5 Hẹn ở thư viện. Bản này dùng giọng tổng hợp của máy, ghép chữ theo phiên âm và lưu câu đã nộp. D1/D7 dùng từ khác cho từng buổi 1–6. Buổi 7 kiểm tra lại chữ cũ. Các yêu cầu về bản thu, duyệt độc lập và kiểm định trên Android vẫn còn mở. Các bài N4–N2 phía dưới là bản thảo.
 
 ## Ngày 1 · Sau 15 phút tự đọc được hai chữ liền nhau
 
