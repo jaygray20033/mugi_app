@@ -20,6 +20,12 @@ const assert = require('node:assert/strict')
     await p.goto(process.env.MUGI_URL || 'http://127.0.0.1:8787')
     const click = (name) => p.getByRole('button', { name, exact: true }).click()
     await p.waitForSelector('section')
+    await p.evaluate(async()=>{
+      await editBook(b=>b.runs.test=3,()=>{})
+      await loadBook()
+      if(book.runs.test!==3) throw Error('lost progress')
+      await editBook(b=>delete b.runs.test,()=>{})
+    })
     await p.screenshot({ path: '.tools/mobile.png' })
     console.log(
       await p.evaluate(() => {

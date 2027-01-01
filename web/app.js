@@ -136,6 +136,7 @@ async function start() {
         all[cardKey(l, type, i)] = row
       })
   legacy['Kana-kana'] = db.Kana.kana.map((r) => r[7])
+  await loadBook()
   migrateCards()
   home()
   if ('serviceWorker' in navigator)
