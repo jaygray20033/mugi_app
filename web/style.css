@@ -1,0 +1,283 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f8f6ef;
+  color: #173c39;
+  margin: auto;
+  max-width: 780px;
+  padding: 12px 18px 60px;
+  font: 16px/1.55 system-ui;
+}
+header,
+nav,
+.row,
+header strong {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+header strong {
+  font-size: 25px;
+  letter-spacing: -1px;
+}
+header img {
+  border-radius: 13px;
+}
+nav {
+  background: #f8f6ef;
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  padding: 14px 0;
+  gap: 3px;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  background: white;
+  border: 1px solid #d8dfd8;
+  padding: 10px 14px;
+  border-radius: 14px;
+  min-height: 46px;
+  min-width: 0;
+}
+button,
+summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+button:hover {
+  border-color: #278a75;
+}
+nav button {
+  flex: 1;
+  padding: 8px 0;
+  background: transparent;
+  border: none;
+  font-size: 14px;
+}
+.on,
+button.primary {
+  background: #173c39;
+  color: white;
+}
+article,
+section {
+  padding: 21px;
+  border-radius: 22px;
+  margin: 0 0 14px;
+  background: white;
+  border: 1px solid #e2e5db;
+  overflow-wrap: anywhere;
+}
+section {
+  padding: 26px;
+  color: #fffaf1;
+  background: #173c39;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+section:before,
+section:after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+}
+section:before {
+  background: #fc9972;
+  border-radius: 50%;
+  width: 94px;
+  height: 94px;
+  right: 9%;
+  top: 16%;
+}
+section:after {
+  right: -6%;
+  width: 47%;
+  height: 80%;
+  bottom: 0;
+  background: linear-gradient(
+    157deg,
+    #fff4d8 43%,
+    #74b29e 43% 60%,
+    #387568 60% 70%,
+    #24554d 70%
+  );
+  clip-path: polygon(0 100%, 26% 54%, 37% 62%, 59% 18%, 100% 85%, 100% 100%);
+}
+section h1 {
+  width: 65%;
+  font-size: clamp(24px, 5vw, 34px);
+}
+section button {
+  background: #ffdfad;
+  border: 0;
+  color: #173c39;
+}
+section small {
+  color: #e3f4e8;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0 0 12px;
+}
+h1,
+h2 {
+  line-height: 1.26;
+}
+h2 {
+  font-size: 22px;
+}
+small,
+footer {
+  color: #526b65;
+  font-size: 14px;
+}
+b,
+a {
+  color: #a53e24;
+}
+progress {
+  width: 100%;
+  accent-color: #ffbb79;
+  display: block;
+  margin-top: 14px;
+  height: 9px;
+}
+.jp {
+  font-size: 23px;
+  line-height: 1.7;
+}
+.term {
+  font-size: clamp(35px, 8vw, 60px);
+}
+.center {
+  text-align: center;
+}
+.soft,
+.feedback {
+  background: #edf5ef;
+  padding: 14px;
+  border-radius: 14px;
+  margin: 12px 0;
+}
+.bad {
+  background: #fff0df;
+  color: #863c1b;
+}
+.wide {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  text-align: left;
+}
+.row > * {
+  flex: 1;
+}
+.row {
+  margin: 10px 0;
+}
+.row strong {
+  flex: 3;
+}
+details {
+  margin: 12px 0;
+}
+summary {
+  padding: 9px 0;
+}
+aside {
+  position: sticky;
+  bottom: 10px;
+  border-radius: 12px;
+  background: #fff1d7;
+  padding: 10px;
+}
+aside:empty {
+  display: none;
+}
+footer {
+  margin-top: 28px;
+  border-top: 1px solid #dadfd8;
+}
+canvas,
+svg {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+canvas {
+  touch-action: none;
+}
+.pad {
+  position: relative;
+  width: min(100%, 275px);
+  aspect-ratio: 1;
+  margin: 12px auto;
+  border: 1px solid #ddd;
+  background:
+    linear-gradient(90deg, transparent 49.7%, #eee 50%, transparent 50.3%),
+    linear-gradient(transparent 49.7%, #eee 50%, transparent 50.3%);
+}
+path {
+  stroke: #659e8c;
+  stroke-width: 4;
+  stroke-linecap: round;
+  fill: none;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: trace 0.55s forwards;
+}
+@keyframes trace {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.muted svg {
+  opacity: 0;
+}
+button:disabled {
+  opacity: 0.5;
+}
+#choices button {
+  margin-bottom: 7px;
+}
+input {
+  width: 100%;
+}
+main {
+  min-height: 50vh;
+}
+@media (max-width: 440px) {
+  body {
+    padding: 8px 11px 35px;
+  }
+  article,
+  section {
+    padding: 16px;
+  }
+  nav button {
+    font-size: 13px;
+  }
+  section:before {
+    width: 65px;
+    height: 65px;
+  }
+  button {
+    padding: 10px;
+  }
+  .row {
+    flex-wrap: wrap;
+  }
+  .jp {
+    font-size: 20px;
+  }
+}
