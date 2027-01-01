@@ -1,0 +1,36 @@
+N5
+Từ|山の読み方は？|やま/かわ/そら/みず|山 là núi, đọc やま. Ba từ còn lại ứng với 川 sông, 空 trời và 水 nước.
+Từ|あしたの次の日は？|あさって/きのう/きょう/おととい|Ngày sau ngày mai là ngày kia, あさって. きのう là hôm qua, きょう hôm nay, おととい hôm kia.
+Ngữ pháp|毎朝 七時（　）起きます。|に/を/で/へ|七時 là mốc giờ cụ thể nên đi với に. 起きます không cần tân ngữ を hay hướng へ.
+Ngữ pháp|この本はあまり（　）。|高くないです/高いでした/高いです/高いません|あまり theo nghĩa không … lắm đi với phủ định. 高い bỏ い rồi thêm くないです.
+Đọc|今日は火曜日です。あした学校は休みです。何曜日が休みですか。|水曜日/火曜日/月曜日/木曜日|Hôm nay thứ ba. あした là ngày mai, tiến một ngày đến thứ tư.
+Đọc|パンは一つ百円です。二つ買いました。いくらですか。|二百円/百円/三百円/千円|一つ là một cái, 二つ là hai cái. Mỗi cái 100 yên nên trả 200 yên.
+Nghe|Bạn sẽ gặp ở đâu？|駅/学校/家/店|駅の前 nghĩa là phía trước ga. Không có yêu cầu đến trường hay cửa hàng.|あしたは、駅の前で会いましょう。
+Nghe|Đáp lời phù hợp nhất khi ai đó vừa cảm ơn bạn.|どういたしまして/おやすみなさい/いただきます/いってきます|どういたしまして là không có gì. Các lời còn lại dùng khi đi ngủ, trước bữa ăn và lúc ra khỏi nhà.|手伝ってくれて、ありがとう。
+N4
+Từ|親切な人。親切 đọc thế nào？|しんせつ/しんけつ/しんさい/おやきり|親切 là tử tế. 親 ở đây đọc しん, 切 đọc せつ, không ghép âm thuần Nhật おや.
+Từ|電車に（　）ので、次の電車を待った。|乗り遅れた/乗り換えた/間に合った/着いた|Phải đợi chuyến sau cho thấy bị lỡ tàu. 乗り換える là đổi tàu, 間に合う là kịp.
+Ngữ pháp|音楽を（　）ながら歩きます。|聞き/聞いて/聞く/聞いた|Hai việc đồng thời cùng chủ thể dùng gốc ます + ながら. 聞きます bỏ ます.
+Ngữ pháp|この部屋ではたばこを吸って（　）。Chọn ý cấm.|はいけません/もいいです/みます/ください|てはいけません cấm hành động. てもいい cho phép, てみる thử làm và てください là yêu cầu.
+Đọc|今週は月曜から木曜まで出張です。金曜の朝、会社に戻ります。いつ会社に戻りますか。|金曜の朝/木曜の夜/月曜の朝/金曜の夜|木曜 là ngày cuối đi công tác. Thời điểm đi với 戻ります mới là câu trả lời.
+Đọc|大人は千円、子供は半額です。大人一人と子供一人でいくらですか。|千五百円/二千円/五百円/千円|半額 là nửa giá. Cộng 1.000 yên người lớn và 500 yên trẻ em.
+Nghe|Người nói muốn mượn gì？|傘/本/自転車/時計|雨 là nguyên nhân, 傘 là vật đứng trước を貸す, nghĩa là cho mượn ô.|雨が降ってきましたね。すみませんが、傘を貸してくれませんか。
+Nghe|Việc nào diễn ra trước？|買い物/料理/食事/散歩|てから cho biết việc đứng trước nó hoàn tất rồi mới nấu ăn.|スーパーで買い物をしてから、夕ご飯を作ります。
+N3
+Từ|提出期限を守る。期限の読み方は？|きげん/きけん/きがん/きかん|期限 là thời hạn, 限 đọc げん. きけん thường là 危険 nguy hiểm, きかん có thể là 期間 khoảng thời gian.
+Từ|計画を見直す。見直すに最も近い意味は？|もう一度検討する/すぐに実行する/完全に忘れる/人に見せる|Với kế hoạch, 見直す là xem xét lại để điều chỉnh. 見せる là cho người khác xem.
+Ngữ pháp|健康のため、毎日歩く（　）している。Chọn ý cố gắng duy trì.|ように/ことが/ためで/はずに|Vるようにしている là nỗ lực thành thói quen. はず chỉ kỳ vọng, không diễn tả chủ động duy trì.
+Ngữ pháp|急いだ（　）、電車に間に合わなかった。Chọn nghĩa mặc dù.|のに/ので/から/ために|Đã vội mà vẫn trễ, hai vế trái kỳ vọng. ので và から nêu nguyên nhân, không thể hiện nét tiếc nuối này.
+Đọc|図書館は工事のため来週休館します。返却は入口の箱で受け付けます。ただし、雑誌は開館後に窓口までお持ちください。来週、雑誌を返したい人はどうしますか。|開館を待つ/箱に入れる/郵送する/入口で職員を待つ|ただし báo ngoại lệ dành cho tạp chí. Phải đợi mở cửa và mang đến quầy, hộp chỉ áp dụng theo quy tắc chung.
+Đọc|研修は無料ですが、資料代が五百円かかります。資料をすでに持っている人は持参すれば支払いは不要です。持っている人が無料で参加するには？|資料を持って行く/先に払う/欠席する/電話をかける|持参すれば đặt điều kiện mang theo tài liệu. Chỉ sở hữu vẫn chưa đủ. Không có yêu cầu gọi điện.
+Nghe|Cuối cùng nhóm hẹn lúc nào？|十時半/十時/九時半/十一時|Lịch ban đầu mười giờ. 遅らせる là lùi lại, thêm ba mươi phút, khác với 早める.|集合は十時の予定でしたね。でも、バスの都合で、三十分遅らせましょう。
+Nghe|Người nghe phải làm gì đầu tiên？|数字を確認する/印刷する/メールを送る/会議に行く|前に đảo thứ tự so với lời kể. Cần kiểm tra số liệu trước khi in, sau đó mới gửi thư.|会議の資料を印刷してください。印刷する前に、数字を確認してくださいね。そのあとでメールもお願いします。
+N2
+Từ|交渉が難航した。難航の読み方は？|なんこう/なんごう/なんこ/だんこう|難 đọc なん, 航 đọc こう. 難航 chỉ tiến triển gặp nhiều trở ngại, ở đây là đàm phán.
+Từ|方針を撤回する。最も近い意味は？|取り消す/押し通す/公表する/引き継ぐ|撤回 là rút lại điều đã đưa ra. 押し通す là kiên quyết thực hiện, 公表 là công bố, 引き継ぐ là tiếp quản.
+Ngữ pháp|長い議論の（　）、ようやく結論が出た。|末に/最中に/たびに/かわりに|の末に nêu kết quả sau quá trình dài. ようやく xác nhận cuối cùng đã đạt, khác 最中に là ngay giữa lúc.
+Ngữ pháp|この件は私一人では判断し（　）。Chọn lời từ chối lịch sự vì khó quyết định.|かねます/がちです/抜きます/始めます|Gốc ます + かねます diễn tả khó đáp ứng. がち là có xu hướng, 抜く làm đến cùng, 始める bắt đầu.
+Đọc|甲は通勤時間の削減を理由に在宅勤務を支持する。乙も在宅勤務に賛成だが、孤立を防ぐため週一回の出社を求めている。乙だけが明示したことは何か。|定期的な出社の必要性/通勤の負担/在宅勤務への賛成/毎日の出社|Cả hai ủng hộ làm tại nhà. Chỉ 乙 đề nghị lên công ty mỗi tuần một lần để tránh cô lập, không phải hằng ngày.
+Đọc|申請は原則オンラインに限る。ただし、システム障害が発生した場合に限り、翌営業日の正午まで窓口でも受け付ける。障害時に可能なのは？|翌営業日の午前に窓口で申請/翌営業日の夕方に窓口で申請/郵送のみ/いつでも窓口で申請|Hai giới hạn cùng áp dụng. Phải có sự cố và đến chậm nhất trưa ngày làm việc kế tiếp. Buổi tối đã quá hạn.
+Nghe|Điều kiện nào bắt buộc？|駅から徒歩十分以内/新築/家賃五万円以下/南向き|譲れない là điều không thể nhượng bộ. Mới xây chỉ là mong muốn, ngân sách có thể vượt nhẹ.|家賃は五万円を少し超えても構いません。新築なら理想ですが、駅から徒歩十分以内という条件だけは譲れません。
+Nghe|Thái độ đối với kế hoạch là gì？|条件付きで賛成/全面的に反対/無条件で賛成/判断を放棄|評価 biểu thị đánh giá tích cực nhưng 限り đi với phủ định giữ lại điều kiện. Chỉ có thể đồng ý khi rõ nguồn vốn.|提案の方向性は評価しています。ただ、資金の見通しが立たない限り、実行に賛成するわけにはいきません。
