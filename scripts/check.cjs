@@ -17,7 +17,7 @@ const assert = require('node:assert/strict')
       console.error(e)
     })
     p.setDefaultTimeout(12000)
-    await p.goto('http://127.0.0.1:8787')
+    await p.goto(process.env.MUGI_URL || 'http://127.0.0.1:8787')
     const click = (name) => p.getByRole('button', { name, exact: true }).click()
     await p.waitForSelector('section')
     await p.screenshot({ path: '.tools/mobile.png' })
@@ -31,7 +31,8 @@ const assert = require('node:assert/strict')
           if(id.startsWith('Kana-'))continue
           if(!r[5]||!r[4]||r[8].replace(/\{([^{}|]+)\|[^{}|]+\}/g,'$1')!==r[4])throw Error(id)
         }
-        const keys = new Set()
+        const keys = new Set(remainingHira())
+        if (keys.size !== 74) throw Error('remaining kana')
         for (let day = 1; day <= 238; day++) {
           state.day = day
           for (const k of batch()) {
@@ -94,7 +95,16 @@ const assert = require('node:assert/strict')
     await p.reload()
     await p.waitForSelector('#minutes')
     assert.equal(await p.inputValue('#minutes'),'15')
-    assert.equal(await p.evaluate(()=>studyPlan().newCards.length),2)
+    assert.equal(await p.evaluate(()=>studyPlan().newCards.length),5)
+    await p.evaluate(()=>{
+      if(batch().map(k=>all[k][0]).join('')!=='あいうえお')throw Error('vowels')
+      state.day=7
+      if(batch().length||studyPlan().newCards.length)throw Error('empty review')
+      for(const k of kanaKeys('あいう')) state.cards[k]={step:1,due:Date.now()+50000}
+      if(studyPlan().review.length!==3||studyPlan().newCards.length)throw Error('weekly review')
+      state.day=1
+      state.cards={}
+    })
     await p.evaluate(()=>{
       for(const k of Object.keys(all).slice(0,31))state.cards[k]={step:0,due:1}
       if(studyPlan().newCards.length!==0||studyPlan().review.length!==5)throw Error('load')
@@ -145,7 +155,7 @@ const assert = require('node:assert/strict')
     await click('Kiểm tra')
     await click('Đã nhớ')
     await p.reload()
-    await click('Học tiếp thẻ 2 / 17')
+    await click('Học tiếp thẻ 2 / 5')
     assert.equal(await p.innerText('.term'),'い')
     await click('Lật thẻ')
     await click('Chưa nhớ')

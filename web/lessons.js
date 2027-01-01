@@ -4,11 +4,21 @@ function change(d) {
   save()
   home()
 }
+const firstRows = ['あいうえお','かきくけこ','さしすせそ','たちつてと','なにぬねの','はひふへほ']
+const kanaKeys = text => [...text].map(c => 'Kana-kana-id:' + c)
+function remainingHira() {
+  const taught = new Set(kanaKeys(firstRows.join('')))
+  return Object.keys(all).filter(k => k.startsWith('Kana-kana-id:') && !taught.has(k) && /^[ぁ-ゖ]+$/.test(all[k][0]))
+}
 function batch() {
   const w = week(),
     d = (state.day - 1) % 7,
     l = level(w)
   if (w >= 23 && w < 26) return []
+  if (w === 0) {
+    if (d < 6) return kanaKeys(firstRows[d])
+    return kanaKeys(firstRows.join('')).filter(k => state.cards[k])
+  }
   const [first, n] = {
     Kana: [w, 6],
     N5: [2, 30],
@@ -27,7 +37,7 @@ function batch() {
     )
       ids.push(cardKey(l, t, i + (w === 1 ? 104 : 0)))
   }
-  return ids
+  return d === 6 ? ids.filter(k => state.cards[k]) : ids
 }
 const drills = [
   'Che phần nghĩa. Đọc mẫu 3 lần và tìm từ khóa.',
@@ -76,6 +86,7 @@ function home() {
   const last = state.history.findLast((h) => h.level === level(w)),
     info = last ? report(last) : null
   const review = d % 7 === 0
+  const plan = studyPlan()
   const tip = q.length
     ? `Có ${q.length} thẻ đến hạn. Ôn trước, nếu còn trên 30 thẻ thì tạm dừng học mới.`
     : last
@@ -84,13 +95,24 @@ function home() {
   view(
     0,
     `<section><small>${level(w)}　/　TUẦN ${w + 1}　•　NGÀY ${d > 182 ? d - 182 : d} / ${d > 182 ? 56 : 182}</small>
- <h1>${title}</h1>${button(q.length?'Ôn và học →':ids.length?review?'Ôn cả tuần →':'Học thẻ →':'Luyện thi →','openPlan()')}
+ <h1>${title}</h1>${button(plan.review.length?'Ôn đến hạn →':plan.newCards.length?'Học thẻ →':w>=23&&w<26?'Luyện thi →':'Đã ôn xong','openPlan()')}
  <progress value="${Object.keys(state.done).filter((k) => state.done[k] && k > 182 === d > 182).length}" max="${d > 182 ? 56 : 182}"></progress></section>${resumePanel()}${recallPanel()}${introPanel()}${planPanel()}
  <article><b>${review ? 'Ôn cuối tuần' : 'Bài học tuần ' + (w + 1)}</b><p>${theory}</p><div class="soft"><div class="jp" lang="ja">${jp}</div>${meaning}<div class="row">${button('▶ Nghe mẫu', 'say(course[week()][2])')}${button('Luyện nói', 'speak(course[week()][2])')}</div><small>Nhận giọng có thể gửi tiếng nói qua dịch vụ của thiết bị. Chỉ so bản chép lời.</small></div>
  <strong>${['Đọc và nhận diện', 'Viết từ trí nhớ', 'Đặt câu mới', 'Nghe rồi chép', 'Nói nhại', 'Tự kiểm tra', 'Chữa lỗi'][(d - 1) % 7]}</strong><p>${mock[w - 23]?.[(d - 1) % 7] || drills[(d - 1) % 7]}</p><p>${task}</p>${button('Kiểm tra nhanh', 'quick()', 'primary')} ${ids.length ? button('Bộ thẻ hôm nay', 'study(batch(),home)') : ''}</article>
- <article><h2>Gợi ý cho bạn</h2>${tip}
+ ${d===7||d===8?bridgePanel():''}<article><h2>Gợi ý cho bạn</h2>${tip}
  ${button(state.done[d] ? '✓ Đã học · bỏ dấu' : 'Đánh dấu đã học', 'toggleDay()', 'wide')}</article><div class="row">${button('← Ngày trước', 'change(state.day-1)')}${button('Ngày sau →', 'change(state.day+1)')}</div>`,
   )
+}
+function bridgePanel() {
+  const groups = ['M, Y, R, W và ん','Âm có dấu','Âm ghép']
+  const keys = remainingHira()
+  return '<article><h2>Học tiếp Hiragana</h2><p>Hoàn thành từng nhóm trước khi chuyển sang Katakana.</p>' +
+    groups.map((label,i)=>{
+      const part = keys.slice([0,16,41][i],[16,41,74][i])
+      const left = part.filter(k=>!state.cards[k])
+      return button(label+' · '+(part.length-left.length)+'/'+part.length,
+        'study('+JSON.stringify((left.length?left:part).slice(0,5)).replaceAll('"','&quot;')+',home)','wide')
+    }).join('')+'</article>'
 }
 function toggleDay() {
   state.done[state.day] = !state.done[state.day]

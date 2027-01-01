@@ -12,11 +12,13 @@ function setMinutes(value){
 function studyPlan(){
   const budget=minutes()
   const pending=due().sort((a,b)=>state.cards[a].due-state.cards[b].due)
-  const review=pending.slice(0,Math.ceil(budget/3))
   const pool=batch()
-  const fresh=pool.filter(k=>!state.cards[k])
+  const weekly=state.day%7===0
+  const queue=weekly?[...new Set([...pending,...pool])]:pending
+  const review=queue.slice(0,Math.min(weekly?20:Infinity,Math.ceil(budget/3)))
+  const fresh=weekly?[]:pool.filter(k=>!state.cards[k])
   const count=Math.max(0,Math.ceil(pool.length*budget/180)-Math.ceil(review.length/3))
-  const newCards=pending.length>30?[]:fresh.slice(0,count)
+  const newCards=pending.length>30?[]:state.day<=6?(budget-review.length*3>=15?fresh:[]):fresh.slice(0,count)
   return {review,newCards,fresh,pending}
 }
 function planPanel(){
@@ -34,6 +36,6 @@ function openPlan(){
   const {review,newCards}=studyPlan()
   const keys=[...review,...newCards]
   if(keys.length)study(keys,home)
-  else if(batch().length)study(batch(),home)
-  else tests()
+  else if(week()>=23&&week()<26)tests()
+  else view(0,'<article><h2>Đã ôn xong</h2>Không còn mục cần học trong lượt này.</article>'+button('Về hôm nay','home()'))
 }
