@@ -49,6 +49,8 @@ function study(keys, back, i = 0) {
 }
 function card(i) {
   pos = i
+  if (i<deck.length) localStorage.mugiSession=JSON.stringify({keys:deck,index:i,day:state.day})
+  else localStorage.removeItem('mugiSession')
   if (i >= deck.length)
     return view(
       2,
@@ -151,4 +153,27 @@ function rubyText(text){
 
 function toggleRuby(){
  document.querySelectorAll('#answer rt').forEach(rt=>rt.hidden=!rt.hidden)
+}
+
+function savedSession(){
+ const session=JSON.parse(localStorage.mugiSession||'null')
+ if(!Array.isArray(session?.keys)||!session.keys.every(k=>Object.hasOwn(all,k)))return
+ if(!Number.isInteger(session.index)||session.index<0||session.index>=session.keys.length)return
+ return session
+}
+function resumePanel(){
+ const saved=savedSession()
+ if(!saved)return ''
+ return '<article><b>Buổi đang học · ngày '+Number(saved.day)+'</b><div class="row">'+button('Học tiếp thẻ '+(saved.index+1)+' / '+saved.keys.length,'resumeSession()','primary')+button('Bỏ lượt','discardSession()')+'</div><small>Mở bộ khác sẽ thay lượt đang lưu trên máy.</small></article>'
+}
+function resumeSession(){
+ const saved=savedSession()
+ if(!saved)return home()
+ state.day=saved.day
+ save()
+ study(saved.keys,home,saved.index)
+}
+function discardSession(){
+ localStorage.removeItem('mugiSession')
+ home()
 }

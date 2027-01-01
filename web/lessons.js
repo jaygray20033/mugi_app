@@ -85,7 +85,7 @@ function home() {
     0,
     `<section><small>${level(w)}　/　TUẦN ${w + 1}　•　NGÀY ${d > 182 ? d - 182 : d} / ${d > 182 ? 56 : 182}</small>
  <h1>${title}</h1>${button(q.length?'Ôn và học →':ids.length?review?'Ôn cả tuần →':'Học thẻ →':'Luyện thi →','openPlan()')}
- <progress value="${Object.keys(state.done).filter((k) => state.done[k] && k > 182 === d > 182).length}" max="${d > 182 ? 56 : 182}"></progress></section>${recallPanel()}${introPanel()}${planPanel()}
+ <progress value="${Object.keys(state.done).filter((k) => state.done[k] && k > 182 === d > 182).length}" max="${d > 182 ? 56 : 182}"></progress></section>${resumePanel()}${recallPanel()}${introPanel()}${planPanel()}
  <article><b>${review ? 'Ôn cuối tuần' : 'Bài học tuần ' + (w + 1)}</b><p>${theory}</p><div class="soft"><div class="jp" lang="ja">${jp}</div>${meaning}<div class="row">${button('▶ Nghe mẫu', 'say(course[week()][2])')}${button('Luyện nói', 'speak(course[week()][2])')}</div><small>Nhận giọng có thể gửi tiếng nói qua dịch vụ của thiết bị. Chỉ so bản chép lời.</small></div>
  <strong>${['Đọc và nhận diện', 'Viết từ trí nhớ', 'Đặt câu mới', 'Nghe rồi chép', 'Nói nhại', 'Tự kiểm tra', 'Chữa lỗi'][(d - 1) % 7]}</strong><p>${mock[w - 23]?.[(d - 1) % 7] || drills[(d - 1) % 7]}</p><p>${task}</p>${button('Kiểm tra nhanh', 'quick()', 'primary')} ${ids.length ? button('Bộ thẻ hôm nay', 'study(batch(),home)') : ''}</article>
  <article><h2>Gợi ý cho bạn</h2>${tip}
