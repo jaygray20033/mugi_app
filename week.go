@@ -3,6 +3,7 @@ package main
 import "regexp"
 
 type weekNotes struct {
+	Library   []int               `json:"library,omitempty"`
 	Words     map[string][]string `json:"words,omitempty"`
 	Revision  int64               `json:"revision"`
 	Runs      map[string]weekRun  `json:"runs"`
@@ -62,6 +63,14 @@ func (a weekAnswer) valid() bool {
 func (w *weekNotes) valid() bool {
 	if w == nil {
 		return true
+	}
+	if len(w.Library) > 4 {
+		return false
+	}
+	for i, a := range w.Library {
+		if a < 0 || a > [4]int{0, 3, 2, 1}[i] {
+			return false
+		}
 	}
 	if w.Runs == nil || w.Completed == nil || w.Events == nil || w.Revision < 0 {
 		return false

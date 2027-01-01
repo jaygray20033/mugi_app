@@ -100,7 +100,7 @@ function home() {
  <progress value="${Object.keys(state.done).filter((k) => state.done[k] && k > 182 === d > 182).length}" max="${d > 182 ? 56 : 182}"></progress></section>${resumePanel()}${recallPanel()}${introPanel()}${planPanel()}
  <article><b>${review ? 'Ôn cuối tuần' : 'Bài học tuần ' + (w + 1)}</b><p>${theory}</p><div class="soft"><div class="jp" lang="ja">${jp}</div>${meaning}<div class="row">${button('▶ Nghe mẫu', 'say(course[week()][2])')}${button('Luyện nói', 'speak(course[week()][2])')}</div><small>Nhận giọng có thể gửi tiếng nói qua dịch vụ của thiết bị. Chỉ so bản chép lời.</small></div>
  <strong>${['Đọc và nhận diện', 'Viết từ trí nhớ', 'Đặt câu mới', 'Nghe rồi chép', 'Nói nhại', 'Tự kiểm tra', 'Chữa lỗi'][(d - 1) % 7]}</strong><p>${mock[w - 23]?.[(d - 1) % 7] || drills[(d - 1) % 7]}</p><p>${task}</p>${button('Kiểm tra nhanh', 'quick()', 'primary')} ${ids.length ? button('Bộ thẻ hôm nay', 'study(batch(),home)') : ''}</article>
- ${welcomeReview()}${d===8?bridgePanel():''}<article><h2>Gợi ý cho bạn</h2>${tip}
+ ${d===25?libraryLink():''}${welcomeReview()}${d===8?bridgePanel():''}<article><h2>Gợi ý cho bạn</h2>${tip}
  ${button(state.done[d] ? '✓ Đã học · bỏ dấu' : 'Đánh dấu đã học', 'toggleDay()', 'wide')}</article><div class="row">${button('← Ngày trước', 'change(state.day-1)')}${button('Ngày sau →', 'change(state.day+1)')}</div>`,
   )
 }
@@ -124,7 +124,7 @@ function road() {
   view(
     1,
     `<h2>26 tuần hướng tới N3</h2><p>6 buổi × 3 giờ mỗi tuần và một ngày ôn nhẹ. Sau một đêm, thử nhớ 20 mục. Nếu chưa đúng 16, quay lại phần yếu. Đây là mốc tự học, không bảo đảm đỗ.</p>` +
-      course
+      libraryLink()+course
         .map(
           ([title, desc], i) =>
             `${i === 26 ? '<h2>8 tuần làm quen N2</h2><p>Học tiếp theo tốc độ của bạn.</p>' : ''}<article><details ${i === week() ? 'open' : ''}><summary>${i + 1} · ${level(i)}　${title}</summary>${desc}<div>${Array.from({ length: 7 }, (_, j) => button((state.done[i * 7 + j + 1] ? '✓ ' : '') + (i * 7 + j + 1), 'change(' + (i * 7 + j + 1) + ')')).join(' ')}</div></details></article>`,
