@@ -90,6 +90,17 @@ const assert = require('node:assert/strict')
     await click('Ẩn/hiện cách đọc')
     assert.equal(await p.locator('rt:visible').count(),0)
     await click('Hôm nay')
+    await p.selectOption('#minutes','15')
+    await p.reload()
+    await p.waitForSelector('#minutes')
+    assert.equal(await p.inputValue('#minutes'),'15')
+    assert.equal(await p.evaluate(()=>studyPlan().newCards.length),2)
+    await p.evaluate(()=>{
+      for(const k of Object.keys(all).slice(0,31))state.cards[k]={step:0,due:1}
+      if(studyPlan().newCards.length!==0||studyPlan().review.length!==5)throw Error('load')
+      state.cards={}
+      setMinutes(180)
+    })
     await click('Luyện bài ngày 1')
     await click('o-a')
     assert.match(await p.innerText('#details'), /Chưa đúng/)

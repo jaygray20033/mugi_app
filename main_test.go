@@ -22,6 +22,8 @@ func TestBackup(t *testing.T) {
 	call("GET", "../bad", "", 401)
 	call("PUT", key, "{}", 400)
 	data := `{"day":5,"cards":{},"done":{},"history":[]}`
+	call("PUT", key, strings.Replace(data, "{", `{"minutes":13,`, 1), 400)
+	call("PUT", key, strings.Replace(data, "{", `{"minutes":30,`, 1), 204)
 	call("PUT", key, data, 204)
 	call("PUT", key, data, 204)
 	call("GET", strings.Repeat("b", 64), "", 404)

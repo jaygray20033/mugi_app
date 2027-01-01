@@ -53,9 +53,10 @@ func server(dir string) http.Handler {
 			w.Write(data)
 		case "PUT":
 			var p struct {
-				Intro map[string]int64 `json:"intro,omitempty"`
-				Day   int              `json:"day"`
-				Cards map[string]struct {
+				Minutes int              `json:"minutes,omitempty"`
+				Intro   map[string]int64 `json:"intro,omitempty"`
+				Day     int              `json:"day"`
+				Cards   map[string]struct {
 					Step int   `json:"step"`
 					Due  int64 `json:"due"`
 				} `json:"cards"`
@@ -70,6 +71,12 @@ func server(dir string) http.Handler {
 			dec.DisallowUnknownFields()
 			if dec.Decode(&p) != nil || dec.Decode(new(any)) != io.EOF || p.Day < 1 || p.Day > 238 || p.Cards == nil || p.Done == nil || p.History == nil || len(p.History) > 100 || len(p.Intro) > 49 || len(p.Done) > 238 || len(p.Cards) > 6387 {
 				http.Error(w, "invalid", 400)
+				return
+			}
+			switch p.Minutes {
+			case 0, 15, 30, 60, 90, 120, 180:
+			default:
+				http.Error(w, "minutes", 400)
 				return
 			}
 			for _, c := range p.Cards {

@@ -1,4 +1,4 @@
-const version = 'mugi-10'
+const version = 'mugi-11'
 self.oninstall = (e) =>
   e.waitUntil(
     caches
@@ -9,7 +9,7 @@ self.oninstall = (e) =>
           '/app.js',
           '/intro.txt',
           '/intro.js',
-          '/lessons.js',
+          '/lessons.js','/pace.js',
           '/cards.js',
           '/speech.js',
           '/writing.js',
