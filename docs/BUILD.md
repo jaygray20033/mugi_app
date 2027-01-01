@@ -2,7 +2,7 @@
 
 **Mốc đầu tiên cần bàn giao** là học được bảy buổi liên tục trên điện thoại, nghỉ giữa chừng rồi tiếp tục, hiểu vì sao sai và tự làm được câu khác sau một tuần. Người mới có thể bắt đầu mà chưa biết chữ Nhật. Chỉ mở rộng khóa khi kiểm tra được toàn bộ chu trình này.
 
-Tài liệu này quy định thứ tự phát triển tiếp theo. [Cách chạy](KY-THUAT.md) mô tả phần đã có. [Đối chiếu nền tảng](DOI-CHIEU.md) giải thích các quyết định. [Bài mẫu](BUOI-HOC-MAU.md) dùng làm đầu vào cho biên tập và kiểm thử. Theo dõi triển khai ở [todo](../todo.md).
+Tài liệu này quy định thứ tự phát triển tiếp theo. [Cách chạy](KY-THUAT.md) mô tả phần đã có. [Đối chiếu nền tảng](DOI-CHIEU.md) giải thích các quyết định. [Bài mẫu](BUOI-HOC-MAU.md) dùng làm đầu vào cho biên tập và kiểm thử.
 
 ## 1. Những chỗ làm gián đoạn việc học
 
