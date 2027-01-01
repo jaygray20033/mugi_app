@@ -1,0 +1,130 @@
+// Load the study data once.
+const $ = (s) => document.querySelector(s)
+const esc = (x) =>
+  String(x)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+const button = (label, action, cls = '') =>
+  `<button class="${cls}" onclick="${action}">${label}</button>`
+const types = {
+  kana: 'Bảng chữ',
+  vocab: 'Từ vựng',
+  kanji: 'Kanji',
+  grammar: 'Ngữ pháp',
+}
+let state = JSON.parse(localStorage.mugi || 'null') || {
+  day: 1,
+  done: {},
+  cards: {},
+  history: [],
+}
+let course,
+  db,
+  paths,
+  exams,
+  all = {},
+  deck,
+  pos,
+  returnTo,
+  timer,
+  mic,
+  session
+const save = () => {
+  localStorage.mugi = JSON.stringify(state)
+}
+const week = () => Math.floor((state.day - 1) / 7)
+const level = (i) =>
+  i < 2 ? 'Kana' : i < 7 ? 'N5' : i < 12 ? 'N4' : i < 26 ? 'N3' : 'N2'
+const due = () =>
+  Object.keys(state.cards).filter(
+    (k) => all[k] && state.cards[k].due <= Date.now(),
+  )
+const msg = (t) => ($('aside').textContent = t)
+function view(tab, html) {
+  clearInterval(timer)
+  if (mic) {
+    mic.onresult = mic.onerror = null
+    mic.abort()
+    mic = null
+  }
+  window.speechSynthesis?.cancel()
+  msg('')
+  document
+    .querySelectorAll('nav button')
+    .forEach((b, i) => b.classList.toggle('on', i === tab))
+  $('main').innerHTML = html
+  window.scrollTo(0, 0)
+}
+async function start() {
+  const load = async (file) => {
+    const r = await fetch('/' + file)
+    if (!r.ok) throw Error(file)
+    return file.endsWith('json') ? r.json() : r.text()
+  }
+  let lessons, items
+  ;[db, paths, lessons, items] = await Promise.all(
+    ['db.json', 'strokes.json', 'course.txt', 'exams.txt'].map(load),
+  )
+  course = lessons
+    .trim()
+    .split(/\r?\n/)
+    .map((s) => s.split('|'))
+  exams = {}
+  let l
+  for (const line of items.trim().split(/\r?\n/)) {
+    if (/^N[2-5]$/.test(line)) {
+      l = line
+      exams[l] = []
+    } else exams[l].push(line.split('|'))
+  }
+  const roman =
+    'a i u e o ka ki ku ke ko sa shi su se so ta chi tsu te to na ni nu ne no ha hi fu he ho ma mi mu me mo ya yu yo ra ri ru re ro wa wo n ga gi gu ge go za ji zu ze zo da ji zu de do ba bi bu be bo pa pi pu pe po'.split(
+      ' ',
+    )
+  const hira = [
+    ...'あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをんがぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽ',
+  ]
+  for (const [i, s] of [
+    'ky',
+    'sh',
+    'ch',
+    'ny',
+    'hy',
+    'my',
+    'ry',
+    'gy',
+    'j',
+    'by',
+    'py',
+  ].entries()) {
+    for (const [j, v] of [...'ゃゅょ'].entries()) {
+      hira.push('きしちにひみりぎじびぴ'[i] + v)
+      roman.push(s + 'auo'[j])
+    }
+  }
+  db.Kana = {
+    kana: [0, 96].flatMap((n) =>
+      hira.map((x, i) => [
+        [...x].map((c) => String.fromCharCode(c.charCodeAt(0) + n)).join(''),
+        roman[i],
+        (n ? 'Katakana' : 'Hiragana') +
+          (i >= 71 ? ' · âm ghép' : i >= 46 ? ' · có dấu' : ' · cơ bản'),
+        '',
+        '',
+        '',
+        '',
+      ]),
+    ),
+  }
+  for (const [l, sets] of Object.entries(db))
+    for (const [type, rows] of Object.entries(sets))
+      rows.forEach((row, i) => {
+        all[l + '-' + type + '-' + i] = row
+      })
+  home()
+  if ('serviceWorker' in navigator)
+    navigator.serviceWorker
+      .register('/sw.js')
+      .catch(() => msg('Chưa bật được chế độ ngoại tuyến.'))
+}
