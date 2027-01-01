@@ -1,0 +1,93 @@
+const { chromium } = require(
+  process.env.PLAYWRIGHT_PATH ||
+    process.env.TEMP + '/jp-browser-test/node_modules/playwright-core',
+)
+const assert = require('node:assert/strict')
+;(async () => {
+  const browser = await chromium.launch({ channel: 'msedge' })
+  try {
+    const p = await browser.newPage({
+      viewport: { width: 375, height: 820 },
+      hasTouch: true,
+      isMobile: true,
+    })
+    const errors = []
+    p.on('pageerror', (e) => {
+      errors.push(e)
+      console.error(e)
+    })
+    p.setDefaultTimeout(4000)
+    await p.goto('http://127.0.0.1:8787')
+    const click = (name) => p.getByRole('button', { name, exact: true }).click()
+    await p.waitForSelector('section')
+    await p.screenshot({ path: '.tools/mobile.png' })
+    console.log(
+      await p.evaluate(() => {
+        const keys = new Set()
+        for (let day = 1; day <= 238; day++) {
+          state.day = day
+          for (const k of batch()) {
+            if (!all[k]) throw Error(k)
+            keys.add(k)
+          }
+        }
+        state.day = 1
+        if (keys.size !== Object.keys(all).length) throw Error('missing cards')
+        if (
+          course.length !== 34 ||
+          course.some((c) => c.length !== 8 || c[6].split('/').length !== 4)
+        )
+          throw Error('course')
+        if (
+          Object.values(exams).some(
+            (a) =>
+              a.length !== 8 || a.some((q) => q[2].split('/').length !== 4),
+          )
+        )
+          throw Error('exam')
+        return [keys.size, document.body.scrollWidth]
+      }),
+    )
+    await click('Kiểm tra nhanh')
+    await click('i-e')
+    assert.match(await p.innerText('#reason'), /Chính xác/)
+    await click('Hôm nay')
+    await p.click('section button')
+    await p.fill('#recall input', 'a')
+    await click('Kiểm tra')
+    await click('Đã nhớ')
+    await click('Lật thẻ')
+    await click('Chưa nhớ')
+    await p.tap('canvas')
+    await click('Chấm chữ')
+    assert.match(await p.innerText('#grade'), /100/)
+    await click('Thẻ học')
+    await p.selectOption('select:first-of-type', 'N2')
+    await p.click('#list button.wide')
+    await click('Lật thẻ')
+    await click('Thẻ học')
+    await p.selectOption('select:last-of-type', 'grammar')
+    await p.click('#list button.wide')
+    await p.click('#recall button[onclick="chooseMeaning(false)"]')
+    await p.waitForSelector('#answer')
+    await click('Luyện thi')
+    await click('N3')
+    for (let i = 0; i < 8; i++) {
+      await p.click('article button.wide')
+      await click(i === 7 ? 'Nộp bài' : 'Sau →')
+    }
+    assert.equal(await p.locator('article').count(), 9)
+    await p.evaluate(() => navigator.serviceWorker.ready.then(() => true))
+    await p.context().setOffline(true)
+    await p.reload()
+    await p.waitForSelector('section')
+    assert.equal(await p.evaluate(() => state.history.length), 1)
+    assert.deepEqual(errors, [])
+    console.log('OK offline, cards, ink, exam')
+  } finally {
+    await browser.close()
+  }
+})().catch((e) => {
+  console.error(e)
+  process.exitCode = 1
+})
