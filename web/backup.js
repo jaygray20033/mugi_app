@@ -1,0 +1,47 @@
+// Only sync when the learner asks.
+function account() {
+  view(
+    -1,
+    `<h2>Tiến độ của bạn</h2><article>${Object.values(state.done).filter(Boolean).length} ngày đã đánh dấu · ${Object.keys(state.cards).length} thẻ đã tự chấm · ${due().length} đến hạn<p>${state.history.length} bài đã nộp</p>${due().length ? button('Ôn ngay', 'study(due(),account)') : ''}</article>
+ <article><h2>Sao lưu trên máy chủ Go</h2><p>Tiến độ mặc định lưu trong trình duyệt. Sao lưu gửi ngày học, lịch ôn và 100 lượt thi gần nhất đến máy chủ này. Ai có mã đều có thể đọc hoặc ghi đè bản lưu. Giữ mã ở nơi riêng tư.</p>
+ <input id="token" type="password" autocomplete="off" placeholder="Mã của bạn hoặc để trống để tạo mới" value="${esc(localStorage.mugiKey || '')}">
+ ${button('Ẩn/hiện mã', `$('#token').type=$('#token').type==='text'?'password':'text'`)}
+ <div class="row">${button('Sao lưu', 'sync(true)', 'primary')}${button('Khôi phục', 'sync(false)')}</div></article>${button('← Hôm nay', 'home()')}`,
+  )
+}
+async function sync(upload) {
+  let token = $('#token').value.trim()
+  if (!token && upload)
+    token = Array.from(crypto.getRandomValues(new Uint8Array(32)), (x) =>
+      x.toString(16).padStart(2, '0'),
+    ).join('')
+  if (!/^[a-f0-9]{64}$/.test(token)) return msg('Cần mã 64 ký tự hex.')
+  if (
+    !confirm(
+      upload
+        ? 'Ghi bản lưu lên máy chủ, thay bản cũ nếu có?'
+        : 'Thay toàn bộ tiến độ trên máy này bằng bản sao lưu?',
+    )
+  )
+    return
+  try {
+    const res = await fetch('/api/progress', {
+      method: upload ? 'PUT' : 'GET',
+      headers: {
+        Authorization: 'Bearer ' + token,
+        'Content-Type': 'application/json',
+      },
+      body: upload ? JSON.stringify(state) : undefined,
+    })
+    if (!res.ok) return msg('Không thể đồng bộ. Kiểm tra mã và máy chủ.')
+    if (!upload) {
+      state = await res.json()
+      save()
+    }
+    localStorage.mugiKey = token
+    account()
+    msg(upload ? 'Đã sao lưu. Hãy lưu lại mã.' : 'Đã khôi phục.')
+  } catch {
+    msg('Cần kết nối với máy chủ Go.')
+  }
+}
