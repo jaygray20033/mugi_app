@@ -41,7 +41,7 @@ function starterHome(d) {
     ${welcomeReview()}${resumePanel()}
     ${due().length?button('Ôn thẻ đến hạn · '+due().length,'study(studyPlan().review,home)','wide'):''}
     <article class="steps"><h2>Tuần đầu của bạn</h2>${rows}</article>
-    ${glossaryButton()}
+    ${button('16 chủ đề từ vựng','topicIndex()','wide')}${glossaryButton()}
     ${d===7?bridgePanel()+button('Sang Katakana →','change(8)','wide'):''}
     ${state.day!==d?button('← Trở về buổi đang học','home()','wide'):`<details><summary>Thẻ học và bài luyện thêm</summary>${planPanel()}
       ${button('Học theo lịch thẻ','openPlan()','wide')}${d===1?introPanel()+button('Kiểm tra nhanh','quick()'):''}

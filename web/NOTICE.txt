@@ -1,5 +1,10 @@
 # NOTICE — Data Sources & Attribution
 
+topics.json selects and groups existing OpenJLPT entries using Japanese/Vocabulary
+by Wikibooks contributors. Source and history on each topic URL in topics.json.
+Filtered, grouped and translated for Mugi. CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
 OpenJLPT is a **derived work**. It is assembled from the open sources below, plus original
 content written for the project (the grammar dataset and the corrections file). Because it
 incorporates data licensed under **CC BY-SA 4.0** (a share-alike license), the entire

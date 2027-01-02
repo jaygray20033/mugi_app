@@ -64,7 +64,7 @@ async function start() {
     return file.endsWith('json') ? r.json() : r.text()
   }
   let lessons, items
-  ;[db, paths, lessons, items, legacy, intro] = await Promise.all(
+  ;[db, paths, lessons, items, legacy, intro, topics] = await Promise.all(
     [
       'db.json',
       'strokes.json',
@@ -72,6 +72,7 @@ async function start() {
       'exams.txt',
       'legacy.json',
       'intro.txt',
+      'topics.json',
     ].map(load),
   )
   intro = intro

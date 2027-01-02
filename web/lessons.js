@@ -124,7 +124,7 @@ function road() {
   view(
     1,
     `<h2>26 tuần hướng tới N3</h2><p>6 buổi × 3 giờ mỗi tuần và một ngày ôn nhẹ. Sau một đêm, thử nhớ 20 mục. Nếu chưa đúng 16, quay lại phần yếu. Đây là mốc tự học, không bảo đảm đỗ.</p>` +
-      libraryLink()+course
+      button('16 chủ đề từ vựng','topicIndex()','wide')+libraryLink()+course
         .map(
           ([title, desc], i) =>
             `${i === 26 ? '<h2>8 tuần làm quen N2</h2><p>Học tiếp theo tốc độ của bạn.</p>' : ''}<article><details ${i === week() ? 'open' : ''}><summary>${i + 1} · ${level(i)}　${title}</summary>${desc}<div>${Array.from({ length: 7 }, (_, j) => button((state.done[i * 7 + j + 1] ? '✓ ' : '') + (i * 7 + j + 1), 'change(' + (i * 7 + j + 1) + ')')).join(' ')}</div></details></article>`,
