@@ -51,7 +51,7 @@ function view(tab, html) {
     mic.abort()
     mic = null
   }
-  window.speechSynthesis?.cancel()
+  stopSound()
   msg('')
   document
     .querySelectorAll('nav button')

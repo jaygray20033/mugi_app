@@ -104,12 +104,12 @@ function showStarter(d) {
   let body=''
   if(mode==='teach') {
     body='<p>'+lesson[2]+'</p>'
-    if(d!==7)body+=letterTiles(text)+'<small>Chạm từng chữ để nghe giọng máy tiếng Nhật.</small><div class="soft">'+lesson[10]+'</div>'+button('Học không âm thanh','quietStarter('+d+')','wide')
+    if(d!==7)body+=letterTiles(text)+'<small>Chạm vào chữ để nghe. Ưu tiên bản thu, dùng giọng máy khi cần.</small><div class="soft">'+lesson[10]+'</div>'+button('Học không âm thanh','quietStarter('+d+')','wide')
     else body+='<p>Hôm nay ôn '+text.length+' chữ đã gặp.</p>'
   }
   if(mode==='listen')body=`<div class="center">${button('▶ Phát âm mẫu',`hearPrompt('${text}')`)}</div>
     <fieldset disabled class="kana-grid" id="sounds">${s.options.map(c=>button(c,`answerStarter(${d},'${c}')`,'jp')).join('')}</fieldset>
-    <small>Giọng máy · cần giọng Nhật trên thiết bị</small>${button('Chuyển sang học bằng mắt','quietStarter('+d+')','wide')}`
+    <small>Điều chỉnh tốc độ trong mục Âm thanh.</small>${button('Chuyển sang học bằng mắt','quietStarter('+d+')','wide')}`
   if(mode==='words')body=lesson.slice(3,5).map(pair=>{
     const [word,vi]=splitWord(pair)
     return `<div class="soft">${letterTiles(word)}<p>${spell(word)} · ${vi}</p>${listenButton(word,'▶ Nghe cả từ')}

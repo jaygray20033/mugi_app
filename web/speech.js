@@ -1,21 +1,103 @@
-// Compare text only, not pitch.
+let currentClip, soundRequest=0
+const speed=()=>[0.75,0.9,1,1.1].includes(+localStorage.mugiRate)?+localStorage.mugiRate:1
+function stopSound(){
+  soundRequest++
+  window.speechSynthesis?.cancel()
+  if(currentClip){
+    currentClip.onended=currentClip.onerror=null
+    currentClip.pause()
+    currentClip=null
+  }
+}
+function voiceSettings(){
+  const panel=document.createElement('dialog')
+  panel.className='dictionary'
+  panel.innerHTML=`<div class="row"><strong>Giọng đọc</strong><button>Đóng</button></div>
+  <p>Trong tiếng Nhật, hãy nghe chỗ cao độ hạ xuống và cách người nói kết thúc câu. Thử nghe cả câu trước khi tách từng âm.</p>
+  <label><input type="checkbox" style="width:auto;vertical-align:middle" id="useClips"> Ưu tiên bản thu khi có</label>
+  <p><small>Chỉ khi bấm nghe, một số âm và từ được phát từ Wikimedia Commons qua mạng. Nếu không có bản thu, Mugi dùng giọng thiết bị.</small></p>
+  <label>Giọng Nhật trên máy<select id="speaker" style="width:100%"></select></label>
+  <label>Tốc độ <select id="rate">${[.75,.9,1,1.1].map(n=>`<option value="${n}">${n}×</option>`).join('')}</select></label>
+  <div class="row"><button id="tryVoice">Nghe thử</button><button id="realVoice">Nghe bản thu</button></div>
+  <small id="soundInfo"></small><p><a href="https://commons.wikimedia.org/wiki/Category:Audio_files_of_hiragana_(set_by_Hakatanoshio117117)">Hakatanoshio117117</a> · <a href="https://commons.wikimedia.org/wiki/Category:Japanese_vocabulary_pronunciation_from_WaniKani_and_Tofugu">WaniKani và Tofugu</a></p>`
+  document.body.append(panel)
+  const fill=()=>{
+    const voices=window.speechSynthesis?.getVoices().filter(v=>/^ja\b/i.test(v.lang))||[]
+    $('#speaker').replaceChildren(new Option('Tự chọn',''))
+    for(const v of voices)$('#speaker').add(new Option(v.name+(v.localService?'':' · trực tuyến'),v.name))
+    $('#speaker').value=localStorage.mugiSpeaker||''
+  }
+  fill()
+  window.speechSynthesis?.addEventListener('voiceschanged',fill)
+  panel.onclose=()=>{
+    window.speechSynthesis?.removeEventListener('voiceschanged',fill)
+    stopSound()
+    panel.remove()
+  }
+  panel.querySelector('button').onclick=()=>panel.close()
+  $('#speaker').onchange=e=>localStorage.mugiSpeaker=e.target.value
+  $('#rate').value=speed()
+  $('#rate').onchange=e=>localStorage.mugiRate=e.target.value
+  $('#useClips').checked=localStorage.mugiClips!=='off'
+  $('#useClips').onchange=e=>localStorage.mugiClips=e.target.checked?'on':'off'
+  $('#tryVoice').onclick=()=>say('彼女は先生です。',null,true)
+  $('#realVoice').onclick=()=>say('彼女は先生です。',null,false,true)
+  panel.showModal()
+}
+function audioStatus(text){
+  if($('#soundInfo'))$('#soundInfo').textContent=text
+  else msg(text)
+}
 function hearPrompt(text) {
   const group = $('#sounds')
   say(text, () => { group.disabled = false })
 }
-function say(text, ended) {
-  if (!window.speechSynthesis) return msg('Thiết bị chưa có dịch vụ đọc.')
-  speechSynthesis.cancel()
-  const u = new SpeechSynthesisUtterance(text)
+async function say(text, ended, machine=false, force=false) {
+  stopSound()
+  const ticket=soundRequest
+  const clean=text.replace(/\s/g,'')
+  const item=voicesJP.find(v=>v.ja===clean||v.kana.replace(/\s/g,'')===clean)
+  const clip=commonsClips[clean.replace(/[ァ-ヶ]/g,c=>String.fromCodePoint(c.codePointAt(0)-96))]
+  if(!machine&&(force||localStorage.mugiClips!=='off')&&(item||clip)){
+    const audio=currentClip=new Audio()
+    let timeout
+    const fallback=()=>{
+      clearTimeout(timeout)
+      if(ticket!==soundRequest)return
+      if(force){stopSound();return audioStatus('Chưa tải được bản thu.')}
+      say(text,ended,true)
+    }
+    audio.onerror=fallback
+    audio.onplaying=()=>clearTimeout(timeout)
+    audio.onended=()=>{if(ticket===soundRequest)ended?.()}
+    timeout=setTimeout(fallback,4500)
+    try{
+      let src
+      if(item){
+        const res=await fetch('/samples/'+item.aid)
+        src='data:audio/wav;base64,'+(await res.json()).pcmWav
+      }else src='https://upload.wikimedia.org/wikipedia/commons/'+clip
+      if(ticket!==soundRequest)return
+      audio.src=src
+      audio.playbackRate=speed()
+      audio.preservesPitch=true
+      audioStatus(item?'Bản thu · fal / Tatoeba':'Bản thu · Wikimedia Commons')
+      await audio.play()
+    }catch{fallback()}
+    return
+  }
+  if (!window.speechSynthesis) return audioStatus('Thiết bị chưa có dịch vụ đọc.')
+  const u = new SpeechSynthesisUtterance(clean)
   u.lang = 'ja-JP'
   const voices = speechSynthesis.getVoices()
   const japanese = voices.filter(v => /^ja([-_]|$)/i.test(v.lang))
   if (voices.length && !japanese.length)
-    return msg('Chưa có giọng Nhật. Cài giọng tiếng Nhật hoặc chọn học bằng mắt.')
-  const voice = japanese.find(v=>v.localService) || japanese[0]
+    return audioStatus('Chưa có giọng Nhật. Cài giọng tiếng Nhật hoặc chọn học bằng mắt.')
+  const voice = japanese.find(v=>v.name===localStorage.mugiSpeaker)||japanese.find(v=>v.localService&&/natural|neural|enhanced/i.test(v.name))||japanese.find(v=>v.localService)||japanese[0]
   if (voice) u.voice = voice
-  if (ended) u.onend = ended
-  u.rate = 0.9
+  if (ended) u.onend = ()=>{if(ticket===soundRequest)ended()}
+  u.rate = speed()
+  audioStatus('Giọng máy · '+(voice?.name||'ja-JP')+' · '+u.rate+'×')
   u.onerror = (e) => {
     if (!['canceled', 'interrupted'].includes(e.error))
       msg('Kiểm tra giọng đọc tiếng Nhật trên thiết bị.')

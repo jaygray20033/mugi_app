@@ -6,6 +6,7 @@ const assert=require('node:assert/strict')
     const page=await browser.newPage({viewport:{width:360,height:800},isMobile:true,hasTouch:true})
     const errors=[]
     await page.addInitScript(()=>{
+      localStorage.mugiClips='off'
       speechSynthesis.getVoices=()=>[{lang:'en-US'}]
       speechSynthesis.speak=u=>u.onend?.()
     })
