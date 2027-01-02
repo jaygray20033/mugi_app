@@ -4,6 +4,8 @@ Web app tiếng Việt dạng PWA, chạy bằng Go. Bản hiện tại dành ch
 
 ## Bắt đầu
 
+Đọc [giáo án nhập môn](docs/GIAO-AN.md) để học theo thứ tự 7 buổi đầu → 21 bài kana → 36 bài hội thoại. Vào **Lộ trình** để mở bài, chọn một trong 16 chủ đề từ vựng, tra 403 mẫu ngữ pháp hoặc thử nói nhại.
+
 Mở [Mugi trên máy này](http://127.0.0.1:8787). Khi máy chủ chưa chạy, mở PowerShell trong thư mục dự án và chạy `.\.tools\go\bin\go.exe run .` để dùng mã hiện tại. Tệp exe đã biên dịch trước đó vẫn chứa bản web cũ. Dùng Ctrl+C để dừng máy chủ nếu khởi chạy trực tiếp.
 
 Khi cần chạy thử bên cạnh máy chủ cũ, đặt `$env:MUGI_ADDR='127.0.0.1:8790'` trước lệnh chạy rồi mở [bản thử](http://127.0.0.1:8790). Hai cổng có dữ liệu trình duyệt riêng. Có thể dùng mã sao lưu để chuyển tiến độ nếu chạy từ cùng thư mục. Giữ một mã mới riêng cho bản thử để tránh ghi đè bản cũ.

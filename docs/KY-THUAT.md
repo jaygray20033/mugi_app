@@ -52,6 +52,7 @@ npm install --prefix .tools --no-save playwright-core
 $env:PLAYWRIGHT_PATH = "$pwd\.tools\node_modules\playwright-core"
 node scripts/check.cjs
 node scripts/starter.cjs
+node scripts/learn.cjs
 ```
 
 Test tuần đầu dùng Edge ở 360 px với phát âm mô phỏng. Bao gồm 7 buổi, lỗi lưu, tải lại ngoại tuyến, gợi ý, sổ tay và bài N5. Đặt MUGI_URL nếu dùng cổng khác. Chỉ đặt MUGI_TEST_BACKUP=1 khi dùng máy chủ thử riêng để kiểm tra ghi và phục hồi qua Go bằng hồ sơ mới. Không dùng dữ liệu thật. Thử thủ công trên Android để xác nhận giọng Nhật, nghe đúng âm, cảm ứng và độ ổn định qua nhiều ngày.
@@ -59,6 +60,12 @@ Test tuần đầu dùng Edge ở 360 px với phát âm mô phỏng. Bao gồm 
 Kiểm thử dùng hồ sơ tạm, duyệt 238 ngày, kiểm tra cấu trúc bài, chạm canvas, đáp án, N2, nộp bài N3 và tải lại ngoại tuyến. Chưa xác nhận âm thanh hoặc cảm ứng thiết bị thật. Để dùng lại cổng cần dừng đúng tiến trình Mugi cũ trước khi chạy bản mới.
 
 ## Học liệu và giấy phép
+
+Các tệp kana.txt, units.txt và practice.txt nằm trong web. Dòng cùng số của units và practice tạo thành một bài. Không đổi thứ tự vì bản sao lưu đánh dấu theo chỉ số. Tiến độ trong week.kana và week.units tương thích hồ sơ chưa có hai trường này. Các mốc giao tiếp 1, 2 và 3 tương ứng trắc nghiệm đúng, xếp đúng và tự xác nhận.
+
+Chạy `node scripts/learn.cjs` trên máy chủ mới để kiểm tra độ phủ kana, trắc nghiệm, xếp câu, tra cứu, nhập âm thanh giả lập và nghe lại khi ngoại tuyến. Kịch bản dùng Edge và cùng biến môi trường PLAYWRIGHT_PATH như trên. Lệnh `.\.tools\go\bin\go.exe build -o .tools/learn.exe .` rồi `node scripts/preview-test.cjs scripts/learn.cjs` chạy riêng trên cổng 18879.
+
+Đã đóng gói pitchy 4.1.0 cùng fft.js. Xem [giấy phép](../web/PITCH-LICENSE.txt) và [cách đo](GIAO-AN.md). Chạy app không cần npm. Trình nhập chủ đề tùy chọn cần cheerio 1.0.0 và mạng. Chỉ chạy khi chủ động cập nhật nguồn, sau đó so thay đổi của topics.json và rà nghĩa từng từ.
 
 Chạy scripts/data.ps1 để tải nguồn cố định và tạo lại web/db.json với web/strokes.json bằng Node. Xem [ghi công OpenJLPT](../web/NOTICE.txt). Bộ thẻ rút gọn giữ một ví dụ nếu có, giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tọa độ tách từ [KanjiVG](https://kanjivg.tagaini.net/) © Ulrich Apel theo [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Hai tệp dữ liệu được phân phối riêng theo giấy phép tương ứng.
 
