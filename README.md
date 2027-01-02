@@ -4,6 +4,8 @@ Web app tiếng Việt dạng PWA, chạy bằng Go. Bản hiện tại dành ch
 
 ## Bắt đầu
 
+Chọn **Âm thanh** để thử giọng đọc, chọn hai vai hội thoại và tốc độ. **Luyện thi** có luyện đọc Kanji, nghe câu ghi âm, đọc đoạn có căn cứ và bài ngắn tính giờ. Xem [hướng dẫn phòng luyện](docs/JLPT.md) để biết phạm vi và cách tiếp tục bài dở.
+
 Đọc [giáo án nhập môn](docs/GIAO-AN.md) để học theo thứ tự 7 buổi đầu → 21 bài kana → 36 bài hội thoại. Vào **Lộ trình** để mở bài, chọn một trong 16 chủ đề từ vựng, tra 403 mẫu ngữ pháp hoặc thử nói nhại.
 
 Mở [Mugi trên máy này](http://127.0.0.1:8787). Khi máy chủ chưa chạy, mở PowerShell trong thư mục dự án và chạy `.\.tools\go\bin\go.exe run .` để dùng mã hiện tại. Tệp exe đã biên dịch trước đó vẫn chứa bản web cũ. Dùng Ctrl+C để dừng máy chủ nếu khởi chạy trực tiếp.

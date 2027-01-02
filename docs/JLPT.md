@@ -2,7 +2,15 @@
 
 Luyện thi là một nhánh của [hành trình học](BUILD.md). Người học có thể vào từ một lỗi cụ thể, luyện đúng dạng rồi quay lại bài chính.
 
-## Ba cách luyện cần xây
+## Dùng phòng luyện hiện tại
+
+1. Chọn **Luyện thi → Đọc N5, N4, N3 hoặc N2**. Có ba đoạn tự soạn mỗi cấp. Đọc câu hỏi, tìm một câu làm căn cứ trước khi chọn. Sau khi chọn, phần tô màu chỉ ra căn cứ, bên dưới giải thích từng phương án và có bản dịch. Dấu ↻ chỉ bài cần làm lại.
+2. Chọn **Luyện theo kỹ năng** để làm từng nhóm 10 từ trong 3.849 mục Kanji có một cách đọc trong kho, hoặc 8 câu trong 16 bản ghi. Mục có thể có cách đọc khác trong ngữ cảnh ngoài kho. Hệ thống ưu tiên mục chưa gặp và cho phép chọn riêng nhóm sai. Điểm này dùng để ôn từng mục.
+3. Chọn cấp trong **Kiểm tra nhanh** để làm bộ 8 câu cố định trong 10 phút. Đánh dấu câu khó, chuyển số câu trên bảng, vào lại từ Hôm nay hoặc Luyện thi. Đồng hồ vẫn chạy sau khi đóng app. Nếu đã quá giờ, lần mở tiếp sẽ chốt đáp án. Bắt đầu cấp khác sau khi xác nhận sẽ thay bản nháp. Chỉ lưu một bản nháp trong trình duyệt, không đồng bộ bản nháp qua Go. Có thể làm lại riêng các câu sai và bỏ trống sau khi nộp.
+
+Bản sao trên Go có kết quả từng mục luyện và 100 lượt nộp gần nhất. Các bộ 8 câu chưa phải đề mô phỏng đủ thời lượng. Chưa có xác nhận độ khó tương đương kỳ thi thật. Thư viện JLPT bên ngoài có thể tạm ngừng phục vụ.
+
+## Ba cách luyện cần hoàn thiện
 
 | Chế độ | Trong lúc làm | Sau khi làm |
 |---|---|---|

@@ -34,6 +34,10 @@ Khi chỉ có 10 phút, làm phần nghe trước và quay lại sau. Ứng dụ
 
 ## Nói nhại và dữ liệu
 
+1. Chọn **Âm thanh → Nghe thử** rồi **Nghe bản thu** để so sánh cùng câu. Chọn tốc độ 1× để nghe nguyên bản, 0,75× để luyện chậm. Chọn hai giọng nếu thiết bị có nhiều giọng Nhật. Câu không có bản ghi dùng giọng tổng hợp. Tùy thiết bị, một số giọng có thể dùng mạng.
+2. Khi bật ưu tiên bản thu, Mugi dùng [danh mục liên kết](../web/recordings.js) cho một số kana và từ. Chỉ tải từng âm được yêu cầu từ Wikimedia Commons. Xem [nguồn các âm rời](https://commons.wikimedia.org/wiki/Category:Audio_files_of_hiragana_(set_by_Hakatanoshio117117)) và [các từ của WaniKani và Tofugu](https://commons.wikimedia.org/wiki/Category:Japanese_vocabulary_pronunciation_from_WaniKani_and_Tofugu). Nếu không có mạng hoặc lỗi phát, hệ thống thử giọng Nhật trên thiết bị.
+3. Ở mục Nói nhại, quan sát chấm cam chạy theo đường cao độ. Thử nhại cả câu. So vị trí giọng hạ xuống, không chỉ so âm lượng. Biểu đồ mô tả bản thu cụ thể, không phải ký hiệu trọng âm từ điển. Xem [giới thiệu của MIT](https://www.mit.edu/course/other/jpnet/articles/JapaneseLanguage.html).
+
 - Vào **Nói nhại**. Chọn câu, nghe mẫu trước khi cho phép dùng micro. Ghi tối đa sáu giây, nghe lại và nhìn đoạn lên xuống khác nhau. Khi mẫu quá ngắn hoặc không đo được giọng, ứng dụng không cho điểm. Hai câu なんだこれ？ và 行く？ chỉ dùng để nghe theo ngưỡng hiện tại.
 - [Pitchy](https://github.com/ianprime0509/pitchy) phát hiện tần số cơ bản trên từng khung. Mugi lấy 20 điểm theo thời gian, trừ trung vị cao độ từng người và so sai lệch tuyệt đối trung bình theo bán âm. Công thức thử nghiệm là 100 × exp(−sai lệch/4). Độ dài được so riêng. Không dùng kết quả để kết luận phát âm đúng âm vị hay xếp trình độ.
 - Bản thu của người học trong Nói nhại được xử lý ở trình duyệt, không đưa vào bản sao lưu. Nút Luyện nói cũ trên thẻ vẫn dùng nhận dạng văn bản của trình duyệt, có thể dùng dịch vụ mạng.
