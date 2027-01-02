@@ -38,7 +38,7 @@ function starterHome(d) {
     ${other?button('Học tiếp buổi '+other,'openStarter('+other+')','wide'):done&&next&&next!==d?button('Sang buổi '+next+' →','change('+next+')','wide'):''}
     ${done?button('Xem kết quả buổi '+d,'starterResult('+d+')','wide'):''}
 
-    ${welcomeReview()}${resumePanel()}
+    ${examResume()}${welcomeReview()}${resumePanel()}
     ${due().length?button('Ôn thẻ đến hạn · '+due().length,'study(studyPlan().review,home)','wide'):''}
     ${unitLinks()}
     <article class="steps"><h2>Tuần đầu của bạn</h2>${rows}</article>

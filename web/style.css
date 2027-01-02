@@ -23,6 +23,9 @@
 .route.selected { background:#edf5ef; }
 .selected span { color:white; background:#24554d; }
 .guided h2 { margin:20px 0 14px; }
+.exam-map { display:grid; grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0; }
+.exam-map .answered { background:#d5eee5; }
+.exam-map .here { border:2px solid #173c39; }
 #chunks button { margin: 4px; min-width:48px; }
 .guided h3 { margin-top:24px; }
 .guided progress { accent-color:#278a75; }

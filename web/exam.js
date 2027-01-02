@@ -1,8 +1,40 @@
-// The first option in each source row is correct.
+// Store the draft with its original answer order and deadline.
+function examDraft(){
+  try{
+    const d=JSON.parse(localStorage.mugiExam||'null')
+    if(d?.version===1&&Object.hasOwn(exams,d.l)&&Number.isSafeInteger(d.end)&&
+       d.answers?.length===8&&d.answers.every(a=>[-1,0,1,2,3].includes(a))&&
+       d.orders?.length===8&&d.orders.every(o=>Array.isArray(o)&&[...o].sort().join()==='0,1,2,3')&&
+       Number.isInteger(d.cursor)&&d.cursor>=0&&d.cursor<8&&Array.isArray(d.flags))return d
+  }catch{}
+}
+function examResume(){
+  const d=examDraft()
+  if(!d)return ''
+  const left=Math.ceil((d.end-Date.now())/60000)
+  return `<article class="resume-exam"><b>${d.l} · ${d.answers.filter(a=>a!==-1).length}/8 đã chọn</b>
+    <p>${left>0?'Còn khoảng '+left+' phút · Đồng hồ vẫn chạy khi rời bài.':'Đã hết giờ. Mở để chốt kết quả.'}</p>
+    ${button(left>0?'Tiếp tục câu '+(d.cursor+1):'Xem kết quả','resumeExam()','wide primary')}</article>`
+}
+function resumeExam(){
+  session=examDraft()
+  if(session)question(session.cursor)
+  else tests()
+}
+function markQuestion(i){
+  if(session.flags.includes(i))session.flags=session.flags.filter(j=>j!==i)
+  else session.flags.push(i)
+  question(i)
+}
+function selectAnswer(i,j){
+  if(Date.now()>=session.end)return finish(true)
+  session.answers[i]=j
+  question(i)
+}
 function tests() {
   view(
     3,
-    `<h2>Phòng luyện JLPT</h2><article><b>Bài ngắn tự soạn</b><p>8 câu mỗi cấp · 10 phút. Mỗi cấp có một bộ cố định, thứ tự đáp án thay đổi. Cần giọng Nhật để nghe. Rời bài sẽ mất lượt đang làm.</p><div class="row">${Object.keys(
+    `<h2>Phòng luyện JLPT</h2>${examResume()}<article><b>Kiểm tra nhanh · 10 phút</b><p>8 câu mỗi cấp · một bộ cố định. Tự lưu trên thiết bị sau mỗi câu. Có phần nghe bằng giọng máy.</p><div class="row">${Object.keys(
       exams,
     )
       .map((l) => button(l, `begin('${l}')`, 'primary'))
@@ -30,8 +62,13 @@ function tests() {
   )
 }
 function begin(l) {
+  const draft=examDraft()
+  if(draft){
+    if(draft.end<=Date.now()||draft.l===l)return resumeExam()
+    if(!confirm('Bắt đầu '+l+' sẽ thay bài '+draft.l+' đang dở. Tiếp tục?'))return
+  }
   session = {
-    l,
+    l,version:1,flags:[],cursor:0,
     answers: Array(8).fill(-1),
     orders: exams[l].map(() => shuffle([0, 1, 2, 3])),
     end: Date.now() + 600000,
@@ -39,12 +76,19 @@ function begin(l) {
   question(0)
 }
 function question(i) {
+  if(session.end<=Date.now())return finish(true)
+  session.cursor=i
+  let stored=true
+  try{localStorage.mugiExam=JSON.stringify(session)}catch{stored=false}
   const { l, answers, orders, end } = session
   const [tag, q, options, , audio] = exams[l][i]
   view(
     3,
     `<article><div class="row"><strong>${l} · ${tag}　${i + 1}/8</strong><b id="clock"></b></div><p class="jp">${q}</p>${audio ? button('▶ Nghe', `say(exams[session.l][${i}][4])`) : ''}
- ${orders[i].map((j) => button(options.split('/')[j], `session.answers[${i}]=${j};question(${i})`, 'wide ' + (answers[i] === j ? 'on' : ''))).join('')}
+ ${orders[i].map((j) => button(options.split('/')[j], `selectAnswer(${i},${j})`, 'wide ' + (answers[i] === j ? 'on' : ''))).join('')}
+ ${button(session.flags.includes(i)?'★ Bỏ đánh dấu':'☆ Đánh dấu xem lại','markQuestion('+i+')')}
+ <div class="exam-map">${answers.map((a,n)=>button((session.flags.includes(n)?'★ ':'')+(n+1),'question('+n+')',(n===i?'here ':'')+(a!==-1?'answered':''))).join('')}</div>
+ <small>${stored?'Đã lưu trên máy · Màu xanh là câu đã chọn':'Chưa lưu được, kiểm tra bộ nhớ máy'}</small>
  <div class="row">${i ? button('← Trước', 'question(' + (i - 1) + ')') : ''}${i < 7 ? button('Sau →', 'question(' + (i + 1) + ')', 'primary') : button('Nộp bài', 'finish(false)', 'primary')}</div>Đã chọn ${answers.filter((a) => a >= 0).length}/8</article>`,
   )
   function tick() {
@@ -57,12 +101,14 @@ function question(i) {
   tick()
 }
 function finish(auto) {
+  if(!session||session.submitted)return
   if (
     !auto &&
     session.answers.includes(-1) &&
     !confirm('Còn câu bỏ trống. Nộp bài luôn?')
   )
     return
+  session.submitted=true
   state.history.push({
     level: session.l,
     answers: session.answers,
@@ -70,6 +116,8 @@ function finish(auto) {
   })
   state.history = state.history.slice(-100)
   save()
+  localStorage.removeItem('mugiExam')
+  session=null
   results(state.history.length - 1)
 }
 function report(h) {
@@ -96,7 +144,7 @@ function results(i) {
     r = report(h)
   view(
     3,
-    `<article><h2>${h.level} · ${r.total}/8 câu đúng</h2>${r.scores.map((s, j) => ['Kiến thức', 'Đọc', 'Nghe'][j] + ' ' + Math.round(s * 100) + '%').join(' · ')}<p class="soft">${r.tip}</p>${button('← Phòng luyện', 'tests()')}</article>` +
+    `<article><h2>${h.level} · ${r.total}/8 câu đúng</h2>${r.scores.map((s, j) => ['Kiến thức', 'Đọc', 'Nghe'][j] + ' ' + s*[4,2,2][j]+'/'+[4,2,2][j]).join(' · ')}<p class="soft">${r.tip}</p>${r.total<8?button('Làm lại '+(8-r.total)+' câu sai hoặc bỏ trống','retryExam('+i+')','wide primary'):''}${button('← Phòng luyện', 'tests()')}</article>` +
       exams[h.level]
         .map(([tag, q, opts, why, audio], j) => {
           const a = h.answers[j],
@@ -105,4 +153,23 @@ function results(i) {
         })
         .join(''),
   )
+}
+function retryExam(index){
+  const h=state.history[index]
+  const missed=h.answers.flatMap((a,i)=>a===0?[]:[i])
+  let cursor=0,correct=0
+  function next(){
+    if(cursor===missed.length)return view(3,`<article><h2>Đã sửa đúng ${correct}/${missed.length}</h2><p>Điểm lần thi gốc được giữ nguyên.</p>${button('Xem lời giải','results('+index+')')}</article>`)
+    const [tag,q,choices,why,clip]=exams[h.level][missed[cursor]]
+    const options=choices.split('/')
+    view(3,`<article><small>LÀM LẠI · ${h.level} · ${tag} · ${cursor+1}/${missed.length}</small><p class="jp">${q}</p>
+      ${clip?listenButton(clip):''}<div id="redo">${shuffle(options).map(o=>button(esc(o),'','wide')).join('')}</div></article>`)
+    document.querySelectorAll('#redo button').forEach(el=>el.onclick=()=>{
+      const ok=el.textContent===options[0]
+      correct+=Number(ok)
+      $('#redo').innerHTML=`<div class="feedback ${ok?'':'bad'}">${ok?'Đúng':'Cần ôn lại'} · ${esc(options[0])}<p>${esc(why)}</p></div>${button('Tiếp tục','','primary')}`
+      $('#redo button').onclick=()=>{cursor++;next()}
+    })
+  }
+  next()
 }

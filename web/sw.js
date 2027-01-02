@@ -1,4 +1,4 @@
-const version = 'mugi-33'
+const version = 'mugi-34'
 self.oninstall = (e) =>
   e.waitUntil(
     caches
