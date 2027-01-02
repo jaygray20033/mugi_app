@@ -71,6 +71,17 @@ const assert=require('node:assert/strict')
     ;[...document.querySelectorAll('#drillOptions button')].find(el=>el.textContent!==answer.kana).click()
   })
   await p.waitForSelector('#nextDrill')
+  await p.evaluate(async()=>{
+    if(passages.length!==12)throw Error('reading count')
+    for(const row of passages){
+      if(row.length!==8||!row[2].includes(row[5])||new Set(row[4].split('/')).size!==4||row[6].split('/').length!==4)throw Error(row[1])
+      showReading(row)
+      if($('#proof').textContent||document.body.scrollWidth>innerWidth)throw Error('reading layout')
+      $('#passageOptions button').click()
+      while(writingBook)await new Promise(r=>setTimeout(r,5))
+      if(!$('#passage mark')||document.querySelectorAll('#proof .feedback').length!==4)throw Error('explanation')
+    }
+  })
   await p.reload()
   await click('Luyện thi')
   await click('Sửa lỗi')

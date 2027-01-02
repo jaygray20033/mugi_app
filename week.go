@@ -139,4 +139,4 @@ func (w *weekNotes) valid() bool {
 
 var unitKey = regexp.MustCompile(`^([0-9]|[12][0-9]|3[0-5])$`)
 var kanaKey = regexp.MustCompile(`^([0-9]|1[0-9]|20)$`)
-var drillKey = regexp.MustCompile(`^(audio-[0-9]{7}|N[2-5]-vocab-id:[a-z0-9]+)$`)
+var drillKey = regexp.MustCompile(`^(read-([0-9]|1[01])|audio-[0-9]{7}|N[2-5]-vocab-id:[a-z0-9]+)$`)

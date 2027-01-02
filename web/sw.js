@@ -1,4 +1,4 @@
-const version = 'mugi-38'
+const version = 'mugi-39'
 self.onmessage=e=>{if(e.data==='activate')e.waitUntil(self.skipWaiting())}
 self.oninstall = (e) =>
   e.waitUntil(
@@ -28,6 +28,7 @@ self.oninstall = (e) =>
           '/writing.js',
           '/exam.js',
           '/drill.js',
+          '/reading.js','/passages.txt',
           '/backup.js',
           '/start.js',
           '/style.css',

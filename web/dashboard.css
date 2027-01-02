@@ -1,4 +1,8 @@
 body { max-width:1120px; background:#f5f6f0; padding:12px 22px 40px; }
+#passage { line-height:1.95;letter-spacing:.025em; }
+#proof { scroll-margin-top:88px; }
+mark {background:#ffdfa1;color:#3c3421;}
+.feedback.neutral {background:#f3f4ef;}
 main:not(:has(.today)),footer { max-width:780px; margin-inline:auto; }
 header { margin:4px 0 16px; }
 header strong { font-size:27px; }
