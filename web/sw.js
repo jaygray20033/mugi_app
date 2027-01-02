@@ -1,4 +1,4 @@
-const version = 'mugi-34'
+const version = 'mugi-35'
 self.oninstall = (e) =>
   e.waitUntil(
     caches
@@ -25,6 +25,7 @@ self.oninstall = (e) =>
           '/voices.js','/pitchy.js','/pronunciation.js','/PITCH-LICENSE.txt',
           '/writing.js',
           '/exam.js',
+          '/drill.js',
           '/backup.js',
           '/start.js',
           '/style.css',

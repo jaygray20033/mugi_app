@@ -39,6 +39,7 @@ function tests() {
     )
       .map((l) => button(l, `begin('${l}')`, 'primary'))
       .join('')}</div></article>
+ ${drillMenu()}
  <article><h2>Thi thử đủ giờ</h2><p>N3 · 30′ từ vựng, 70′ ngữ pháp và đọc, 40′ nghe. Mốc đỗ chính thức 95/180 và ít nhất 19/60 mỗi nhóm. Tỷ lệ đúng ở đây chưa quy đổi sang điểm JLPT.</p><a href="https://www.jlpt.jp/e/samples/sampleindex.html" target="_blank">Hai tập đề chính thức và đáp án ↗</a></article>
  <h2>Lịch sử</h2>${
    state.history.length

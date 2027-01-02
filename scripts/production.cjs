@@ -48,6 +48,37 @@ const assert=require('node:assert/strict')
   await p.locator('#redo button').first().click()
   await click('Tiếp tục')
   assert.equal(await p.evaluate(()=>state.history.length),1)
+  await click('Luyện thi')
+  console.log(await p.evaluate(()=>{
+    for(const level of ['N5','N4','N3','N2','audio']){
+      for(const key of drillKeys(level).slice(0,10)){
+        const choices=drillChoices(key)
+        if(!choices.includes(key)||new Set(choices.map(k=>trail.get(k).kana)).size!==4)throw Error('bad choices')
+      }
+    }
+    startDrill('N3')
+    return trail.size
+  }))
+  await p.evaluate(()=>{
+    const word=$('.glyph').textContent
+    const answer=[...trail.values()].find(v=>v.word===word)
+    ;[...document.querySelectorAll('#drillOptions button')].find(el=>el.textContent!==answer.kana).click()
+  })
+  await p.waitForSelector('#nextDrill')
+  await p.reload()
+  await click('Luyện thi')
+  await click('Sửa lỗi')
+  await p.locator('#drillOptions button').first().click()
+  await click('Xem kết quả')
+  await click('← Phòng luyện')
+  await click('Luyện 8 câu')
+  assert.ok(await p.locator('#drillOptions button').first().isDisabled())
+  await p.evaluate(()=>{
+    window.Audio=class {pause(){}play(){this.onplaying();this.onended()}}
+  })
+  await click('▶ Nghe bản thu')
+  await p.locator('#drillOptions button').first().click()
+  await p.waitForSelector('#nextDrill')
   assert.deepEqual(errors,[])
   console.log('OK production flows')
  }finally{await browser.close()}

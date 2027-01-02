@@ -26,6 +26,13 @@
 .exam-map { display:grid; grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0; }
 .exam-map .answered { background:#d5eee5; }
 .exam-map .here { border:2px solid #173c39; }
+.drill-choice { display:flex; gap:8px; align-items:center; flex-wrap:wrap; border-top:1px solid #e2e5db; padding:14px 0; }
+.drill-choice div { flex:1; min-width:145px; }
+.drill-choice small { display:block; }
+.drill-choice progress { margin:6px 0;accent-color:#187b67; }
+.drill-choice button {font-size:14px}
+#drillOptions .primary:disabled { opacity:1; }
+#drillOptions .bad:disabled { opacity:1; }
 #chunks button { margin: 4px; min-width:48px; }
 .guided h3 { margin-top:24px; }
 .guided progress { accent-color:#278a75; }
