@@ -1,0 +1,36 @@
+おはようございます=chào buổi sáng|てんき=thời tiết|いい=tốt, đẹp|Hãy nói “Thời tiết đẹp nhỉ”.|いい てんき です ね|いい đứng trước danh từ てんき. ね ở cuối để tìm sự đồng tình.
+はじめまして=rất vui được gặp bạn|わたし=tôi|です=là (lịch sự)|Giới thiệu bạn là An.|わたし は アン です|Đưa người nói lên trước は rồi thêm tên và kết thúc bằng です.
+がくせい=sinh viên, học sinh|せんせい=giáo viên|はい=vâng|Hỏi một người có phải là sinh viên không.|がくせい です か|Đặt か ở cuối câu sau です.
+いいえ=không|にほんじん=người Nhật|ベトナムじん=người Việt|Nói bạn không phải người Nhật.|にほんじん じゃ ありません|Đặt cụm phủ định ngay sau danh từ.
+これ=cái này|だれ=ai|かさ=ô che mưa|Hỏi chiếc ô thuộc về ai.|これ は だれ の かさ です か|だれの đi liền trước vật cần hỏi.
+それ=cái đó|なん=cái gì|とけい=đồng hồ|Nói đây là đồng hồ.|これ は とけい です|これ đứng riêng làm chủ đề.
+なに=cái gì|みず=nước|ください=cho tôi xin|Gọi nước uống.|みず を ください|Thứ muốn nhận đứng trước を.
+りんご=táo|いくつ=bao nhiêu cái|かいます=mua|Nói bạn mua ba quả táo.|りんご を みっつ かいます|Đặt số lượng sau cụm りんごを và trước động từ.
+ほん=sách|いくら=bao nhiêu tiền|えん=yên|Hỏi giá cuốn sách này.|この ほん は いくら です か|この phải gắn với ほん. いくら đứng ở vị trí cần hỏi.
+いま=bây giờ|なんじ=mấy giờ|はん=rưỡi|Hỏi bây giờ là mấy giờ.|いま なんじ です か|いま đặt bối cảnh thời gian. Câu hỏi kết thúc bằng か.
+いつ=khi nào|あした=ngày mai|あいます=gặp|Rủ gặp nhau ngày mai lúc chín giờ.|あした くじ に あいましょう|に đứng sau giờ cụ thể くじ.
+ぎんこう=ngân hàng|から=từ|まで=đến|Nói khoảng thời gian từ chín giờ đến ba giờ.|くじ から さんじ まで です|Mốc bắt đầu trước から, mốc kết thúc trước まで.
+どこ=đâu|がっこう=trường học|いきます=đi|Nói đi đến trường, dùng に.|がっこう に いきます|に gắn với địa điểm đích.
+なにで=bằng gì|バス=xe buýt|でんしゃ=tàu điện|Nói đi bằng xe buýt.|バス で いきます|で đặt ngay sau phương tiện.
+ともだち=bạn bè|だれと=với ai|ひとりで=một mình|Nói bạn đi cùng bạn bè.|ともだち と いきます|と đi sau người đồng hành.
+トイレ=nhà vệ sinh|かいだん=cầu thang|みぎ=bên phải|Nói ở bên phải cầu thang.|かいだん の みぎ です|Nêu mốc cầu thang trước rồi mới nêu hướng.
+かぎ=chìa khóa|つくえ=bàn học|うえ=phía trên|Nói chìa khóa ở trên bàn.|かぎ は つくえ の うえ に あります|Đặt かぎ làm chủ đề. Cả cụm vị trí đứng trước に.
+へや=phòng|ねこ=mèo|います=có, ở (người hoặc động vật)|Bắt đầu bằng địa điểm và nói có mèo trong phòng.|へや に ねこ が います|Địa điểm đi với に, con vật mới được giới thiệu đi với が.
+まいあさ=mỗi sáng|おちゃ=trà|のみます=uống|Bắt đầu bằng thời gian và nói mỗi sáng bạn uống trà.|まいあさ おちゃ を のみます|Nêu thói quen trước, sau đó đồ uống và động từ.
+きのう=hôm qua|えいが=phim|みました=đã xem|Nói đã xem phim.|えいが を みました|を đánh dấu phim là thứ được xem.
+あさごはん=bữa sáng|たべます=ăn|たべませんでした=đã không ăn|Nói bạn đã không ăn sáng.|あさごはん を たべません でした|ません phủ định và でした đặt trong quá khứ.
+さかな=cá|すき=thích|おんがく=âm nhạc|Nói thích cá.|さかな が すき です|Trong mẫu cơ bản, dùng が sau thứ mình thích.
+どの=cái nào (đứng trước danh từ)|シャツ=áo sơ mi|あおい=xanh lam|Nói bạn chọn áo xanh.|あおい シャツ が いい です|あおい bổ nghĩa trực tiếp cho シャツ.
+どんな=như thế nào|まち=thị trấn|しずか=yên tĩnh|Nói đây là một thị trấn yên tĩnh.|しずか な まち です|Khi có danh từ theo sau, thêm な.
+あつい=nóng|すずしい=mát mẻ|さむい=lạnh|Nói hôm qua trời mát.|きのう は すずしかった です|Thay い bằng かった rồi thêm です.
+どちら=bên nào trong hai bên|はやい=nhanh|やすい=rẻ|Nói tàu điện nhanh hơn khi đã rõ vật so sánh.|でんしゃ の ほう が はやい です|Dùng のほうが sau lựa chọn nổi trội.
+まいにち=mỗi ngày|します=làm|よみます=đọc|Hỏi mỗi ngày bạn làm gì, bắt đầu bằng thời gian.|まいにち なに を します か|なに đứng ở chỗ đối tượng hành động.
+あさ=buổi sáng|おきます=thức dậy|ねます=ngủ|Nói bạn dậy rồi ăn sáng.|おきて あさごはん を たべます|Hành động thứ nhất dùng thể て, hành động cuối dùng ます.
+きって=tem|てがみ=thư|だします=gửi, đưa ra|Nói bạn mua tem rồi gửi thư.|きって を かって てがみ を だします|Hai hành động đều có tân ngữ riêng, かって nối chúng.
+よんで=đọc (thể て)|わかりました=tôi hiểu rồi|この=này (trước danh từ)|Nhờ đọc cuốn sách này.|この ほん を よんで ください|よむ đổi thành よんで trước ください.
+みち=đường|まっすぐ=thẳng|おしえます=chỉ, dạy|Nhờ ai đó đi thẳng.|まっすぐ いって ください|いく có thể て đặc biệt là いって.
+いま=bây giờ|ごはん=cơm, bữa ăn|たべています=đang ăn|Nói bạn đang ăn cơm.|ごはん を たべて います|て nối hành động với います.
+ここ=chỗ này|しゃしん=ảnh|とります=chụp|Xin phép chụp ảnh.|しゃしん を とって も いい です か|とる chuyển thành とって, sau đó thêm もいいですか.
+でんわ=điện thoại|つかいます=sử dụng|いけません=không được|Nói không được ăn ở đây.|ここ で たべて は いけません|で đánh dấu nơi hành động bị cấm. は đi sau thể て.
+にちようび=Chủ nhật|いっしょに=cùng nhau|ひるごはん=bữa trưa|Rủ đi xem phim.|えいが を みません か|ませんか dùng để mời người nghe cùng làm.
+えき=nhà ga|くじ=chín giờ|じゅうじ=mười giờ|Hãy đề nghị chuyển sang mười giờ.|じゅうじ に しません か|にします dùng khi quyết định chọn một phương án.

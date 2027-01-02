@@ -1,4 +1,4 @@
-const version = 'mugi-31'
+const version = 'mugi-32'
 self.oninstall = (e) =>
   e.waitUntil(
     caches
@@ -13,6 +13,7 @@ self.oninstall = (e) =>
           '/glossary.js',
           '/topics.js','/topics.json',
           '/units.js','/units.txt',
+          '/practice.txt',
           '/kana.js','/kana.txt',
           '/library.js',
           '/intro.txt',

@@ -1,6 +1,12 @@
 // Keep one entry per meaning and remember where it appeared.
 const dictionary = new Map()
 function indexWords(){
+  for(const lesson of practice){
+    for(const item of lesson.slice(0,3)){
+      const [word,meaning]=item.split('=')
+      dictionary.set('unit-'+word,[word,guideReading(word),meaning])
+    }
+  }
   for(const [key,row] of Object.entries(all)){
     if(key.includes('-vocab-')||key.includes('-kanji-'))dictionary.set(key,row)
   }

@@ -23,6 +23,8 @@
 .route.selected { background:#edf5ef; }
 .selected span { color:white; background:#24554d; }
 .guided h2 { margin:20px 0 14px; }
+#chunks button { margin: 4px; min-width:48px; }
+.guided h3 { margin-top:24px; }
 .guided progress { accent-color:#278a75; }
 #sounds { border:0; padding:0; min-width:0; }
 .notes summary { padding:10px 0; }

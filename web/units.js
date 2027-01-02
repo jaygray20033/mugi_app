@@ -1,4 +1,4 @@
-let units
+let units,practice
 const modulesJP=['Làm quen và mua sắm','Sinh hoạt và đi lại','Chia động từ và giao tiếp']
 function unitLinks(){
   const passed=Object.values(book.units||{}).filter(x=>x===3).length
@@ -44,28 +44,37 @@ function openUnit(i,retry=false){
   const saved=retry?0:book.units?.[i]||0
   view(1,`${button('← Giáo trình','unitList()')}<article class="guided"><small>BÀI ${i+1}　/　36</small>
     <h2>${title}</h2><p>${goal}</p>
-    <h3>1. Nghe rồi đoán nghĩa</h3>
+    <h3>1. Ba từ và cụm cần nhớ</h3>
+    ${practice[i].slice(0,3).map(item=>{
+      const [word,vi]=item.split('=')
+      return `<div class="soft"><strong class="jp" lang="ja">${word}</strong> · ${vi}
+        <div><small>${guideReading(word)}</small></div>
+        ${listenButton(word)} ${button('Lưu từ',`wordDialog('Bài ${i+1}',['unit-${word}'])`)}</div>`
+    }).join('')}
+    <h3>2. Nghe rồi đoán nghĩa</h3>
     ${listenButton([a,b].map(s=>s.split('/')[0]).join(' '),'▶ Nghe cả đoạn')}
     ${linePanel(a,0)}${linePanel(b,1)}
-    <h3>2. Hiểu cách dùng</h3><p>${rule}</p>
+    <h3>3. Hiểu cách dùng</h3><p>${rule}</p>
     ${button('Tra từ và lưu',`wordDialog('Bài ${i+1}')`)}
-    <h3>3. Kiểm tra</h3><p>${q}</p>
+    <h3>4. Kiểm tra</h3><p>${q}</p>
     <div id="testUnit">${shuffle([0,1,2]).map(j=>button(prompt[j],'','wide')).join('')}</div>
     <div id="whyUnit" role="status"></div>
-    <div id="applyUnit" ${saved<1?'hidden':''}><h3>4. Tự đặt câu</h3><p>${task}</p>
+    <div id="arrange" ${saved<1?'hidden':''}></div>
+    <div id="applyUnit" ${saved<2?'hidden':''}><h3>6. Tự đặt câu</h3><p>${task}</p>
     <p><small>Nói thành tiếng hoặc gõ trước khi xem mẫu. Có thể có nhiều cách trả lời đúng.</small></p>
     <input placeholder="Câu của bạn (tùy chọn)" maxlength="160">
     ${button('Đối chiếu bài mẫu','showModel('+i+')','wide')}
-    <div id="unitModel" ${saved<2?'hidden':''}><div class="soft"><p class="jp" lang="ja">${model}</p>
+    <div id="unitModel" ${saved<3?'hidden':''}><div class="soft"><p class="jp" lang="ja">${model}</p>
     ${listenButton(model)}<p>${guideReading(model)}</p></div>
     <p>Đọc lại câu của bạn. Kiểm tra trợ từ, đuôi câu và dữ kiện đã đổi.</p>
     ${button('Tôi đã tự làm được','finishUnit('+i+')','primary wide')}
     ${button('Luyện lại bài này','openUnit('+i+',true)','wide')}</div></div></article>`)
+  arrangeUnit(i)
   document.querySelectorAll('#testUnit button').forEach(el=>el.onclick=()=>{
     const ok=el.textContent===prompt[0]
     const show=()=>{
       $('#whyUnit').innerHTML=`<div class="feedback ${ok?'':'bad'}"><strong>${ok?'Đúng rồi':'Xem lại và thử lần nữa'}</strong><p>${why}</p></div>`
-      if(ok)$('#applyUnit').hidden=false
+      if(ok)$('#arrange').hidden=false
     }
     if(ok)unitStage(i,1,show)
     else show()
@@ -78,7 +87,46 @@ function unitStage(i,stage,render){
   },render)
 }
 function showModel(i){
-  unitStage(i,2,()=>$('#unitModel').hidden=false)
+  $('#unitModel').hidden=false
+}
+function arrangeUnit(i){
+  const [question,sentence,reason]=practice[i].slice(3)
+  const pieces=sentence.split(' ')
+  const box=$('#arrange')
+  box.innerHTML=`<h3>5. Xếp câu theo mẫu</h3><p>${question}</p>
+    <div class="soft jp" id="assembled" lang="ja">…</div>
+    <div id="chunks"></div>${button('Lùi một bước','','wide')}
+    <div role="status" id="orderFeedback"></div>`
+  const stack=[]
+  const result=$('#orderFeedback')
+  const back=box.querySelector('button')
+  const draw=()=>{
+    const current=stack.map(el=>el.textContent).join(' ')
+    $('#assembled').textContent=current||'…'
+    result.textContent=''
+    if(stack.length!==pieces.length)return
+    if(current!==sentence){
+      const mismatch=stack.findIndex((el,n)=>el.textContent!==pieces[n])
+      result.textContent='Khác mẫu tại cụm '+(mismatch+1)+'. '+reason
+      return
+    }
+    unitStage(i,2,()=>{
+      result.innerHTML='<div class="feedback">Đúng thứ tự. '+reason+'</div>'+listenButton(sentence)
+      $('#applyUnit').hidden=false
+    })
+  }
+  back.onclick=()=>{
+    if(stack.length&&!writingBook){stack.pop().disabled=false;draw()}
+  }
+  const order=shuffle(pieces)
+  if(order.join(' ')===sentence)order.push(order.shift())
+  for(const part of order){
+    const el=document.createElement('button')
+    el.textContent=part
+    el.lang='ja'
+    el.onclick=()=>{if(!writingBook){stack.push(el);el.disabled=true;draw()}}
+    $('#chunks').append(el)
+  }
 }
 function finishUnit(i){
   unitStage(i,3,()=>i+1<units.length?openUnit(i+1):unitList())

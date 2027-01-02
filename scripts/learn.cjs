@@ -40,9 +40,11 @@ const assert=require('node:assert/strict')
   assert.equal(await p.locator('.route').count(),36)
   await p.evaluate(()=>{
     for(const [i,row] of units.entries()){
+      if(practice[i].length!==6||practice[i].slice(0,3).some(v=>v.split('=').length!==2))throw Error('practice '+i)
       if(row.length!==10||row.some(v=>!v.trim())||new Set(row[6].split('/')).size!==3)throw Error(row[0])
       for(const pair of row.slice(2,4))if(pair.split('/').length!==2)throw Error(pair)
       openUnit(i)
+      if([...document.querySelectorAll('#chunks button')].map(b=>b.textContent).sort().join(' ')!==practice[i][4].split(' ').sort().join(' '))throw Error('chunks')
       if(document.body.scrollWidth>innerWidth||document.querySelectorAll('#testUnit button').length!==3)throw Error(row[0])
     }
     for(const l of ['N5','N4','N3','N2']){
@@ -54,12 +56,31 @@ const assert=require('node:assert/strict')
   await click('こんばんは。')
   assert.ok(await p.locator('#applyUnit').isHidden())
   await click('おはようございます。')
+  await p.waitForSelector('#chunks button')
+  await p.locator('#chunks button').filter({hasText:'ね'}).click()
+  await click('Lùi một bước')
+  for(const chunk of ['いい','てんき','です','ね'])await click(chunk)
   await click('Đối chiếu bài mẫu')
   await click('Tôi đã tự làm được')
   await p.waitForFunction(()=>book.units[0]===3)
   await p.reload()
   await click('Mở giáo trình · 1/36')
   await click('Học bài 2 →')
+  await p.evaluate(async()=>{
+    for(let i=1;i<units.length;i++){
+      openUnit(i)
+      const right=units[i][6].split('/')[0]
+      const wait=async()=>{while(writingBook)await new Promise(resolve=>setTimeout(resolve,5))}
+      const choose=(selector,str)=>[...document.querySelectorAll(selector)].find(b=>!b.disabled&&b.textContent===str).click()
+      choose('#testUnit button',right)
+      await wait()
+      for(const part of practice[i][4].split(' '))choose('#chunks button',part)
+      await wait()
+      if($('#applyUnit').hidden||book.units[i]!==2)throw Error('order '+i)
+      showModel(i)
+      if(!$('#unitModel').textContent.includes(units[i][9]))throw Error('model '+i)
+    }
+  })
   await click('Hôm nay')
   await click('16 chủ đề từ vựng')
   await p.evaluate(()=>{
