@@ -105,15 +105,7 @@ function home() {
   )
 }
 function bridgePanel() {
-  const groups = ['M, Y, R, W và ん','Âm có dấu','Âm ghép']
-  const keys = remainingHira()
-  return '<article><h2>Học tiếp Hiragana</h2><p>Hoàn thành từng nhóm trước khi chuyển sang Katakana.</p>' +
-    groups.map((label,i)=>{
-      const part = keys.slice([0,16,41][i],[16,41,74][i])
-      const left = part.filter(k=>!state.cards[k])
-      return button(label+' · '+(part.length-left.length)+'/'+part.length,
-        'study('+JSON.stringify((left.length?left:part).slice(0,5)).replaceAll('"','&quot;')+',home)','wide')
-    }).join('')+'</article>'
+  return button('Học tiếp Hiragana và Katakana →','kanaList()','wide primary')
 }
 function toggleDay() {
   state.done[state.day] = !state.done[state.day]

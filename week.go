@@ -3,6 +3,7 @@ package main
 import "regexp"
 
 type weekNotes struct {
+	Kana      map[string]bool     `json:"kana,omitempty"`
 	Units     map[string]int      `json:"units,omitempty"`
 	Library   []int               `json:"library,omitempty"`
 	Words     map[string][]string `json:"words,omitempty"`
@@ -65,6 +66,11 @@ func (w *weekNotes) valid() bool {
 	if w == nil {
 		return true
 	}
+	for k, v := range w.Kana {
+		if !kanaKey.MatchString(k) || !v {
+			return false
+		}
+	}
 	for k, stage := range w.Units {
 		if !unitKey.MatchString(k) || stage < 1 || stage > 3 {
 			return false
@@ -123,3 +129,4 @@ func (w *weekNotes) valid() bool {
 }
 
 var unitKey = regexp.MustCompile(`^([0-9]|[12][0-9]|3[0-5])$`)
+var kanaKey = regexp.MustCompile(`^([0-9]|1[0-9]|20)$`)

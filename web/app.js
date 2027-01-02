@@ -66,7 +66,7 @@ async function start() {
     return file.endsWith('json') ? r.json() : r.text()
   }
   let lessons, items
-  ;[db, paths, lessons, items, legacy, intro, topics, units] = await Promise.all(
+  ;[db, paths, lessons, items, legacy, intro, topics, units, kanaCourse] = await Promise.all(
     [
       'db.json',
       'strokes.json',
@@ -76,9 +76,11 @@ async function start() {
       'intro.txt',
       'topics.json',
       'units.txt',
+      'kana.txt',
     ].map(load),
   )
   units = units.trim().split(/\r?\n/).map(line=>line.split('|'))
+  kanaCourse = kanaCourse.trim().split(/\r?\n/).map(line=>line.split('|'))
   intro = intro
     .trim()
     .split(/\r?\n/)

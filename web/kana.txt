@@ -1,0 +1,21 @@
+Hàng M|ま み む め も|Khép nhẹ hai môi trước mỗi nguyên âm. Khi viết ま, chú ý hai nét ngang. Đuôi も uốn lên ở phía phải.|みみ|tai|め|mắt|も|ま
+Hàng Y|や ゆ よ|Ba âm này là ya, yu, yo. Khi や đứng riêng, hãy dành cho nó một nhịp trọn vẹn. Đừng viết nhỏ ở đầu từ.|やま|núi|ゆき|tuyết|ゆ|よ
+Hàng R|ら り る れ ろ|Chạm nhanh đầu lưỡi vào vùng lợi sau răng trên. Tránh rung dài. Khi viết, phân biệt vòng nhỏ ở cuối る với nét cong mở của ろ.|さる|khỉ|しろ|màu trắng|ろ|る
+Hàng W và âm mũi|わ を ん|わ đọc wa. を thường đọc o khi đánh dấu tân ngữ, nhưng khi gõ thẻ hãy nhập wo. ん có một nhịp riêng. Vỗ tay ba lần khi đọc み・か・ん.|みかん|quýt|わたし|tôi|ん|わ
+Dấu đục G và Z|が ぎ ぐ げ ご ざ じ ず ぜ ぞ|Thêm hai nét ngắn bên phải hàng K và S. K chuyển thành G. Hàng S chuyển thành za, ji, zu, ze, zo. Nhìn kỹ dấu ở chữ thứ hai trong かぎ.|かぎ|chìa khóa|みず|nước|ぎ|き
+Dấu đục D|だ ぢ づ で ど|Đọc da, ji, zu, de, do. ぢ và づ có cách đọc gần với じ và ず trong tiếng Nhật phổ thông. Học theo từ để nhớ cách viết. Trong つづく, chữ thứ hai có dấu.|つづく|tiếp tục|でぐち|lối ra|づ|つ
+Hàng B và P|ば び ぶ べ ぼ ぱ ぴ ぷ ぺ ぽ|Hai nét ngắn trên hàng H tạo âm B. Vòng tròn nhỏ tạo âm P. So sánh は, ば, ぱ. Khi đọc ぱ, khép môi rồi bật nhẹ.|ぶた|lợn|えんぴつ|bút chì|ぴ|び
+Âm ghép K, S và T|きゃ きゅ きょ しゃ しゅ しょ ちゃ ちゅ ちょ|Ghép chữ hàng i với ゃ, ゅ hoặc ょ nhỏ. Cả cụm chỉ chiếm một nhịp. Tách きゃ・く thành hai nhịp, không đọc thành ki-ya-ku.|きゃく|khách|おちゃ|trà|しゅ|しょ
+Âm ghép N, H, M và R|にゃ にゅ にょ ひゃ ひゅ ひょ みゃ みゅ みょ りゃ りゅ りょ|Giữ phụ âm đầu, chuyển nhanh sang phần ya, yu, yo. Đọc ひゃ・く trong hai nhịp. Khi viết, chữ nhỏ nằm thấp hơn chữ đứng trước.|ひゃく|một trăm|りょこう|du lịch|りょ|りゅ
+Âm ghép có dấu|ぎゃ ぎゅ ぎょ じゃ じゅ じょ びゃ びゅ びょ ぴゃ ぴゅ ぴょ|Nhìn dấu trên chữ đầu trước rồi đọc cả cụm. じゅ là ju. Phân biệt びょ trong bệnh viện với び・よ ở từ chỉ thẩm mỹ viện.|びょういん|bệnh viện|じゅう|mười|びょ|ぴょ
+Âm ngắt và trường âm|っ ん|っ giữ một nhịp để chuẩn bị phụ âm sau. Với nguyên âm kéo dài, giữ luồng âm thêm một nhịp. おばさん là cô hoặc bác gái. おばあさん có thêm あ là bà.|きって|tem|おばあさん|bà|っ|つ
+Katakana từ A đến K|ア イ ウ エ オ カ キ ク ケ コ|Katakana có cùng âm với Hiragana nhưng thường dùng để viết từ vay mượn và tên nước ngoài. Hãy so sánh カ với か, キ với き rồi đọc tên vật.|カキ|quả hồng|イカ|mực|ケ|ク
+Katakana từ S đến T|サ シ ス セ ソ タ チ ツ テ ト|シ có hai nét ngắn xếp dọc và nét dài đi lên. ツ có hai nét ngắn xếp ngang và nét dài đi xuống. Viết chậm để thấy khác biệt.|アイス|kem|テスト|bài kiểm tra|シ|ツ
+Katakana từ N đến H|ナ ニ ヌ ネ ノ ハ ヒ フ ヘ ホ|Nhìn kỹ ヌ có nét cắt chéo còn フ chỉ có đường gấp. Katakana ヘ khá giống Hiragana へ. Khi đọc, giữ mỗi chữ một nhịp.|テニス|quần vợt|ナイフ|dao|ヌ|フ
+Katakana từ M đến Y|マ ミ ム メ モ ヤ ユ ヨ|ミ có ba nét ngắn. ヨ mở về bên trái. Khi viết từ mượn, nghe từng nhịp tiếng Nhật thay vì đọc theo nguyên ngữ.|メモ|ghi chú|タイヤ|lốp xe|ヨ|ユ
+Katakana từ R đến N|ラ リ ル レ ロ ワ ヲ ン|Nét dài của ン đi lên, nét dài của ソ đi xuống. ヲ ít gặp trong từ vay mượn. Đếm một nhịp riêng cho ン ở cuối từ.|レモン|chanh vàng|ワイン|rượu vang|ン|ソ
+Katakana có dấu đục|ガ ギ グ ゲ ゴ ザ ジ ズ ゼ ゾ ダ ヂ ヅ デ ド|Hai nét nhỏ chuyển âm giống Hiragana. So ガ với カ, ド với ト. Đọc ガ・ラ・ス thành ba nhịp đều.|ガラス|kính, thủy tinh|ドア|cửa|ド|ト
+Katakana B và P|バ ビ ブ ベ ボ パ ピ プ ペ ポ|Đọc パ・ン thành hai nhịp. Quan sát vòng tròn của パ và hai nét ngắn của バ trước khi viết.|パン|bánh mì|バス|xe buýt|パ|バ
+Katakana ghép âm|キャ キュ キョ シャ シュ ショ チャ チュ チョ ニャ ニュ ニョ ヒャ ヒュ ヒョ ミャ ミュ ミョ リャ リュ リョ|ャ, ュ, ョ nhỏ đi cùng chữ đứng trước. シャ trong シャツ là một nhịp, ツ lớn là nhịp thứ hai. Phân biệt ツ lớn với ッ nhỏ.|シャツ|áo sơ mi|チョコ|sô cô la|チョ|チュ
+Katakana ghép âm có dấu|ギャ ギュ ギョ ジャ ジュ ジョ ビャ ビュ ビョ ピャ ピュ ピョ|Phân biệt dấu đục và vòng tròn trên chữ đầu. ジャ đọc ja, ジュ đọc ju. Tách ジャ・ム thành hai nhịp.|ジャム|mứt|ジャズ|nhạc jazz|ジャ|ジュ
+Kéo dài và ngắt trong từ mượn|ー ッ|Dấu ー kéo dài nguyên âm ngay trước nó thêm một nhịp. コーヒー có bốn nhịp. ッ nhỏ trong カップ là nhịp ngắt, không đọc thành tsu.|コーヒー|cà phê|カップ|cốc|ッ|ツ

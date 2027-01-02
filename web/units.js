@@ -4,6 +4,7 @@ function unitLinks(){
   const passed=Object.values(book.units||{}).filter(x=>x===3).length
   return `<article><b>GIÁO TRÌNH NHẬP MÔN</b><h2>Tiếng Nhật trong đời sống</h2>
     <p>36 bài · Từ lời chào đầu tiên đến tự hẹn gặp bạn.</p>
+    ${button('Học tiếp kana · '+Object.keys(book.kana||{}).length+'/21','kanaList()','wide')}
     ${button('Mở giáo trình · '+passed+'/36','unitList()','primary wide')}
     ${button('Tra mẫu ngữ pháp N5–N2','grammarList()','wide')}</article>`
 }
