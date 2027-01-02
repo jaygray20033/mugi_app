@@ -55,11 +55,16 @@ function view(tab, html) {
   msg('')
   document
     .querySelectorAll('nav button')
-    .forEach((b, i) => b.classList.toggle('on', i === tab))
+    .forEach((b, i) => {
+      b.classList.toggle('on', i === tab)
+      if(i===tab)b.setAttribute('aria-current','page')
+      else b.removeAttribute('aria-current')
+    })
   $('main').innerHTML = html
   window.scrollTo(0, 0)
 }
 async function start() {
+  setupTabs()
   const load = async (file) => {
     const r = await fetch('/' + file)
     if (!r.ok) throw Error(file)
@@ -153,6 +158,7 @@ async function start() {
   if ('serviceWorker' in navigator)
     navigator.serviceWorker
       .register('/sw.js')
+      .then(offerUpdate)
       .catch(() => msg('Chưa bật được chế độ ngoại tuyến.'))
 }
 

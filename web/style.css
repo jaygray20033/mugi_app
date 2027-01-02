@@ -275,7 +275,7 @@ canvas {
     linear-gradient(90deg, transparent 49.7%, #eee 50%, transparent 50.3%),
     linear-gradient(transparent 49.7%, #eee 50%, transparent 50.3%);
 }
-path {
+.pad path {
   stroke: #659e8c;
   stroke-width: 4;
   stroke-linecap: round;

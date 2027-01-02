@@ -42,7 +42,7 @@ function pad(c) {
   draw()
 }
 function grade() {
-  const refs = [...document.querySelectorAll('svg path')]
+  const refs = [...document.querySelectorAll('.pad svg path')]
   const distances = refs.map((path, i) => {
     if (!lines[i] || lines[i].length < 2) return 1
     const mine = document.createElementNS(path.namespaceURI, 'path')

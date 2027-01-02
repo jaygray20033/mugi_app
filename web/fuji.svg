@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#153f40"/><stop offset=".58" stop-color="#49877d"/><stop offset="1" stop-color="#e7b27c"/></linearGradient>
+ <linearGradient id="fade"><stop stop-color="#153f40"/><stop offset=".55" stop-color="#153f40" stop-opacity="0"/></linearGradient>
+ <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#639e92"/><stop offset="1" stop-color="#144644"/></linearGradient>
+ <g id="pine" fill="#163e40"><path d="M0 0l-5 14 3-1-7 13 5-1-8 12h24L4 25l5 1-7-13 3 1z"/><path d="M-1 31h2v10h-2z"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h420v300H0z"/>
+<circle cx="286" cy="104" r="61" fill="#ffad73"/>
+<g fill="#ffe2a7" opacity=".56"><rect x="173" y="76" width="89" height="4" rx="2"/><rect x="193" y="84" width="46" height="2" rx="1"/><rect x="310" y="105" width="99" height="4" rx="2"/><rect x="352" y="99" width="23" height="2" rx="1"/></g>
+<path fill="#83b6ab" d="M0 184l126-68 28 21 53-8 93 17 105-47 15 6v120H0"/>
+<path fill="#306565" d="M44 205l126-52 38-23 34-32 33 1 52 46 93 43v36H40"/>
+<path fill="#e9e6d3" d="M163 158l46-30 33-30 33 1 52 46 21 11-48-14-17-14 7 13-30-20-15 20 2-18-20 21 2-11-34 23 12-14z"/>
+<path fill="#204f50" d="M261 122l52 55-44-27 2 14-15-20-24 27zM0 176l111-25 55 22 55 11 61 6 103-43 35-6v89H0"/>
+<path fill="url(#lake)" d="M0 202h420v98H0z"/>
+<path fill="#e9d7a7" opacity=".58" d="M220 205h132l-43 4 19 4h-79l31-4zM235 217h79l-27 4 13 2h-55l33-4zM253 230h42l-16 4z"/>
+<g fill="#da6536"><path d="M310 170h9l-3 59h-10zm48 0h9l5 59h-10z"/><path d="M292 167q46 8 94 0l-4 8h-86zm8 18h77v5h-77zm36-13h6v16h-6z"/></g>
+<path fill="#112f34" d="M288 161q51 10 102 0l-3 7q-52 9-95 0zM287 234q44-16 86-10l47-23v99H128l83-28 88-9 80-24z"/>
+<use href="#pine" x="388" y="175"/><use href="#pine" x="406" y="158"/><use href="#pine" x="378" y="190"/>
+<g fill="none" stroke="#173c39" stroke-width="2.4" stroke-linecap="round"><path d="M314 34q9 0 13 6 5-8 13-9M346 49q6 0 10 4 2-6 8-6M282 28q6 0 10 4 2-6 7-6"/></g>
+<path fill="url(#fade)" d="M0 0h420v300H0z"/>
+</svg>

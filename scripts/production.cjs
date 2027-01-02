@@ -10,6 +10,12 @@ const assert=require('node:assert/strict')
   await p.goto(process.env.MUGI_URL||'http://127.0.0.1:8787')
   const click=name=>p.getByRole('button',{name,exact:true}).click()
   await p.waitForSelector('.begin')
+  for(const width of [360,412,1180]){
+    await p.setViewportSize({width,height:850})
+    await p.screenshot({path:'.tools/dashboard'+width+'.png'})
+    assert.equal(await p.evaluate(()=>document.body.scrollWidth<=innerWidth),true)
+  }
+  await p.setViewportSize({width:360,height:800})
   await click('Âm thanh')
   await p.selectOption('#rate','0.75')
   await click('Nghe bản thu')

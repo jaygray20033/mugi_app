@@ -1,4 +1,5 @@
-const version = 'mugi-35'
+const version = 'mugi-37'
+self.onmessage=e=>{if(e.data==='activate')e.waitUntil(self.skipWaiting())}
 self.oninstall = (e) =>
   e.waitUntil(
     caches
@@ -7,6 +8,7 @@ self.oninstall = (e) =>
         c.addAll([
           '/',
           '/app.js',
+          '/dashboard.js','/dashboard.css','/fuji.svg',
           '/notebook.js',
           '/starter.js',
           '/weekly.js',

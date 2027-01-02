@@ -29,24 +29,26 @@ function starterHome(d) {
   const next=starter.findIndex((_,i)=>!book.completed[i+1])+1
   const rows=starter.map(([name,goal],i)=>
     `<button class="route ${d===i+1?'selected':''}" onclick="starterHome(${i+1})"><span>${book.completed[i+1]?'✓':i+1}</span><div>${name}<small>${goal}</small></div>›</button>`).join('')
-  view(0,`<section class="begin"><small>HIRAGANA　 /　BUỔI ${d} TRÊN 7</small>
+  view(0,`<div class="today"><div class="today-left"><section class="begin landscape"><small>HIRAGANA　 /　BUỔI ${d} TRÊN 7</small>
     <h1>${lesson[0]}</h1><div lang="ja">${firstRows[d-1]||'あ 〜 ほ'}</div>
     <p>${empty?'Bạn chưa có chữ nào để ôn.':lesson[1]}</p>
     ${button(action,empty?'change(1)':'openStarter('+d+')')}
-    <progress value="${count}" max="7"></progress><small>${count}/7 buổi · khoảng 15 phút/buổi</small></section>
+    <div class="week-track">${starter.map((_,i)=>'<i class="'+(book.completed[i+1]?'complete':i+1===d?'current':'')+'"></i>').join('')}</div>
+    <small>${count}/7 buổi · khoảng 15 phút/buổi</small></section>
+    ${todayQueue()}
     ${!bookDB?'<p role="alert">Cần cho phép lưu dữ liệu trang để học từng bước.</p>':''}
     ${other?button('Học tiếp buổi '+other,'openStarter('+other+')','wide'):done&&next&&next!==d?button('Sang buổi '+next+' →','change('+next+')','wide'):''}
     ${done?button('Xem kết quả buổi '+d,'starterResult('+d+')','wide'):''}
 
     ${examResume()}${welcomeReview()}${resumePanel()}
     ${due().length?button('Ôn thẻ đến hạn · '+due().length,'study(studyPlan().review,home)','wide'):''}
-    ${unitLinks()}
-    <article class="steps"><h2>Tuần đầu của bạn</h2>${rows}</article>
+    </div><div class="today-right"><article class="steps"><h2>Tuần đầu của bạn</h2>${rows}</article></div>
+    <div class="catalogue">${unitLinks()}
     ${button('Nói nhại · 16 câu mẫu','speechLab()','wide')}${button('16 chủ đề từ vựng','topicIndex()','wide')}${glossaryButton()}
     ${d===7?bridgePanel()+button('Sang Katakana →','change(8)','wide'):''}
     ${state.day!==d?button('← Trở về buổi đang học','home()','wide'):`<details><summary>Thẻ học và bài luyện thêm</summary>${planPanel()}
       ${button('Học theo lịch thẻ','openPlan()','wide')}${d===1?introPanel()+button('Kiểm tra nhanh','quick()'):''}
-    </details>`}`)
+    </details>`}</div></div>`)
 }
 function openStarter(d) {
   state.day=d
