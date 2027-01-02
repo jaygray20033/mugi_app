@@ -17,6 +17,7 @@ function voiceSettings(){
   <label><input type="checkbox" style="width:auto;vertical-align:middle" id="useClips"> Ưu tiên bản thu khi có</label>
   <p><small>Chỉ khi bấm nghe, một số âm và từ được phát từ Wikimedia Commons qua mạng. Nếu không có bản thu, Mugi dùng giọng thiết bị.</small></p>
   <label>Giọng Nhật trên máy<select id="speaker" style="width:100%"></select></label>
+  <label>Vai B trong hội thoại<select id="speakerB" style="width:100%"></select></label>
   <label>Tốc độ <select id="rate">${[.75,.9,1,1.1].map(n=>`<option value="${n}">${n}×</option>`).join('')}</select></label>
   <div class="row"><button id="tryVoice">Nghe thử</button><button id="realVoice">Nghe bản thu</button></div>
   <small id="soundInfo"></small><p><a href="https://commons.wikimedia.org/wiki/Category:Audio_files_of_hiragana_(set_by_Hakatanoshio117117)">Hakatanoshio117117</a> · <a href="https://commons.wikimedia.org/wiki/Category:Japanese_vocabulary_pronunciation_from_WaniKani_and_Tofugu">WaniKani và Tofugu</a></p>`
@@ -26,6 +27,9 @@ function voiceSettings(){
     $('#speaker').replaceChildren(new Option('Tự chọn',''))
     for(const v of voices)$('#speaker').add(new Option(v.name+(v.localService?'':' · trực tuyến'),v.name))
     $('#speaker').value=localStorage.mugiSpeaker||''
+    $('#speakerB').replaceChildren(new Option('Tự chọn giọng thứ hai',''))
+    for(const v of voices)$('#speakerB').add(new Option(v.name+(v.localService?'':' · trực tuyến'),v.name))
+    $('#speakerB').value=localStorage.mugiSpeakerB||''
   }
   fill()
   window.speechSynthesis?.addEventListener('voiceschanged',fill)
@@ -36,6 +40,7 @@ function voiceSettings(){
   }
   panel.querySelector('button').onclick=()=>panel.close()
   $('#speaker').onchange=e=>localStorage.mugiSpeaker=e.target.value
+  $('#speakerB').onchange=e=>localStorage.mugiSpeakerB=e.target.value
   $('#rate').value=speed()
   $('#rate').onchange=e=>localStorage.mugiRate=e.target.value
   $('#useClips').checked=localStorage.mugiClips!=='off'
@@ -52,7 +57,20 @@ function hearPrompt(text) {
   const group = $('#sounds')
   say(text, () => { group.disabled = false })
 }
-async function say(text, ended, machine=false, force=false) {
+function dialogue(i){
+  const lines=units[i].slice(2,4).map(line=>line.split('/')[0])
+  const parts=document.querySelectorAll('.dialogue-line')
+  const play=n=>{
+    parts.forEach((el,j)=>el.classList.toggle('playing',j===n))
+    say(lines[n],()=>{
+      parts[n]?.classList.remove('playing')
+      const request=soundRequest
+      if(!n)setTimeout(()=>{if(request===soundRequest)play(1)},380)
+    },false,false,n)
+  }
+  play(0)
+}
+async function say(text, ended, machine=false, force=false,role=0) {
   stopSound()
   const ticket=soundRequest
   const clean=text.replace(/\s/g,'')
@@ -65,7 +83,7 @@ async function say(text, ended, machine=false, force=false) {
       clearTimeout(timeout)
       if(ticket!==soundRequest)return
       if(force){stopSound();return audioStatus('Chưa tải được bản thu.')}
-      say(text,ended,true)
+      say(text,ended,true,false,role)
     }
     audio.onerror=fallback
     audio.onplaying=()=>clearTimeout(timeout)
@@ -93,7 +111,8 @@ async function say(text, ended, machine=false, force=false) {
   const japanese = voices.filter(v => /^ja([-_]|$)/i.test(v.lang))
   if (voices.length && !japanese.length)
     return audioStatus('Chưa có giọng Nhật. Cài giọng tiếng Nhật hoặc chọn học bằng mắt.')
-  const voice = japanese.find(v=>v.name===localStorage.mugiSpeaker)||japanese.find(v=>v.localService&&/natural|neural|enhanced/i.test(v.name))||japanese.find(v=>v.localService)||japanese[0]
+  const first = japanese.find(v=>v.name===localStorage.mugiSpeaker)||japanese.find(v=>v.localService&&/natural|neural|enhanced/i.test(v.name))||japanese.find(v=>v.localService)||japanese[0]
+  const voice=role===1?(japanese.find(v=>v.name===localStorage.mugiSpeakerB)||japanese.find(v=>v!==first&&v.localService)||first):first
   if (voice) u.voice = voice
   if (ended) u.onend = ()=>{if(ticket===soundRequest)ended()}
   u.rate = speed()

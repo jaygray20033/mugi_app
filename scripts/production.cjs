@@ -39,6 +39,16 @@ const assert=require('node:assert/strict')
   })
   await p.reload()
   await p.waitForSelector('.begin')
+  await p.evaluate(()=>{
+    window.played=[]
+    window.SpeechSynthesisUtterance=class {constructor(t){this.text=t}}
+    speechSynthesis.getVoices=()=>['A','B'].map(name=>({name,localService:true,lang:'ja-JP'}))
+    speechSynthesis.speak=u=>{played.push(u.voice.name);u.onend?.()}
+    openUnit(0)
+    dialogue(0)
+  })
+  await p.waitForFunction(()=>played.length===2)
+  assert.deepEqual(await p.evaluate(()=>played),['A','B'])
   await click('Luyện thi')
   await click('N3')
   await p.locator('article button.wide').first().click()

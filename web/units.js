@@ -34,8 +34,8 @@ function guideReading(text){
 }
 function linePanel(line,i){
   const [ja,vi]=line.split('/')
-  return `<div class="soft"><small>${i?'B':'A'}</small><p class="jp" lang="ja">${esc(ja)}</p>
-    ${listenButton(ja,'▶ Nghe')}<details><summary>Cách đọc và nghĩa</summary>
+  return `<div class="soft dialogue-line"><small>${i?'B':'A'}</small><p class="jp" lang="ja">${esc(ja)}</p>
+    ${button('▶ Nghe',`say('${ja}',null,false,false,${i})`)}<details><summary>Cách đọc và nghĩa</summary>
     <p>${guideReading(ja)}</p><small>· ngắt một nhịp　– kéo dài âm trước</small><p>${vi}</p></details></div>`
 }
 function openUnit(i,retry=false){
@@ -52,7 +52,7 @@ function openUnit(i,retry=false){
         ${listenButton(word)} ${button('Lưu từ',`wordDialog('Bài ${i+1}',['unit-${word}'])`)}</div>`
     }).join('')}
     <h3>2. Nghe rồi đoán nghĩa</h3>
-    ${listenButton([a,b].map(s=>s.split('/')[0]).join(' '),'▶ Nghe cả đoạn')}
+    ${button('▶ Nghe cả đoạn','dialogue('+i+')')}
     ${linePanel(a,0)}${linePanel(b,1)}
     <h3>3. Hiểu cách dùng</h3><p>${rule}</p>
     ${button('Tra từ và lưu',`wordDialog('Bài ${i+1}')`)}
