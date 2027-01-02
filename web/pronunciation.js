@@ -33,7 +33,46 @@ function pitchCurve(buffer){
     const near=k&&t-valid[k-1][0]<valid[k][0]-t?k-1:k
     return valid[near][1]-median
   })
-  return {points,seconds:(span+size)/rate}
+  return {points,seconds:(span+size)/rate,offset:valid[0][0]/rate,span:span/rate}
+}
+function pitchGuide(curve,audio){
+  const chart=$('#pitchGuide')
+  const values=curve.points.map((v,i)=>i*15+','+(72-v*7)).join(' ')
+  chart.innerHTML=`<small>Đường cao độ của bản thu</small>
+    <svg style="position:static;width:100%;height:auto" viewBox="0 0 286 144" role="img" aria-label="Đường cao độ từ đầu đến cuối đoạn có giọng">
+      <line x1="0" y1="72" x2="286" y2="72" stroke="#9ebdb3" stroke-dasharray="4 4"/>
+      <polyline points="${values}" stroke="#17675e" stroke-width="3" stroke-linejoin="round" fill="none"/>
+      <circle cx="0" cy="72" r="5" fill="#bd5322"/>
+    </svg>
+    <small>Nghe chỗ đường xanh đổi hướng. Đường này ước tính từ giọng nói, có thể nối qua khoảng nghỉ.</small>
+    <div class="row"><button id="slowVoice">Nghe chậm</button><button id="normalVoice">Tốc độ gốc</button></div>`
+  const dot=chart.querySelector('circle')
+  function sync(){
+    const pos=Math.max(0,Math.min(1,(audio.currentTime-curve.offset)/curve.span))*19
+    const i=Math.floor(pos),h=curve.points[i],next=curve.points[Math.min(19,i+1)]
+    dot.setAttribute('cx',pos*15)
+    dot.setAttribute('cy',72-(h+(next-h)*(pos-i))*7)
+    if(!audio.paused&&chart.isConnected)requestAnimationFrame(sync)
+  }
+  audio.onplaying=sync
+  for(const [id,rate] of [['#slowVoice',.75],['#normalVoice',1]]){
+    $(id).onclick=()=>{
+      audio.currentTime=0
+      audio.playbackRate=rate
+      audio.play().catch(()=>msg('Hãy bấm phát trên thanh âm thanh.'))
+    }
+  }
+}
+function pitchAdvice(ref,user){
+  const spread=c=>{
+    const sorted=[...c.points].sort((a,b)=>a-b)
+    return sorted[17]-sorted[2]
+  }
+  if(spread(ref)>2&&spread(user)<spread(ref)*.5)return 'Giọng bạn lên xuống ít hơn mẫu. Nghe chậm, nhại lại chỗ chuyển từ cao xuống thấp rồi thu lại.'
+  const gaps=[0,7,14].map(i=>user.points.slice(i,i+6).reduce((sum,v,j)=>sum+v-ref.points[i+j],0)/6)
+  const index=gaps.reduce((best,v,i)=>Math.abs(v)>Math.abs(gaps[best])?i:best,0)
+  if(Math.abs(gaps[index])<1.5)return 'Chưa thấy chênh lệch lớn theo từng đoạn. Nghe lại để kiểm tra nguyên âm và phụ âm.'
+  return 'Ở '+['đầu','giữa','cuối'][index]+' câu, giọng bạn tương đối '+(gaps[index]>0?'cao':'thấp')+' hơn mẫu. Nghe lại đoạn đó và thử điều chỉnh nhẹ.'
 }
 function compareVoice(ref,user){
   if(!ref||!user)return null
@@ -49,6 +88,7 @@ function speechLab(i=0){
     <div class="soft"><div lang="ja" class="jp">${item.ja}</div>${item.kana}<br>${item.vi}</div>
     <button id="playExample" class="wide">▶ Nghe câu mẫu</button>
     <audio hidden controls style="width:100%"></audio>
+    <div id="pitchGuide"></div>
     <p>Nghe mẫu, nhấn ghi rồi đọc một câu trong phòng yên tĩnh. Dừng ngay khi đọc xong.</p>
     <button id="record" disabled class="wide primary">Ghi âm · tối đa 6 giây</button>
     <small>Phân tích tại máy. Âm thanh của bạn chỉ giữ đến khi rời bài hoặc ghi lại.</small>
@@ -70,6 +110,9 @@ function speechLab(i=0){
       reference=pitchCurve(readReference(data))
       exampleURL=URL.createObjectURL(new Blob([data],{type:'audio/wav'}))
       sample.src=exampleURL
+      sample.preservesPitch=true
+      sample.playbackRate=speed()
+      if(reference)pitchGuide(reference,sample)
       sample.hidden=false
       btn.hidden=true
       record.disabled=!reference
@@ -157,6 +200,7 @@ function voiceReport(ref,user){
     <svg style="position:static;width:100%;height:auto" viewBox="0 0 286 144" role="img" aria-label="So sánh cao độ tương đối">
       ${line(ref,'#17675e')}${line(user,'#bd5322')}</svg>
     <small>Mẫu màu xanh · Bạn màu cam</small>
+    <p>${pitchAdvice(ref,user)}</p>
     <p>Khoảng có giọng · bạn ${user.seconds.toFixed(2)} giây, mẫu ${ref.seconds.toFixed(2)} giây.</p>
     <p>${match.ratio>1.25?'Thử rút ngắn khoảng nghỉ và đọc liền hơn.':match.ratio<.8?'Đọc chậm lại và chú ý các âm kéo dài.':'Thời lượng gần mẫu. Thử nhại chỗ lên và xuống giọng.'}</p>
     <small>Điểm thử nghiệm chỉ so mức lên xuống tương đối. Câu khác có thể được điểm cao. Chưa xác định đúng âm vị, từ hay giọng chuẩn.</small></div>`

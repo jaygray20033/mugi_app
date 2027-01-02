@@ -1,4 +1,4 @@
-const version = 'mugi-37'
+const version = 'mugi-38'
 self.onmessage=e=>{if(e.data==='activate')e.waitUntil(self.skipWaiting())}
 self.oninstall = (e) =>
   e.waitUntil(
