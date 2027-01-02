@@ -42,7 +42,9 @@ const due = () =>
     (k) => all[k] && state.cards[k].due <= Date.now(),
   )
 const msg = (t) => ($('aside').textContent = t)
+let closeSpeech
 function view(tab, html) {
+  closeSpeech?.()
   clearInterval(timer)
   if (mic) {
     mic.onresult = mic.onerror = null

@@ -1,5 +1,11 @@
 # NOTICE — Data Sources & Attribution
 
+web/voice/*.wav: Japanese speech converted to mono WAV by fal, Tatoeba, CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/ · https://tatoeba.org/en/audio/download/{aid}
+Text by the individual Tatoeba authors listed in voices.js, CC BY 2.0 FR
+https://creativecommons.org/licenses/by/2.0/fr/ · https://tatoeba.org/en/sentences/show/{sid}
+Vietnamese translations and kana added by Mugi. See /PITCH-LICENSE.txt for pitchy and fft.js.
+
 topics.json selects and groups existing OpenJLPT entries using Japanese/Vocabulary
 by Wikibooks contributors. Source and history on each topic URL in topics.json.
 Filtered, grouped and translated for Mugi. CC BY-SA 4.0

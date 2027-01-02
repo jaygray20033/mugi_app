@@ -1,4 +1,4 @@
-const version = 'mugi-27'
+const version = 'mugi-29'
 self.oninstall = (e) =>
   e.waitUntil(
     caches
@@ -18,6 +18,7 @@ self.oninstall = (e) =>
           '/lessons.js','/pace.js','/retention.js',
           '/cards.js',
           '/speech.js',
+          '/voices.js','/pitchy.js','/pronunciation.js','/PITCH-LICENSE.txt',
           '/writing.js',
           '/exam.js',
           '/backup.js',
@@ -49,6 +50,17 @@ self.onactivate = (e) =>
       .then(() => clients.claim()),
   )
 self.onfetch = (e) => {
+  const url=new URL(e.request.url)
+  if(url.origin===location.origin&&url.pathname.startsWith('/samples/')){
+    e.respondWith(caches.open(version).then(async cache=>{
+      const hit=await cache.match(e.request)
+      if(hit)return hit
+      const res=await fetch(e.request)
+      if(res.status===200)await cache.put(e.request,res.clone())
+      return res
+    }))
+    return
+  }
   if (
     e.request.method === 'GET' &&
     !new URL(e.request.url).pathname.startsWith('/api/')

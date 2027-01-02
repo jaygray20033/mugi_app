@@ -12,6 +12,7 @@ import (
 	"os"
 	"path/filepath"
 	"regexp"
+	"strings"
 	"sync"
 	"time"
 )
@@ -27,6 +28,21 @@ func server(dir string) http.Handler {
 	}
 	mux := http.NewServeMux()
 	mux.Handle("/", http.FileServerFS(root))
+	// Serve one embedded reference per listening request.
+	mux.HandleFunc("GET /samples/{id}", func(w http.ResponseWriter, r *http.Request) {
+		id := r.PathValue("id")
+		if len(id) != 7 || strings.Trim(id, "0123456789") != "" {
+			http.NotFound(w, r)
+			return
+		}
+		wav, err := fs.ReadFile(root, "voice/"+id+".wav")
+		if err != nil {
+			http.NotFound(w, r)
+			return
+		}
+		w.Header().Set("Content-Type", "application/json")
+		json.NewEncoder(w).Encode(map[string][]byte{"pcmWav": wav})
+	})
 	var lock sync.Mutex
 	mux.HandleFunc("/api/progress", func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Cache-Control", "no-store")
