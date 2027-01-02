@@ -3,6 +3,7 @@ package main
 import "regexp"
 
 type weekNotes struct {
+	Units     map[string]int      `json:"units,omitempty"`
 	Library   []int               `json:"library,omitempty"`
 	Words     map[string][]string `json:"words,omitempty"`
 	Revision  int64               `json:"revision"`
@@ -64,6 +65,11 @@ func (w *weekNotes) valid() bool {
 	if w == nil {
 		return true
 	}
+	for k, stage := range w.Units {
+		if !unitKey.MatchString(k) || stage < 1 || stage > 3 {
+			return false
+		}
+	}
 	if len(w.Library) > 4 {
 		return false
 	}
@@ -115,3 +121,5 @@ func (w *weekNotes) valid() bool {
 	}
 	return true
 }
+
+var unitKey = regexp.MustCompile(`^([0-9]|[12][0-9]|3[0-5])$`)

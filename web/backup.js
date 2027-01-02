@@ -45,6 +45,7 @@ async function sync(upload) {
           b.hints=week.hints||{}
           b.words=week.words||{}
           b.library=week.library||[]
+          b.units=week.units||{}
         },()=>{},true)
         if(!saved)return
       }

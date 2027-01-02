@@ -40,6 +40,7 @@ function starterHome(d) {
 
     ${welcomeReview()}${resumePanel()}
     ${due().length?button('Ôn thẻ đến hạn · '+due().length,'study(studyPlan().review,home)','wide'):''}
+    ${unitLinks()}
     <article class="steps"><h2>Tuần đầu của bạn</h2>${rows}</article>
     ${button('Nói nhại · 16 câu mẫu','speechLab()','wide')}${button('16 chủ đề từ vựng','topicIndex()','wide')}${glossaryButton()}
     ${d===7?bridgePanel()+button('Sang Katakana →','change(8)','wide'):''}

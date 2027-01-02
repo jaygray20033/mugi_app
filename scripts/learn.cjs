@@ -10,6 +10,31 @@ const assert=require('node:assert/strict')
   p.setDefaultTimeout(5000)
   await p.goto(process.env.MUGI_URL||'http://127.0.0.1:8787')
   const click=name=>p.getByRole('button',{name,exact:true}).click()
+  await click('Mở giáo trình · 0/36')
+  assert.equal(await p.locator('.route').count(),36)
+  await p.evaluate(()=>{
+    for(const [i,row] of units.entries()){
+      if(row.length!==10||row.some(v=>!v.trim())||new Set(row[6].split('/')).size!==3)throw Error(row[0])
+      for(const pair of row.slice(2,4))if(pair.split('/').length!==2)throw Error(pair)
+      openUnit(i)
+      if(document.body.scrollWidth>innerWidth||document.querySelectorAll('#testUnit button').length!==3)throw Error(row[0])
+    }
+    for(const l of ['N5','N4','N3','N2']){
+      grammarList(l)
+      if(document.querySelectorAll('#grammarRows > details').length!==db[l].grammar.length)throw Error(l)
+    }
+    openUnit(0)
+  })
+  await click('こんばんは。')
+  assert.ok(await p.locator('#applyUnit').isHidden())
+  await click('おはようございます。')
+  await click('Đối chiếu bài mẫu')
+  await click('Tôi đã tự làm được')
+  await p.waitForFunction(()=>book.units[0]===3)
+  await p.reload()
+  await click('Mở giáo trình · 1/36')
+  await click('Học bài 2 →')
+  await click('Hôm nay')
   await click('16 chủ đề từ vựng')
   await p.evaluate(()=>{
     if(topicTitles.length!==Object.keys(topics).length)throw Error('titles')
